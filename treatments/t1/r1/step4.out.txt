@@ -1,0 +1,27 @@
+Loaded 1000 players
+Learned 5 player types from 800 players (silhouette 0.232): Finisher, Destroyer, Goalkeeper, Playmaker, Destroyer/Powerhouse
+
+Classifying unseen players:
+  row  326 age 21 OVR 62: Finisher (conf 90%; next: Playmaker 6%) | strongest: Skill moves (+2.1), Weak foot (+1.6), Volleys (+0.9)
+  row  972 age 23 OVR 62: Destroyer/Powerhouse (conf 58%; next: Finisher 28%) | strongest: Weak foot (+1.6), Curve (+0.7), Crossing (+0.7)
+  row  624 age 22 OVR 65: Destroyer/Powerhouse (conf 97%; next: Finisher 2%) | strongest: Sliding Tackle (+0.9), Def Awareness (+0.9), Standing Tackle (+0.8)
+  row  378 age 28 OVR 68: Destroyer/Powerhouse (conf 85%; next: Playmaker 7%) | strongest: Jumping (+1.9), Strength (+1.9), Aggression (+1.4)
+  row  547 age 31 OVR 72: Playmaker (conf 80%; next: Destroyer/Powerhouse 12%) | strongest: Jumping (+1.6), Sprint Speed (+1.4), Shot Power (+1.2)
+  row  954 age 24 OVR 67: Playmaker (conf 69%; next: Finisher 26%) | strongest: Balance (+1.4), Free Kick Accuracy (+1.3), Long Shots (+1.1)
+  row  149 age 25 OVR 69: Destroyer/Powerhouse (conf 89%; next: Playmaker 7%) | strongest: Stamina (+1.1), Def Awareness (+1.0), Crossing (+0.9)
+  row    4 age 24 OVR 67: Destroyer/Powerhouse (conf 70%; next: Playmaker 18%) | strongest: Long Passing (+1.0), Sliding Tackle (+0.9), Standing Tackle (+0.8)
+
+Types of all 200 unseen players:
+  Destroyer/Powerhouse           65
+  Playmaker                      64
+  Finisher                       47
+  Destroyer                      14
+  Goalkeeper                     10
+
+Partial-stat player (only 9 stats supplied):
+  Finisher (conf 97%; next: Playmaker 2%) | strongest: Volleys (+0.9), Finishing (+0.9), Positioning (+0.6)
+
+Hand-entered striker-like player:
+  Destroyer (conf 99%; next: Finisher 1%) | strongest: Volleys (+2.2), Shot Power (+2.1), Finishing (+2.0)
+
+Usage: clf = PlayerTypeClassifier().fit(players); clf.classify({'Finishing': 80, ...})
