@@ -1,0 +1,6 @@
+Pool of 800 known players, 10 on the current young-talent front.
+Screening 200 incoming reports one at a time:
+
+Row 971: WORTH A CLOSER LOOK - OVR 70, age 18, type 1 (front now 11)
+
+1 of 200 reports flagged; the rest are beaten by a known player who is both higher rated and younger.
