@@ -1,0 +1,2 @@
+shortlist OVR/age: [85, 85, 82, 81, 80, 82, 79, 82, 77, 74] / [24, 24, 22, 22, 22, 24, 22, 25, 21, 19]
+closest report: 0 beats 0/10 shortlisted players
