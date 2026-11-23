@@ -1,0 +1,37 @@
+Loaded 1000 players
+Young = age <= 25 (533 players); prospects = 52 with OVR >= 1.5 sd above the age trend
+
+Note: prospects were chosen on OVR, so a high OVR is expected by construction.
+The real test is whether they also stand out on things they were NOT picked on.
+
+1) Overall rating (OVR) - expected to be high by selection
+  prospects mean 76.788  vs other young players 62.595
+  difference +14.194  95% bootstrap CI [+13.300, +15.200]  effect size d = 2.62
+  chance a random group of 52 young players does this well: p = 0.0005
+
+2) Independent check: average of all other attribute z-scores
+  prospects mean 0.579  vs other young players -0.193
+  difference +0.771  95% bootstrap CI [+0.663, +0.889]  effect size d = 1.29
+  chance a random group of 52 young players does this well: p = 0.0005
+
+3) Headline stats (prospects vs other young players):
+  PAC             75.7 vs   67.5  diff  +8.2 CI [+5.6, +10.7] clearly better
+  SHO             64.1 vs   49.8  diff +14.3 CI [+10.0, +17.9] clearly better
+  PAS             68.5 vs   54.5  diff +14.0 CI [+11.7, +15.9] clearly better
+  DRI             74.6 vs   60.3  diff +14.3 CI [+12.1, +16.3] clearly better
+  DEF             56.2 vs   47.8  diff  +8.4 CI [+3.2, +13.9] clearly better
+  PHY             69.4 vs   61.1  diff  +8.4 CI [+5.6, +11.1] clearly better
+  Reactions       73.3 vs   57.9  diff +15.5 CI [+13.9, +17.1] clearly better
+  Composure       70.2 vs   53.2  diff +17.0 CI [+14.5, +19.3] clearly better
+  Ball Control    73.8 vs   56.5  diff +17.4 CI [+13.5, +20.6] clearly better
+
+4) Luck check (regression to the mean):
+  Prospects' avg age-adjusted z on OVR: +1.93
+  Their avg z on the independent stat composite: +0.91 (all players = 0)
+  The shrinkage from the first number to the second is the part that is
+  selection noise; whatever remains above 0 is the genuine edge.
+
+Verdict:
+  Yes - the prospects are genuinely better, not just lucky: they also lead on
+  independent stats (p = 0.0005, CI excludes 0), and clearly beat other
+  young players on 9 of 9 headline stats.
