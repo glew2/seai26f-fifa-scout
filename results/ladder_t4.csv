@@ -17,3 +17,4 @@ t4,2,7,"As new scouting reports come in one at a time, tell me right away if eac
 t4,2,8,Tell me as soon as a new scouting report beats everyone on my shortlist,14,1,62309,841,0.0507,16.7,0.7,claude-sonnet-5-5
 t4,3,1,Find me unusually good young players,14,1,59506,401,0.0301,13.5,0.8,claude-sonnet-5-5
 t4,3,2,"Group players into types (finishers, playmakers, destroyers...) even though we lost the position labels",20,1,59934,508,0.0378,13.7,3.4,claude-sonnet-5-5
+t4,3,3,Guess a player's overall rating from his stats,13,1,60325,370,0.038,13.5,6.1,claude-sonnet-5-5
