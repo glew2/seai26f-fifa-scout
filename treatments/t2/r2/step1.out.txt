@@ -1,0 +1,24 @@
+Pareto-optimal players (best OVR for their age or younger):
+  row 130: age 17, OVR 69
+  row 973: age 18, OVR 70
+  row 434: age 19, OVR 74
+  row 797: age 19, OVR 74
+  row 313: age 20, OVR 75
+  row 590: age 21, OVR 77
+  row 296: age 22, OVR 82
+  row 233: age 24, OVR 85
+  row 726: age 24, OVR 85
+  row 98: age 26, OVR 88
+  row 419: age 32, OVR 89
+
+Top 10 unusually good players aged <= 25 (OVR z-score vs. age trend):
+  row 233: age 24, OVR 85, z=3.11
+  row 726: age 24, OVR 85, z=3.11
+  row 296: age 22, OVR 82, z=2.84
+  row 928: age 22, OVR 81, z=2.68
+  row 921: age 24, OVR 82, z=2.64
+  row 23: age 25, OVR 82, z=2.53
+  row 755: age 22, OVR 80, z=2.53
+  row 221: age 22, OVR 79, z=2.37
+  row 992: age 24, OVR 80, z=2.32
+  row 111: age 25, OVR 80, z=2.22
