@@ -1,0 +1,5 @@
+Incoming reports (flagged only):
+report  19: OVR=82 age=24 z=2.55 -> WORTH A CLOSER LOOK
+report  26: OVR=81 age=22 z=2.74 -> WORTH A CLOSER LOOK
+report  90: OVR=80 age=24 z=2.23 -> WORTH A CLOSER LOOK
+3 of 100 reports flagged (z >= 2.0: OVR far above what age predicts)
