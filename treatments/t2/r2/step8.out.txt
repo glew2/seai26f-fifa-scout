@@ -1,0 +1,30 @@
+Shortlist (10 players): age 24/OVR 85, age 24/OVR 85, age 22/OVR 82, age 22/OVR 81, age 24/OVR 82, age 22/OVR 80, age 22/OVR 79, age 24/OVR 80, age 25/OVR 80, age 25/OVR 80
+Alert rule: a report beats everyone if it is at least as good on every goal (higher OVR, younger age) and strictly better on one, versus every shortlisted player.
+
+Report  1 (row 2): age 34, OVR 71 beats 0/10 shortlisted players
+Report  2 (row 3): age 26, OVR 77 beats 0/10 shortlisted players
+Report  3 (row 4): age 25, OVR 65 beats 0/10 shortlisted players
+Report  4 (row 5): age 30, OVR 66 beats 0/10 shortlisted players
+Report  5 (row 6): age 24, OVR 67 beats 0/10 shortlisted players
+Report  6 (row 7): age 31, OVR 70 beats 0/10 shortlisted players
+Report  7 (row 8): age 22, OVR 71 beats 0/10 shortlisted players
+Report  8 (row 9): age 32, OVR 72 beats 0/10 shortlisted players
+Report  9 (row 10): age 20, OVR 59 beats 0/10 shortlisted players
+Report 10 (row 11): age 25, OVR 77 beats 0/10 shortlisted players
+Report 11 (row 12): age 33, OVR 77 beats 0/10 shortlisted players
+Report 12 (row 13): age 26, OVR 72 beats 0/10 shortlisted players
+Report 13 (row 14): age 25, OVR 67 beats 0/10 shortlisted players
+Report 14 (row 15): age 22, OVR 67 beats 0/10 shortlisted players
+Report 15 (row 16): age 23, OVR 78 beats 0/10 shortlisted players
+Report 16 (row 17): age 25, OVR 77 beats 0/10 shortlisted players
+Report 17 (row 18): age 22, OVR 68 beats 0/10 shortlisted players
+Report 18 (row 19): age 29, OVR 59 beats 0/10 shortlisted players
+Report 19 (row 20): age 18, OVR 67 beats 0/10 shortlisted players
+Report 20 (row 21): age 21, OVR 57 beats 0/10 shortlisted players
+Report 21 (row 22): age 26, OVR 65 beats 0/10 shortlisted players
+Report 22 (row 23): age 25, OVR 82 beats 2/10 shortlisted players
+Report 23 (row 24): age 31, OVR 69 beats 0/10 shortlisted players
+Report 24 (row 25): age 18, OVR 59 beats 0/10 shortlisted players
+Report 25 (row 26): age 21, OVR 63 beats 0/10 shortlisted players
+
+0 of 25 reports beat the whole shortlist.
