@@ -1,0 +1,24 @@
+950 players -> 4 types
+Type 0 (501 players): Finishing (+0.8), Long Shots (+0.7), Volleys (+0.7), Positioning (+0.7)
+Type 1 (330 players): Sliding Tackle (+0.6), Standing Tackle (+0.6), Def Awareness (+0.6), Interceptions (+0.5)
+Type 2 (62 players): SHO (+0.3), PAS (-0.1), DRI (-0.4), Strength (-0.8)
+Type 3 (57 players): GK Positioning (+2.2), GK Handling (+2.2), GK Diving (+2.0), GK Reflexes (+1.9)
+
+New player 0: Type 0 (confidence 57%, runner-up Type 1)
+  signature: Finishing (+0.8), Long Shots (+0.7), Volleys (+0.7)
+  similar existing rows: 386, 873, 600
+New player 1: Type 0 (confidence 31%, runner-up Type 1)
+  signature: Finishing (+0.8), Long Shots (+0.7), Volleys (+0.7)
+  similar existing rows: 315, 803, 724
+New player 2: Type 1 (confidence 14%, runner-up Type 0)
+  signature: Sliding Tackle (+0.6), Standing Tackle (+0.6), Def Awareness (+0.6)
+  similar existing rows: 156, 213, 518
+New player 3: Type 0 (confidence 63%, runner-up Type 1)
+  signature: Finishing (+0.8), Long Shots (+0.7), Volleys (+0.7)
+  similar existing rows: 477, 910, 699
+New player 4: Type 0 (confidence 60%, runner-up Type 1)
+  signature: Finishing (+0.8), Long Shots (+0.7), Volleys (+0.7)
+  similar existing rows: 537, 466, 599
+New player 5: Type 3 (confidence 41%, runner-up Type 1)
+  signature: GK Positioning (+2.2), GK Handling (+2.2), GK Diving (+2.0)
+  similar existing rows: 921, 411, 182
