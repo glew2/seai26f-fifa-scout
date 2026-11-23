@@ -1,0 +1,5 @@
+Shortlist: 15 young players (age <= 22), best score +3.49
+Streaming 200 new reports. Alert = new report scores above EVERYONE on the shortlist.
+
+
+0 alert(s) out of 200 new reports.
