@@ -1,0 +1,35 @@
+Fitted 5 player types on 1000 players (silhouette 0.283)
+  - Playmaker: 323 players
+  - Finisher / Striker: 277 players
+  - Destroyer / Ball-winner: 274 players
+  - Pacey Dribbler / Winger: 64 players
+  - Goalkeeper: 62 players
+
+=== Classifying players from the data (CSV row numbers) ===
+  Row 245 (age 31, OVR 74): Playmaker  (runner-up: Finisher / Striker, confidence 0.21)
+      standout stats: SHO 79, Crossing 76, Finishing 76
+  Row 608 (age 33, OVR 65): Destroyer / Ball-winner  (runner-up: Finisher / Striker, confidence 0.35)
+      standout stats: PHY 76, DEF 63, Heading Accuracy 65
+  Row 559 (age 25, OVR 66): Playmaker  (runner-up: Finisher / Striker, confidence 0.39)
+      standout stats: Vision 65, PAS 66, Stamina 72
+  Row 135 (age 21, OVR 50): Destroyer / Ball-winner  (runner-up: Finisher / Striker, confidence 0.20)
+      standout stats: Interceptions 52, DEF 52, GK 65
+  Row 380 (age 28, OVR 68): Destroyer / Ball-winner  (runner-up: Playmaker, confidence 0.22)
+      standout stats: PHY 86, PAC 82, Stamina 81
+  Row 939 (age 20, OVR 64): Finisher / Striker  (runner-up: Playmaker, confidence 0.03)
+      standout stats: Crossing 65, Finishing 58, Vision 62
+  Row 620 (age 23, OVR 68): Finisher / Striker  (runner-up: Destroyer / Ball-winner, confidence 0.26)
+      standout stats: Finishing 76, SHO 70, Heading Accuracy 72
+  Row 487 (age 22, OVR 66): Playmaker  (runner-up: Finisher / Striker, confidence 0.18)
+      standout stats: Vision 64, DEF 61, PAS 63
+  Matches the stored grouping for 8/8 sampled players
+
+=== New players (stats typed in by the scout) ===
+  Attacker profile: Pacey Dribbler / Winger  (runner-up: Finisher / Striker, confidence 0.03)
+      standout stats: SHO 85, Finishing 87, DRI 75
+  Goalkeeper profile: Goalkeeper  (runner-up: Destroyer / Ball-winner, confidence 0.03)
+      standout stats: GK 80, PHY 65, Vision 40
+  Defender profile: Pacey Dribbler / Winger  (runner-up: Destroyer / Ball-winner, confidence 0.03)
+      standout stats: DEF 82, Interceptions 82, PHY 80
+
+Use classify(model, player) with a dict of stats (PAC, SHO, PAS, DRI, DEF, PHY, Heading Accuracy, Crossing, Vision, Interceptions, Finishing, Stamina, GK Diving/Handling/Kicking/Positioning/Reflexes) or a full CSV-order row.

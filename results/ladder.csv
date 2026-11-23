@@ -18,3 +18,4 @@ t1,2,8,Tell me as soon as a new scouting report beats everyone on my shortlist,1
 t1,3,1,Find me unusually good young players,76,1,1378,1888,0.0205,13.6,0.1,sonnet
 t1,3,2,"Group players into types (finishers, playmakers, destroyers...) even though we lost the position labels",183,1,2959,4199,0.0538,28.4,12.6,sonnet
 t1,3,3,Guess a player's overall rating from his stats,149,1,6140,3450,0.0591,21.6,0.6,sonnet
+t1,3,4,"Given a new player's stats, tell me what type of player he is",99,1,9025,2955,0.0656,20.7,9.7,sonnet
