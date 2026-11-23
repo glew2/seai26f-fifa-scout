@@ -1,0 +1,38 @@
+Loaded 1000 players
+Predicting OVR+ from 43 stats
+
+Choosing ridge strength by 5-fold cross-validation:
+  lambda=0.01    CV RMSE 2.157
+  lambda=0.1     CV RMSE 2.157
+  lambda=1       CV RMSE 2.154
+  lambda=10      CV RMSE 2.150
+  lambda=30      CV RMSE 2.166
+  lambda=100     CV RMSE 2.259
+  lambda=300     CV RMSE 2.513
+Chosen lambda = 10
+
+Hold-out (200 unseen players):
+  RMSE 2.17  MAE 1.69  R^2 0.915
+  baseline (always guess mean) RMSE 7.47
+
+Stats that move the rating most (standardized weights):
+  Reactions            +2.53
+  DRI                  +1.81
+  Ball Control         +1.62
+  PAS                  +1.57
+  Heading Accuracy     +1.38
+  Positioning          -1.14
+  Dribbling            -1.01
+  Short Passing        +0.93
+  Skill moves          +0.81
+  PHY                  +0.80
+
+Sample guesses (final model, first 8 players):
+  row    0  actual  71  guess  70.5  error -0.5
+  row    1  actual  77  guess  75.9  error -1.1
+  row    2  actual  65  guess  65.0  error -0.0
+  row    3  actual  66  guess  67.8  error +1.8
+  row    4  actual  67  guess  64.7  error -2.3
+  row    5  actual  70  guess  68.6  error -1.4
+  row    6  actual  71  guess  72.2  error +1.2
+  row    7  actual  72  guess  74.7  error +2.7
