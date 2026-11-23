@@ -1,0 +1,30 @@
+24 unusually good young players (age <= 25.0, OVR z-score > 2 vs same-age peers)
+     OVR+  Age-         z
+231    85    24  2.682158
+724    85    24  2.682158
+294    82    22  2.630106
+926    81    22  2.479377
+311    75    20  2.436447
+21     82    25  2.401181
+432    74    19  2.357007
+795    74    19  2.357007
+588    77    21  2.338106
+753    80    22  2.328649
+743    74    20  2.272510
+698    74    20  2.272510
+919    82    24  2.225659
+728    76    21  2.183537
+219    79    22  2.177920
+14     78    23  2.139727
+763    78    23  2.139727
+971    70    18  2.110648
+144    73    20  2.108572
+838    73    20  2.108572
+Player 919: OVR 82, age 24, z=2.45 -> WORTH A CLOSER LOOK
+Player 926: OVR 81, age 22, z=2.62 -> WORTH A CLOSER LOOK
+Player 990: OVR 80, age 24, z=2.13 -> WORTH A CLOSER LOOK
+
+3 of 100 incoming reports flagged (age <= 25.0, OVR z > 2 vs age peers)
+
+Shortlist: 21 players, best OVR 85, youngest age 19
+0 of 100 incoming reports beat the whole shortlist
