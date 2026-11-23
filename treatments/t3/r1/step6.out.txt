@@ -1,0 +1,15 @@
+1000 players. OVR by skill-move level (raw):
+skill moves     n  mean OVR  mean age
+          1   126      64.7      26.8
+          2   470      64.6      25.0
+          3   341      68.3      25.8
+          4    62      73.5      26.7
+          5     1      86.0      27.0
+
+comparison                                      rho        p            95% CI
+raw: skill moves vs OVR                        0.30   0.0001    [+0.25, +0.36]
+age-adjusted (both vs quadratic age)           0.32   0.0001    [+0.26, +0.37]
+
+Controlling for all other attributes + age: each extra skill move = +1.07 OVR points [95% CI +0.72, +1.41]
+
+Verdict: yes: higher skill moves go with higher ratings, even after controlling for age and other attributes.
