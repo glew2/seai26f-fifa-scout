@@ -1,0 +1,11 @@
+Average OVR by skill-move stars:
+  1 stars: n=126  avg OVR=64.7
+  2 stars: n=470  avg OVR=64.6
+  3 stars: n=341  avg OVR=68.3
+  4 stars: n= 62  avg OVR=73.5
+  5 stars: n=  1  avg OVR=86.0
+Rank correlation skill moves vs OVR: rho=0.30, p=6.4e-23
+After removing age effects: rho=0.32, p=1.6e-24
+Permutation p (2000 shuffles): 0.0000
+Verdict: yes, more skill moves go with higher ratings
+Caveat: association only; skill moves may reflect overall talent, not cause it.
