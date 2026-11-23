@@ -1,0 +1,23 @@
+Loaded 1000 players; 300 past reports, 700 new reports arriving one at a time
+
+Shortlist (row, age, predicted rating):
+  row  396  age 32  pred 67.9
+  row  171  age 24  pred 72.3
+  row   15  age 25  pred 74.5
+  row  199  age 25  pred 73.8
+  row  342  age 28  pred 69.4
+  row  590  age 34  pred 77.1
+
+Bar to beat: rating >= 77.1 and age <= 24
+
+Live feed (alerts only; the winner joins the shortlist, raising the bar):
+  ALERT report #38: row 469 age 24 pred 77.5 (true OVR 78) beats all 6 shortlisted players
+  ALERT report #350: row 990 age 24 pred 81.3 (true OVR 80) beats all 7 shortlisted players
+  ALERT report #373: row 724 age 24 pred 82.4 (true OVR 85) beats all 8 shortlisted players
+
+Processed 700 reports, avg decision time 0.009 ms
+Alerts: 3; disagreements with brute-force check: 0
+Shortlist now has 9 players; bar: rating >= 82.4, age <= 24
+
+Usage: mon = ShortlistMonitor(Ridge(feats, 10).fit(past), shortlist); alert, pred = mon.submit(id, {'Finishing': 80, ..., 'Age-': 19})
+Done in 0.1s
