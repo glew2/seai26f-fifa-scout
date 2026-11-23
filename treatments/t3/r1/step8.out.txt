@@ -1,0 +1,5 @@
+Shortlist (10): OVR 82/age 22, OVR 80/age 22, OVR 79/age 22, OVR 77/age 21, OVR 74/age 19, OVR 74/age 19, OVR 75/age 20, OVR 76/age 21, OVR 78/age 23, OVR 78/age 23
+
+200 reports screened one by one, 0 alerts
+synthetic star (OVR 83, age 18): dominates=True, outrates=True
+sample report 0: dominates=False, outrates=False
