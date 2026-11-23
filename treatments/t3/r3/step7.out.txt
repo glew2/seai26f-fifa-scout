@@ -1,0 +1,21 @@
+Baseline from 800 players. Streaming 200 new reports:
+
+#  2 row  528: LOOK CLOSER  age 39 OVR 77 (expected 66.1, z +2.14) - far above the age trend
+# 13 row  248: LOOK CLOSER  age 27 OVR 79 (expected 68.2, z +2.13) - far above the age trend
+# 24 row  841: LOOK CLOSER  age 25 OVR 77 (expected 66.7, z +2.03) - far above the age trend
+# 61 row   98: LOOK CLOSER  age 21 OVR 75 (expected 62.2, z +2.52) - young and far above the age trend
+# 99 row  868: LOOK CLOSER  age 27 OVR 79 (expected 68.2, z +2.13) - far above the age trend
+#100 row  131: LOOK CLOSER  age 27 OVR 88 (expected 68.2, z +3.90) - far above the age trend
+#101 row  949: LOOK CLOSER  age 28 OVR 82 (expected 68.7, z +2.61) - far above the age trend
+#116 row  119: LOOK CLOSER  age 27 OVR 84 (expected 68.2, z +3.11) - far above the age trend
+#137 row  128: LOOK CLOSER  age 17 OVR 69 (expected 55.5, z +2.65) - young and far above the age trend
+#143 row  510: LOOK CLOSER  age 32 OVR 82 (expected 69.6, z +2.44) - far above the age trend
+#160 row  177: LOOK CLOSER  age 21 OVR 73 (expected 62.2, z +2.13) - young and far above the age trend
+#167 row  755: LOOK CLOSER  age 29 OVR 87 (expected 69.1, z +3.51) - far above the age trend
+#182 row  314: LOOK CLOSER  age 23 OVR 75 (expected 64.7, z +2.03) - young and far above the age trend
+#184 row  600: LOOK CLOSER  age 19 OVR 72 (expected 59.1, z +2.53) - young and far above the age trend
+#190 row  277: LOOK CLOSER  age 26 OVR 81 (expected 67.5, z +2.65) - far above the age trend
+#192 row    9: LOOK CLOSER  age 25 OVR 77 (expected 66.7, z +2.03) - far above the age trend
+#195 row  763: LOOK CLOSER  age 23 OVR 78 (expected 64.7, z +2.62) - young and far above the age trend
+
+17/200 flagged for a closer look
