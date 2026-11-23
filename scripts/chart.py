@@ -54,15 +54,15 @@ ax.tick_params(axis="y", colors=MUTED, length=0)
 ax.tick_params(axis="x", length=0)
 ax.yaxis.grid(True, color=GRID, linewidth=1, zorder=0)
 top = max(max(v) for v in data.values())
-ax.set_ylim(0, (int(top / 20) + 1) * 20)
+ax.set_ylim(0, (int(top * 1.1 / 20) + 1) * 20)
 for side in ("top", "right", "left"):
   ax.spines[side].set_visible(False)
 ax.spines["bottom"].set_color("#BDBDBD")
 
 fig.suptitle("New lines of code per step", x=0.06, y=0.95, ha="left", fontsize=18, color=INK)
-ax.legend(loc="upper left", bbox_to_anchor=(0, 1.12), ncol=2, frameon=False,
+ax.legend(loc="lower left", bbox_to_anchor=(0, 1.02), ncol=2, frameon=False,
           labelcolor=INK, handlelength=1, handleheight=1, columnspacing=2)
-fig.subplots_adjust(left=0.08, right=0.97, top=0.78, bottom=0.12)
+fig.subplots_adjust(left=0.08, right=0.97, top=0.76, bottom=0.12)
 
 out = ROOT / "results" / "new_lines_per_step.png"
 fig.savefig(out, facecolor="white")
