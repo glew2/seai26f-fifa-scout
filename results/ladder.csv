@@ -34,3 +34,4 @@ t2,1,8,Tell me as soon as a new scouting report beats everyone on my shortlist,2
 t2,2,1,Find me unusually good young players,50,1,1423,1310,0.0148,10.1,0.1,sonnet
 t2,2,2,"Group players into types (finishers, playmakers, destroyers...) even though we lost the position labels",43,1,2448,1204,0.0218,9.5,5.7,sonnet
 t2,2,3,Guess a player's overall rating from his stats,50,1,3352,1508,0.0285,10.7,0.3,sonnet
+t2,2,4,"Given a new player's stats, tell me what type of player he is",36,1,4499,901,0.027,7.5,4.1,sonnet

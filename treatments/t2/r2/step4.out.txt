@@ -1,0 +1,21 @@
+New player classification:
+
+Player 1 (age 34, OVR 71): Type 3 (54 players), distance 3.17
+  type's strongest stats: GK Positioning, GK Handling, GK Diving, GK Reflexes
+  runner-up: Type 4 (distance 10.72)
+
+Player 2 (age 26, OVR 77): Type 5 (269 players), distance 3.75
+  type's strongest stats: Vision, PAS, Long Passing, Curve
+  runner-up: Type 1 (distance 7.38)
+
+Player 3 (age 25, OVR 65): Type 1 (163 players), distance 3.69
+  type's strongest stats: Finishing, Penalties, Volleys, SHO
+  runner-up: Type 4 (distance 5.53)
+
+Player 4 (age 30, OVR 66): Type 5 (269 players), distance 3.55
+  type's strongest stats: Vision, PAS, Long Passing, Curve
+  runner-up: Type 4 (distance 4.15)
+
+Player 5 (age 24, OVR 67): Type 2 (211 players), distance 4.45
+  type's strongest stats: Sliding Tackle, Def Awareness, DEF, Standing Tackle
+  runner-up: Type 4 (distance 5.65)
