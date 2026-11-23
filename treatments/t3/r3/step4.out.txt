@@ -1,0 +1,10 @@
+Fitted 4 player types on 900 players: Destroyer, Goalkeeper, Finisher, Finisher (2)
+
+row  993 (OVR 70, age 27): Destroyer              conf 0.43  next: Finisher (2)           best stats: Aggression=77, PHY=76, DEF=69
+row  859 (OVR 66, age 25): Finisher (2)           conf 0.53  next: Destroyer              best stats: Crossing=73, Agility=79, PAS=69
+row  298 (OVR 66, age 25): Finisher (2)           conf 0.39  next: Destroyer              best stats: Strength=89, Weak foot=4, Jumping=85
+row  553 (OVR 67, age 34): Destroyer              conf 0.26  next: Finisher (2)           best stats: Strength=87, PHY=80, Aggression=74
+row  672 (OVR 68, age 28): Finisher (2)           conf 0.60  next: Destroyer              best stats: Penalties=66, Balance=80, Acceleration=81
+row  971 (OVR 70, age 18): Finisher (2)           conf 0.42  next: Destroyer              best stats: Finishing=74, PAC=81, Penalties=68
+row   27 (OVR 67, age 26): Finisher (2)           conf 0.47  next: Destroyer              best stats: Stamina=88, PHY=78, Vision=69
+row  231 (OVR 85, age 24): Finisher (2)           conf 0.40  next: Destroyer              best stats: Weak foot=5, DRI=86, Reactions=85
