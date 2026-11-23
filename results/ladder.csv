@@ -21,3 +21,4 @@ t1,3,3,Guess a player's overall rating from his stats,149,1,6140,3450,0.0591,21.
 t1,3,4,"Given a new player's stats, tell me what type of player he is",99,1,9025,2955,0.0656,20.7,9.7,sonnet
 t1,3,5,"Are our top young prospects really better than the rest, or did we just get lucky?",110,1,11227,3642,0.0813,27.5,0.8,sonnet
 t1,3,6,Do players with more skill moves (fancy dribbling tricks) really have higher ratings?,152,1,13659,3435,0.089,23.2,2.9,sonnet
+t1,3,7,"As new scouting reports come in one at a time, tell me right away if each player is worth a closer look",110,1,16523,2805,0.0941,20.6,0.1,sonnet

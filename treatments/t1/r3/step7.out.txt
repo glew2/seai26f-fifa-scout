@@ -1,0 +1,54 @@
+Streaming 1000 scouting reports one at a time (age-trend check starts after 40 reports).
+
+=== Live verdicts (first 25 reports) ===
+   #   Row  Age  OVR  Verdict
+   1   373   25   76  LOOK CLOSER: on the OVR/age frontier
+   2   423   20   59  LOOK CLOSER: on the OVR/age frontier
+   3    66   21   66  LOOK CLOSER: on the OVR/age frontier
+   4   241   25   68  LOOK CLOSER: within 1 OVR of frontier
+   5   499   25   74  LOOK CLOSER: within 1 OVR of frontier
+   6   913   27   66  LOOK CLOSER: within 1 OVR of frontier
+   7   650   28   63  LOOK CLOSER: within 1 OVR of frontier
+   8   955   22   63  LOOK CLOSER: within 1 OVR of frontier
+   9   354   27   71  LOOK CLOSER: within 1 OVR of frontier
+  10   310   27   78  LOOK CLOSER: on the OVR/age frontier
+  11   221   22   79  LOOK CLOSER: on the OVR/age frontier
+  12   926   22   56  pass
+  13   301   26   71  LOOK CLOSER: within 1 OVR of frontier
+  14   220   26   58  LOOK CLOSER: within 1 OVR of frontier
+  15   293   18   58  LOOK CLOSER: on the OVR/age frontier
+  16   834   19   56  pass
+  17   930   22   65  LOOK CLOSER: within 1 OVR of frontier
+  18   580   22   66  LOOK CLOSER: within 1 OVR of frontier
+  19   452   19   61  LOOK CLOSER: on the OVR/age frontier
+  20   727   20   60  LOOK CLOSER: within 1 OVR of frontier
+  21   879   33   60  LOOK CLOSER: within 1 OVR of frontier
+  22   188   32   66  LOOK CLOSER: within 1 OVR of frontier
+  23   998   22   66  LOOK CLOSER: within 1 OVR of frontier
+  24   224   27   69  LOOK CLOSER: within 1 OVR of frontier
+  25   535   33   70  LOOK CLOSER: within 1 OVR of frontier
+
+=== Flag rate as the stream grows ===
+  reports    1- 200: 188 flagged (94%)
+  reports  201- 400: 185 flagged (92%)
+  reports  401- 600: 182 flagged (91%)
+  reports  601- 800: 160 flagged (80%)
+  reports  801-1000:  69 flagged (34%)
+
+=== Check against hindsight (full-data step-1 style outliers) ===
+  Total flagged: 784 of 1000 (78.4%)
+  Hindsight young overperformers after warm-up: 15; caught live: 15 (100%)
+  Final frontier size: 11
+
+=== Strongest flagged players in the stream (by age-trend z, hindsight) ===
+  Row  Age  OVR      z
+   98   26   88   3.38
+  133   27   88   3.28
+  233   24   85   3.11
+  726   24   85   3.11
+  395   27   86   2.96
+  419   32   89   2.92
+  757   29   87   2.91
+  296   22   82   2.84
+
+Use Screener().process(ovr, age) per new report: returns (flag, reasons, z) using only earlier players.
