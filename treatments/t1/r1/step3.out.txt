@@ -1,0 +1,40 @@
+Loaded 1000 players
+
+Train 800 players, test 200 players (held out)
+
+Baseline (always guess 66.6): test RMSE 7.56
+
+Stats only      : lambda=10 (CV RMSE 2.13) | test RMSE 2.30, MAE 1.73, R2 0.907, within 3 OVR: 86%
+Stats + age      : lambda=10 (CV RMSE 2.12) | test RMSE 2.30, MAE 1.75, R2 0.907, within 3 OVR: 88%
+
+Most influential stats (standardized weights):
+  Reactions            +2.55
+  DRI                  +1.80
+  PAS                  +1.59
+  Ball Control         +1.57
+  Heading Accuracy     +1.34
+  Dribbling            -1.09
+  Positioning          -1.07
+  Skill moves          +0.84
+  PHY                  +0.83
+  Composure            +0.83
+
+Biggest misses on held-out players (row, actual, guess):
+  row   46  actual 75  guess 66.6
+  row   44  actual 68  guess 59.8
+  row  234  actual 56  guess 63.2
+  row  738  actual 71  guess 64.3
+  row  103  actual 74  guess 67.6
+
+Sample guesses on held-out players:
+  row  actual   guess
+  930      73    73.6
+  736      68    67.8
+  739      67    66.9
+    3      66    67.7
+  908      62    61.3
+  161      57    59.2
+  445      56    54.9
+  931      58    56.5
+
+To guess for a new player: build a dict with the stat columns and call final.predict(player).
