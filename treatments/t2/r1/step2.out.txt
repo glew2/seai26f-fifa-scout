@@ -1,0 +1,25 @@
+Player types from 1000 players (k-means on PAC, SHO, PAS, DRI, DEF, PHY, GK Diving)
+
+Type 0: high SHO + PAS | n=40 avg OVR 56.6 avg Age 23.5
+  profile (z): PAC -1.03, SHO +0.12, PAS -0.31, DRI -0.60, DEF -1.45, PHY -1.02, GK Diving -3.38
+  best: OVR 64 Age 29
+
+Type 1: high PAS + DRI | n=187 avg OVR 74.6 avg Age 27.8
+  profile (z): PAC +0.67, SHO +1.09, PAS +1.30, DRI +1.24, DEF +0.32, PHY +0.53, GK Diving +0.67
+  best: OVR 89 Age 32
+
+Type 2: high PAC + SHO | n=177 avg OVR 62.8 avg Age 23.1
+  profile (z): PAC +0.42, SHO +0.19, PAS -0.07, DRI +0.17, DEF -0.78, PHY -1.38, GK Diving +0.01
+  best: OVR 77 Age 21
+
+Type 3: high DEF + PHY | n=182 avg OVR 62.7 avg Age 24.8
+  profile (z): PAC -0.92, SHO -1.44, PAS -1.23, DRI -1.47, DEF +0.62, PHY +0.24, GK Diving +0.04
+  best: OVR 77 Age 25
+
+Type 4: high SHO + PHY | n=142 avg OVR 66.4 avg Age 26.5
+  profile (z): PAC +0.10, SHO +0.80, PAS -0.34, DRI +0.12, DEF -1.23, PHY +0.33, GK Diving -0.07
+  best: OVR 78 Age 30
+
+Type 5: high DEF + PHY | n=272 avg OVR 67.1 avg Age 26.2
+  profile (z): PAC -0.02, SHO -0.35, PAS +0.20, DRI +0.05, DEF +0.74, PHY +0.35, GK Diving +0.04
+  best: OVR 88 Age 27
