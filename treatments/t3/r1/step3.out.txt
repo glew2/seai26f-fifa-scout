@@ -1,0 +1,23 @@
+1000 players, OVR mean 66.4 sd 7.0
+ model   MAE  RMSE     R2
+ ridge  1.71  2.17  0.903
+   gbm  1.10  1.47  0.956
+ blend  1.20  1.56  0.950
+within 2 OVR points: 85%, within 5: 99%
+
+Top drivers of OVR (standardized ridge coefficient):
+  Reactions        +2.52
+  DRI              +1.85
+  Ball Control     +1.67
+  PAS              +1.61
+  Heading Accuracy +1.43
+  Positioning      -1.16
+  Dribbling        -1.09
+  Short Passing    +0.92
+
+  row actual  guess
+    0     71   70.8
+    1     77   77.0
+    2     65   64.2
+    3     66   66.4
+    4     67   65.1
