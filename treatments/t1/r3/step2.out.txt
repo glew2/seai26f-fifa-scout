@@ -1,0 +1,49 @@
+Players: 1000; clustering on 13 style features: PAC, SHO, PAS, DRI, DEF, PHY, Heading Accuracy, Crossing, Vision, Interceptions, Finishing, Stamina, GK
+
+Choosing number of types (silhouette, higher is better):
+  k=3: silhouette=0.288, inertia=7463
+  k=4: silhouette=0.272, inertia=6159
+  k=5: silhouette=0.283, inertia=5261
+  k=6: silhouette=0.250, inertia=4700
+  k=7: silhouette=0.241, inertia=4283
+  k=8: silhouette=0.233, inertia=3993
+Chosen k=5 (silhouette 0.283)
+
+=== Player types ===
+
+[Playmaker]  323 players (32.3%)
+  avg OVR 71.4, avg age 26.9
+  strongest: Vision (66), PAS (67), Crossing (64)
+  weakest:   PAC, GK
+  typical players (CSV row: age/OVR): 733: 32/65, 258: 25/73, 708: 31/67
+  top young prospect (<=21): row 730, age 21, OVR 76
+
+[Finisher / Striker]  277 players (27.7%)
+  avg OVR 64.1, avg age 24.1
+  strongest: Finishing (62), SHO (60), PAC (71)
+  weakest:   Interceptions, DEF
+  typical players (CSV row: age/OVR): 577: 18/61, 627: 23/65, 117: 22/65
+  top young prospect (<=21): row 590, age 21, OVR 77
+
+[Destroyer / Ball-winner]  274 players (27.4%)
+  avg OVR 63.8, avg age 25.0
+  strongest: DEF (62), Interceptions (61), Heading Accuracy (60)
+  weakest:   DRI, SHO
+  typical players (CSV row: age/OVR): 515: 25/61, 911: 30/59, 322: 23/58
+  top young prospect (<=21): row 67, age 20, OVR 69
+
+[Pacey Dribbler / Winger]  64 players (6.4%)
+  avg OVR 58.8, avg age 24.5
+  strongest: SHO (58), PAS (57), DRI (60)
+  weakest:   Stamina, GK
+  typical players (CSV row: age/OVR): 238: 25/59, 790: 25/57, 217: 23/58
+  top young prospect (<=21): row 355, age 20, OVR 61
+
+[Goalkeeper]  62 players (6.2%)
+  avg OVR 70.7, avg age 29.3
+  strongest: GK (70), SHO (69), PAS (68)
+  weakest:   Stamina, Heading Accuracy
+  typical players (CSV row: age/OVR): 872: 31/72, 286: 35/70, 431: 32/69
+  top young prospect (<=21): row 255, age 21, OVR 73
+
+Types are data-driven groups; labels are inferred from each group's strongest attributes.
