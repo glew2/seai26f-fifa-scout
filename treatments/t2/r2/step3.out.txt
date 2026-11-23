@@ -1,0 +1,22 @@
+Ridge regression of OVR on 42 skill stats (train 800, test 200)
+  test MAE 1.67 (guessing the mean: 5.63), RMSE 2.14, R^2 0.912
+
+Most influential stats (standardized weight):
+  Reactions: +2.45
+  PAS: +1.99
+  DRI: +1.98
+  Ball Control: +1.73
+  Heading Accuracy: +1.49
+  Dribbling: -1.41
+  Positioning: -1.37
+  Long Passing: -1.00
+
+Sample test predictions:
+  row 698: actual 48, predicted 46.0
+  row 967: actual 72, predicted 70.7
+  row 549: actual 72, predicted 70.1
+  row 651: actual 63, predicted 59.9
+  row 589: actual 73, predicted 72.2
+  row 48: actual 75, predicted 66.0
+  row 226: actual 51, predicted 48.9
+  row 716: actual 72, predicted 72.4
