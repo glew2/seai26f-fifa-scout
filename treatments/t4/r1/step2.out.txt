@@ -1,0 +1,7 @@
+Player types (clusters), described by their standout attributes:
+type 0: n=185  avg OVR=74.0  avg age=27.5  strongest: Vision, PAS, Shot Power, Curve
+type 1: n=184  avg OVR=63.1  avg age=24.7  strongest: Sliding Tackle, Standing Tackle, Def Awareness, DEF
+type 2: n=240  avg OVR=64.0  avg age=24.3  strongest: Finishing, Volleys, Penalties, Positioning
+type 3: n= 62  avg OVR=58.6  avg age=24.3  strongest: SHO, PAS, DRI, PAC
+type 4: n= 64  avg OVR=70.5  avg age=29.3  strongest: GK Positioning, GK Handling, GK Diving, GK Reflexes
+type 5: n=265  avg OVR=66.4  avg age=25.6  strongest: Sliding Tackle, Interceptions, Standing Tackle, Def Awareness
