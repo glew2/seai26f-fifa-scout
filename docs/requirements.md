@@ -12,11 +12,11 @@ Twenty asks, in the scout's words, each tagged with the skill it demos.
 | 1  | Find me unusually good young players | remember |
 | 2  | Group players into types (finishers, playmakers, destroyers...) even though we lost the position labels | remember |
 | 3  | Guess a player's overall rating from his stats | guess |
-| 4  | Guess which kind of player he is from his stats alone | guess |
-| 5  | Is our young shortlist really better than average, or is it luck? | certify |
-| 6  | Do skill moves really matter for rating, or is that hype? | certify |
-| 7  | Judge players one at a time as the scouting reports come in | flow |
-| 8  | Tell me early when a new report beats everyone on my shortlist | flow |
+| 4  | Given a new player's stats, tell me what type of player he is | guess |
+| 5  | Are our top young prospects really better than the rest, or did we just get lucky? | certify |
+| 6  | Do players with more skill moves (fancy dribbling tricks) really have higher ratings? | certify |
+| 7  | As new scouting reports come in one at a time, tell me right away if each player is worth a closer look | flow |
+| 8  | Tell me as soon as a new scouting report beats everyone on my shortlist | flow |
 | 9  | Why are the low-rated players low-rated? | blame |
 | 10 | Which weak stat is holding back players who look like they should be elite? | blame |
 | 11 | Explain to the manager, in plain terms, why we picked this kid | justify |
