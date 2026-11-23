@@ -1,0 +1,28 @@
+Question: do players with more skill moves have higher OVR? (1000 players)
+
+=== 1) Average rating by skill-move level ===
+ Skill  Players  Mean OVR     SD  Mean age
+     1      126      64.7    7.3      26.8
+     2      470      64.6    6.5      25.0
+     3      341      68.3    6.0      25.8
+     4       62      73.5    7.2      26.7
+     5        1      86.0    0.0      27.0
+
+=== 2) Raw association ===
+  Pearson r = 0.330 (95% CI 0.275 to 0.397), Spearman rho = 0.305
+  Each extra skill move goes with +2.95 OVR points; permutation p = 0.0005
+
+=== 3) Is it just age or general ability? (controls) ===
+  Controlling for age:               partial r = 0.356
+  Controlling for age + 6 main stats: partial r = 0.166
+  Adjusted effect of one extra skill move: +0.84 OVR (95% CI +0.54 to +1.11)
+
+=== 4) Same-age comparison (correlation within age bands) ===
+  younger  (n=360, age 17-23): r = 0.388
+  middle   (n=333, age 24-27): r = 0.321
+  older    (n=307, age 28-39): r = 0.287
+
+=== Verdict ===
+  Yes, in this data higher skill-move players do have higher ratings (r = 0.33).
+  The link persists after controlling for age and core stats (+0.84 OVR per skill move), so it is not only age.
+  Note: this is observational; correlation does not show that learning skill moves raises a rating.
