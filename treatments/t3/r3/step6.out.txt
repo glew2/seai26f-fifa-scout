@@ -1,0 +1,13 @@
+1000 players: OVR by skill moves (1-5 stars)
+
+skill moves players  avg OVR
+          1     126     64.7
+          2     470     64.6
+          3     341     68.3
+          4      62     73.5
+          5       1     86.0
+
+Spearman rho = +0.30  95% CI [+0.24, +0.36]  p=0.0002
+After controlling for all other stats and age: partial r = +0.20  p=0.0002
+
+Verdict: yes - more skill moves go with higher ratings, even beyond what other stats explain.
