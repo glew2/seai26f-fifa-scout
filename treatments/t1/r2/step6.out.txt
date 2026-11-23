@@ -1,0 +1,24 @@
+Loaded 1000 players
+
+1) Average rating by number of skill moves:
+  stars  players  avg OVR  avg age
+      1      126     64.7     26.8
+      2      470     64.6     25.0
+      3      341     68.3     25.8
+      4       62     73.5     26.7
+      5        1     86.0     27.0
+
+2) Raw association: Pearson r = +0.330, Spearman rho = +0.305
+  permutation test p = 0.0005
+  simple slope: +2.95 OVR per extra skill-move star, 95% CI [+2.40, +3.56]
+
+3) Is it just a side effect of other things? (adjusted slopes)
+  controlling for age:                         +2.88 OVR per star
+  controlling for age + dribbling/control/agility: +0.37 95% CI [-0.35, +1.06]
+  controlling for all 42 other stats:           +1.07 OVR per star
+
+Verdict:
+  Yes - players with more skill moves do have higher ratings (about +3.0 OVR per star, p = 0.0005).
+  After accounting for related stats the extra effect is small or unclear:
+  skill moves mostly go along with generally skilled players.
+  Note: this is an association, not proof that adding skill moves raises a rating.
