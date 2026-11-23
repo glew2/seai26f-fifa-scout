@@ -1,0 +1,29 @@
+Loaded 1000 players
+
+Pareto front (max OVR, min Age):
+  OVR 89  Age 32
+  OVR 88  Age 26
+  OVR 85  Age 24
+  OVR 82  Age 22
+  OVR 77  Age 21
+  OVR 75  Age 20
+  OVR 74  Age 19
+  OVR 70  Age 18
+  OVR 69  Age 17
+
+Unusually good for their age (residual z >= 2, age <= median):
+  OVR 85  Age 24  z=3.11
+  OVR 85  Age 24  z=3.11
+  OVR 82  Age 22  z=2.84
+  OVR 81  Age 22  z=2.68
+  OVR 82  Age 24  z=2.64
+  OVR 82  Age 25  z=2.53
+  OVR 80  Age 22  z=2.53
+  OVR 79  Age 22  z=2.37
+  OVR 80  Age 24  z=2.32
+  OVR 80  Age 25  z=2.22
+  OVR 80  Age 25  z=2.22
+  OVR 77  Age 21  z=2.15
+  OVR 78  Age 23  z=2.10
+  OVR 78  Age 23  z=2.10
+  OVR 78  Age 24  z=2.00
