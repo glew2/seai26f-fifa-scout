@@ -1,0 +1,12 @@
+Unusually good young players (OVR far above age-expected):
+row  OVR  Age  z-score
+ 724   85   24    3.05
+ 231   85   24    3.05
+ 294   82   22    2.92
+ 926   81   22    2.76
+ 753   80   22    2.59
+ 919   82   24    2.56
+ 219   79   22    2.43
+  21   82   25    2.41
+ 588   77   21    2.32
+ 795   74   19    2.31

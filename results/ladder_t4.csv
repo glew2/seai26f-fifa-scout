@@ -1,0 +1,2 @@
+treatment,run,step,ask,new_loc,runs_ok,in_tokens,out_tokens,cost_usd,llm_secs,run_secs,model
+t4,1,1,Find me unusually good young players,25,1,59508,983,0.0409,18.7,0.2,claude-sonnet-5-5
