@@ -1,0 +1,16 @@
+1000 players
+skill moves     n  avg OVR  avg age
+          1   126     64.7     26.8
+          2   470     64.6     25.0
+          3   341     68.3     25.8
+          4    62     73.5     26.7
+          5     1     86.0     27.0
+
+Raw rank correlation skill moves vs OVR: +0.30  95% CI [+0.24,+0.37]  permutation p=0.0002
+Raw slope: +2.95 OVR per extra skill move
+Age-adjusted slope: +2.75 OVR per extra skill move  95% CI [+2.27,+3.24]
+Age band 1: skill>=3 minus skill<=2 avg OVR = +5.2 (99 vs 182 players)
+Age band 2: skill>=3 minus skill<=2 avg OVR = +4.5 (130 vs 202 players)
+Age band 3: skill>=3 minus skill<=2 avg OVR = +2.9 (175 vs 212 players)
+
+Verdict: YES: more skill moves go with higher ratings (association only; skill moves don't necessarily cause higher OVR).
