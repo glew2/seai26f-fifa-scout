@@ -1,2 +1,3 @@
 treatment,run,step,ask,new_loc,runs_ok,in_tokens,out_tokens,cost_usd,llm_secs,run_secs,model
 t1,1,1,Find me unusually good young players,69,1,1378,1519,0.0207,12.0,0.2,sonnet
+t1,1,2,"Group players into types (finishers, playmakers, destroyers...) even though we lost the position labels",155,1,2607,3373,0.0442,21.9,28.2,sonnet

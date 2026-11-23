@@ -1,0 +1,42 @@
+Loaded 1000 players
+
+Choosing number of types (silhouette, higher is better):
+  k=4: 0.223
+  k=5: 0.232
+  k=6: 0.215
+  k=7: 0.200
+  k=8: 0.193
+
+Using k=5 player types
+
+== Destroyer/Powerhouse ==  players: 326
+   avg OVR 63.8, avg age 24.8
+   defining traits (z-score): Sliding Tackle (+0.7), Standing Tackle (+0.7), Def Awareness (+0.7), Interceptions (+0.6), Aggression (+0.4)
+   top examples (row, age, OVR): #626 (33, 81); #219 (22, 79); #868 (27, 79)
+
+== Playmaker ==  players: 290
+   avg OVR 72.2, avg age 27.3
+   defining traits (z-score): Vision (+1.0), Curve (+0.9), Shot Power (+0.9), Composure (+0.9), Long Passing (+0.9)
+   top examples (row, age, OVR): #96 (26, 88); #131 (27, 88); #755 (29, 87)
+
+== Finisher ==  players: 258
+   avg OVR 64.1, avg age 24.2
+   defining traits (z-score): Finishing (+0.8), Volleys (+0.7), Penalties (+0.6), Positioning (+0.6), Skill moves (+0.6)
+   top examples (row, age, OVR): #588 (21, 77); #311 (20, 75); #677 (24, 75)
+
+== Destroyer ==  players: 64
+   avg OVR 58.8, avg age 24.5
+   defining traits (z-score): Strength (-0.8), Weak foot (-0.9), Shot Power (-1.1), Jumping (-1.3), Reactions (-1.3)
+   top examples (row, age, OVR): #289 (26, 65); #809 (27, 65); #679 (28, 65)
+
+== Goalkeeper ==  players: 62
+   avg OVR 70.7, avg age 29.3
+   defining traits (z-score): GK Positioning (+2.1), GK Handling (+2.1), GK Diving (+1.9), GK Reflexes (+1.9), GK Kicking (+1.8)
+   top examples (row, age, OVR): #417 (32, 89); #121 (31, 80); #875 (30, 79)
+
+Best young prospect in each type (age <= 21, highest OVR):
+  Destroyer/Powerhouse         row   84  age 21  OVR 70
+  Playmaker                    row  728  age 21  OVR 76
+  Finisher                     row  588  age 21  OVR 77
+  Destroyer                    row  353  age 20  OVR 61
+  Goalkeeper                   row  253  age 21  OVR 73
