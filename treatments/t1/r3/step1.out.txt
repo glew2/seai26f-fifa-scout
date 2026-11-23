@@ -1,0 +1,43 @@
+Players: 1000
+Age range: 17-39, OVR range: 48-89
+
+=== Pareto-optimal players (no one is both higher rated and younger) ===
+  Row  Age  OVR
+  130   17   69
+  973   18   70
+  434   19   74
+  797   19   74
+  313   20   75
+  590   21   77
+  296   22   82
+  233   24   85
+  726   24   85
+   98   26   88
+  419   32   89
+
+OVR vs Age trend: OVR ~ 49.75 + 0.652*Age (residual sd 6.30)
+=== Young (age <= 25) players with OVR unusually high for their age (z >= 2) ===
+  Row  Age  OVR      z
+  233   24   85   3.11
+  726   24   85   3.11
+  296   22   82   2.84
+  928   22   81   2.68
+  921   24   82   2.64
+   23   25   82   2.53
+  755   22   80   2.53
+  221   22   79   2.37
+  992   24   80   2.32
+  111   25   80   2.22
+  685   25   80   2.22
+  590   21   77   2.15
+   16   23   78   2.10
+  765   23   78   2.10
+  365   24   78   2.00
+  471   24   78   2.00
+(16 such players; showing up to 25)
+
+=== Shortlist: Pareto-optimal AND statistically unusual ===
+Row 233: Age 24, OVR 85, z=3.11
+Row 726: Age 24, OVR 85, z=3.11
+Row 296: Age 22, OVR 82, z=2.84
+Row 590: Age 21, OVR 77, z=2.15
