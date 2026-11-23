@@ -1,0 +1,21 @@
+1000 players -> 4 types (silhouette 0.27)
+
+Type 0: 64 players, avg OVR 70.5, avg age 29.3
+  signature: GK Positioning (+2.0), GK Handling (+2.0), GK Diving (+1.9), GK Reflexes (+1.8), GK Kicking (+1.8)
+  weakest:   Ball Control (-2.1), Heading Accuracy (-2.1), Dribbling (-2.1)
+  top rows:  417 (OVR 89, age 32), 121 (OVR 80, age 31), 875 (OVR 79, age 30)
+
+Type 1: 348 players, avg OVR 63.3, avg age 24.7
+  signature: Sliding Tackle (+0.6), Standing Tackle (+0.5), Def Awareness (+0.5), Interceptions (+0.5), DEF (+0.5)
+  weakest:   SHO (-1.1), DRI (-0.9), PAS (-0.8)
+  top rows:  131 (OVR 88, age 27), 616 (OVR 85, age 31), 626 (OVR 81, age 33)
+
+Type 2: 62 players, avg OVR 58.6, avg age 24.3
+  signature: SHO (+0.3), PAS (-0.2), DRI (-0.4), PAC (-0.8), Strength (-0.8)
+  weakest:   GK Positioning (-2.5), GK Diving (-2.5), GK Reflexes (-2.5)
+  top rows:  313 (OVR 65, age 32), 289 (OVR 65, age 26), 809 (OVR 65, age 27)
+
+Type 3: 526 players, avg OVR 68.9, avg age 25.9
+  signature: Finishing (+0.8), Long Shots (+0.7), Volleys (+0.7), Positioning (+0.7), Shot Power (+0.7)
+  weakest:   DEF (-0.1), Strength (-0.1), PHY (-0.0)
+  top rows:  96 (OVR 88, age 26), 796 (OVR 87, age 30), 755 (OVR 87, age 29)
