@@ -1,0 +1,54 @@
+Players: 1000; predicting OVR+ from 42 stat columns (age excluded)
+Train 800 / test 200
+
+Ridge strength selection (5-fold CV RMSE on training data):
+  lambda=0.1   : RMSE 2.198
+  lambda=1     : RMSE 2.194
+  lambda=10    : RMSE 2.180
+  lambda=30    : RMSE 2.191
+  lambda=100   : RMSE 2.300
+  lambda=300   : RMSE 2.609
+  lambda=1000  : RMSE 3.306
+Chosen lambda = 10
+
+=== Held-out test performance ===
+  Baseline (always guess 66.7): RMSE 6.32, MAE 4.92
+  Ridge model:                      RMSE 2.23, MAE 1.74, R^2 0.869
+  Within 1 point: 34.5%   within 3 points: 85.0%
+
+=== Most influential stats (standardized weights) ===
+  Reactions               2.65
+  DRI                     1.94
+  PAS                     1.49
+  Ball Control            1.35
+  Heading Accuracy        1.35
+  Positioning            -1.14
+  Composure               0.90
+  Short Passing           0.87
+  Skill moves             0.84
+  Acceleration           -0.82
+
+=== Sample guesses (test players) ===
+  Row  Actual   Guess  Error
+  766      65    64.1   -0.9
+  733      65    71.3   +6.3
+  212      68    67.2   -0.8
+  144      72    74.6   +2.6
+  529      70    67.2   -2.8
+  809      65    62.0   -3.0
+  771      58    58.4   +0.4
+  291      65    64.6   -0.4
+   10      59    62.3   +3.3
+  660      71    67.3   -3.7
+  722      66    66.5   +0.5
+  114      65    62.2   -2.8
+
+=== Biggest underrated players (rating well below what stats suggest) ===
+  Row   OVR   Guess
+  236    56    62.9
+  511    53    59.4
+  733    65    71.2
+  475    54    59.8
+  906    64    69.7
+
+Use predict(model, stats_row) to guess a new player's rating.
