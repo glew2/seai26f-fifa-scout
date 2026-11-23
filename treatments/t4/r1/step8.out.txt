@@ -1,0 +1,3 @@
+Shortlist: OVR 74-85, age 19-25
+0 of 100 reports beat the whole shortlist
+Demo alert: synthetic report OVR=86 age=18 -> BEATS EVERYONE ON YOUR SHORTLIST
