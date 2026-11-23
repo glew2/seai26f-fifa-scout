@@ -29,15 +29,19 @@ rival wins.
 
 ## Treatments
 
-| # | Who writes skill i+1 | Background code | Told to reuse skills 1..i? |
-|--:|----------------------|-----------------|:--:|
-| t1 | LLM | plain Python | no |
-| t2 | LLM | plain Python | yes |
-| t3 | LLM | scikit-learn | no |
-| t4 | LLM | scikit-learn | yes |
-| t5 | LLM | ezr | no |
-| t6 | LLM | ezr | yes |
-| t7 | us | our own prior skills | as much as we can |
+| # | Who writes skill i+1 | Background code | Told to reuse skills 1..i? | Owner | Status |
+|--:|----------------------|-----------------|:--:|---|---|
+| t1 | LLM | plain Python | no | Grant | done: asks 1-8, 3 runs |
+| t2 | LLM | plain Python | yes | Grant | done: asks 1-8, 3 runs |
+| t3 | LLM | scikit-learn | no | Arav | to run: asks 1-8, 3 runs |
+| t4 | LLM | scikit-learn | yes | Arav | to run: asks 1-8, 3 runs |
+| t5 | LLM | ezr | no | | after Nov 23 talk |
+| t6 | LLM | ezr | yes | | after Nov 23 talk |
+| t7 | us | our own prior skills | as much as we can | | after Nov 23 talk |
+
+All LLM runs use Claude Sonnet (the `sonnet` alias; it resolved to
+`claude-sonnet-5-5`). t1 and t2 rows record the alias; later runs record
+the exact model name.
 
 ## Steps and tags
 
@@ -49,23 +53,26 @@ marks the empty starting point. New code per step:
 git diff --stat t2-r1-step2..t2-r1-step3 -- treatments/t2/r1
 ```
 
-## LLM treatments (t1, t2)
+## LLM treatments (t1 to t4)
 
 ```bash
-python scripts/run_ladder.py              # t1 and t2, asks 1-8, 3 runs each
-python scripts/run_ladder.py --summary    # mean new lines per step, tokens, cost
+python scripts/run_ladder.py --treatments t3   # asks 1-8, 3 runs (t1, t2, t3 or t4)
+python scripts/run_ladder.py --summary         # mean new lines per step, tokens, cost
+python scripts/chart.py                        # results/new_lines_per_step.png
 ```
 
 Each step is one fresh `claude -p` call in an empty temp folder, with no
 tools, no saved session and a one-line system prompt, so no call remembers
-another. The LLM sees its earlier steps' code; t2 is also told to reuse it.
+another. The LLM sees its earlier steps' code; t2 and t4 are also told to
+reuse it. t3 and t4 may use scikit-learn and numpy (`pip install scikit-learn`).
 Every step is run, and its output saved next to it as `step<n>.out.txt`.
-Results go to `results/ladder.csv`.
+Results go to `results/ladder_<treatment>.csv`, one file per treatment, so
+two people running different treatments never edit the same file.
 
 ## Statistics
 
 ```bash
-lua scripts/same.lua      # t1 vs t2 per step, per run total, and step 1 vs last step
+lua scripts/same.lua results/ladder_*.csv   # reuse pairs per step, run totals, first vs last step
 ```
 
 Uses `cohen`, `ks`, `cliffs` and `same` copied unchanged from the course's

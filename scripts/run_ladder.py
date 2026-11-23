@@ -1,7 +1,9 @@
-"""Climb the ask ladder with an LLM: treatments t1 and t2 (plain Python).
+"""Climb the ask ladder with an LLM: treatments t1 to t4.
 
-  t1: LLM writes step k. It sees its earlier steps' code. Not told to reuse.
+  t1: LLM writes step k in plain Python. It sees its earlier steps' code. Not told to reuse.
   t2: same, plus one instruction: reuse the earlier code as much as you can.
+  t3: like t1, but scikit-learn (and numpy) may be used.
+  t4: like t2, but scikit-learn (and numpy) may be used.
 
 For each treatment, run r, and step k (= ask k from docs/requirements.md):
   1. Ask `claude -p` once, in a fresh empty temp folder, with no tools,
@@ -9,13 +11,14 @@ For each treatment, run r, and step k (= ask k from docs/requirements.md):
      no memory, so runs never share context (uproj.md's reset rule).
   2. Save the code to treatments/<t>/r<r>/step<k>.py
   3. Run it (python step<k>.py) and record whether it worked.
-  4. Log new lines, tokens, cost, and time to results/ladder.csv
+  4. Log new lines, tokens, cost, time, and model to results/ladder_<t>.csv
+     (one file per treatment, so teammates never edit the same file)
   5. git commit and tag <t>-r<r>-step<k>
 
 Usage:
-  python scripts/run_ladder.py                       # t1,t2  asks 1-8  3 runs
-  python scripts/run_ladder.py --asks 4 --runs 1     # smaller
-  python scripts/run_ladder.py --summary             # print the results table
+  python scripts/run_ladder.py --treatments t1       # asks 1-8, 3 runs
+  python scripts/run_ladder.py --treatments t3 --asks 4 --runs 1   # smaller
+  python scripts/run_ladder.py --summary             # results table, all treatments
 
 Safe to stop and rerun: finished steps are skipped.
 """
@@ -29,12 +32,24 @@ FIELDS = ["treatment", "run", "step", "ask", "new_loc", "runs_ok",
 
 SYSTEM = "You are a Python programmer. Reply with one python code block and nothing else."
 
-BACKGROUND = {"t1": "plain Python 3, standard library only (no third-party packages)",
-              "t2": "plain Python 3, standard library only (no third-party packages)"}
-REUSE = {"t1": "",
-         "t2": ("\nReuse the code from the earlier steps as much as you can: import and "
-                "call their functions instead of rewriting them. Write as little new "
-                "code as possible.\n")}
+PLAIN = "plain Python 3, standard library only (no third-party packages)"
+SKLEARN = "Python 3 with scikit-learn and numpy (plus the standard library)"
+REUSE_LINE = ("\nReuse the code from the earlier steps as much as you can: import and "
+              "call their functions instead of rewriting them. Write as little new "
+              "code as possible.\n")
+BACKGROUND = {"t1": PLAIN, "t2": PLAIN, "t3": SKLEARN, "t4": SKLEARN}
+REUSE = {"t1": "", "t2": REUSE_LINE, "t3": "", "t4": REUSE_LINE}
+
+def results_file(t, override=None):
+  return pathlib.Path(override) if override else ROOT / "results" / f"ladder_{t}.csv"
+
+def all_results(override=None):
+  files = [pathlib.Path(override)] if override else sorted((ROOT / "results").glob("ladder_*.csv"))
+  rows = []
+  for f in files:
+    if f.exists():
+      rows += list(csv.DictReader(open(f, newline="")))
+  return rows
 
 def asks():
   "The numbered asks from docs/requirements.md, as {number: text}."
@@ -93,9 +108,10 @@ def ask_llm(text, model):
   code = max(blocks, key=len) if blocks else reply
   inn = (use.get("input_tokens", 0) + use.get("cache_creation_input_tokens", 0)
          + use.get("cache_read_input_tokens", 0))
+  used = list(out.get("modelUsage", {}).keys())   # the exact model, e.g. claude-sonnet-5-5
   return code, dict(in_tokens=inn, out_tokens=use.get("output_tokens", 0),
                     cost_usd=round(out.get("total_cost_usd", 0), 4),
-                    llm_secs=round(secs, 1))
+                    llm_secs=round(secs, 1), model=used[0] if used else model)
 
 def run_step(run_dir, k):
   "Run step<k>.py. Returns (worked?, seconds)."
@@ -132,9 +148,8 @@ def log(results, row):
     if new: w.writeheader()
     w.writerow(row)
 
-def summary(results):
+def summary(rows):
   "Mean new lines per step, per treatment, plus totals."
-  rows = list(csv.DictReader(open(results, newline="")))
   ts = sorted({r["treatment"] for r in rows})
   steps = sorted({int(r["step"]) for r in rows})
   print("mean new lines of code per step (runs that worked / runs)\n")
@@ -158,20 +173,23 @@ def summary(results):
 
 def main():
   ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-  ap.add_argument("--treatments", default="t1,t2")
+  ap.add_argument("--treatments", default="t1,t2", help="comma list from t1,t2,t3,t4")
   ap.add_argument("--asks", type=int, default=8, help="climb asks 1..N")
   ap.add_argument("--runs", type=int, default=3, help="repeats per treatment")
   ap.add_argument("--model", default="sonnet")
   ap.add_argument("--out", default=str(ROOT / "treatments"))
-  ap.add_argument("--results", default=str(ROOT / "results" / "ladder.csv"))
+  ap.add_argument("--results", default=None,
+                  help="one results file for everything (default: results/ladder_<t>.csv)")
   ap.add_argument("--no-git", action="store_true", help="skip commits and tags")
   ap.add_argument("--summary", action="store_true", help="just print the results table")
   a = ap.parse_args()
-  results = pathlib.Path(a.results)
-  if a.summary: return summary(results)
+  if a.summary: return summary(all_results(a.results))
 
   todo = asks()
   for t in a.treatments.split(","):
+    if t not in BACKGROUND:
+      sys.exit(f"unknown treatment {t}; this script runs {', '.join(BACKGROUND)}")
+    results = results_file(t, a.results)
     for r in range(1, a.runs + 1):
       run_dir = pathlib.Path(a.out) / t / f"r{r}"
       run_dir.mkdir(parents=True, exist_ok=True)
@@ -188,7 +206,7 @@ def main():
         f.write_text(code, encoding="utf-8")
         ok, run_secs = run_step(run_dir, k)
         row = dict(treatment=t, run=r, step=k, ask=todo[k], new_loc=new_loc(f),
-                   runs_ok=ok, run_secs=run_secs, model=a.model, **info)
+                   runs_ok=ok, run_secs=run_secs, **info)
         log(results, row)
         print(f"  {row['new_loc']} new lines, runs: {'yes' if ok else 'NO'}, "
               f"${info['cost_usd']}, {info['llm_secs']}s", flush=True)
@@ -196,7 +214,7 @@ def main():
           git("add", str(run_dir), str(results))
           git("commit", "-q", "-m", f"{t} run {r} step {k}")
           git("tag", "-f", f"{t}-r{r}-step{k}")
-  summary(results)
+  summary(all_results(a.results))
 
 if __name__ == "__main__":
   main()
