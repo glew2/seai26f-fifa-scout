@@ -1,0 +1,25 @@
+Shortlist: 8 players (best OVR 89, youngest 17)
+
+Report  1: OVR 69 Age 36 beats 0/8 on shortlist
+Report  2: OVR 64 Age 22 beats 0/8 on shortlist
+Report  3: OVR 77 Age 29 beats 0/8 on shortlist
+Report  4: OVR 75 Age 25 beats 0/8 on shortlist
+Report  5: OVR 64 Age 21 beats 0/8 on shortlist
+Report  6: OVR 74 Age 36 beats 0/8 on shortlist
+Report  7: OVR 65 Age 24 beats 0/8 on shortlist
+Report  8: OVR 62 Age 21 beats 0/8 on shortlist
+Report  9: OVR 62 Age 34 beats 0/8 on shortlist
+Report 10: OVR 59 Age 30 beats 0/8 on shortlist
+Report 11: OVR 69 Age 29 beats 0/8 on shortlist
+Report 12: OVR 66 Age 27 beats 0/8 on shortlist
+Report 13: OVR 68 Age 24 beats 0/8 on shortlist
+Report 14: OVR 60 Age 20 beats 0/8 on shortlist
+Report 15: OVR 68 Age 28 beats 0/8 on shortlist
+Report 16: OVR 69 Age 23 beats 0/8 on shortlist
+Report 17: OVR 68 Age 24 beats 0/8 on shortlist
+Report 18: OVR 73 Age 27 beats 0/8 on shortlist
+Report 19: OVR 66 Age 26 beats 0/8 on shortlist
+Report 20: OVR 82 Age 24 beats 0/8 on shortlist
+Report 21: OVR 95 Age 16 beats 8/8 on shortlist -> ALERT: beats everyone on your shortlist!
+
+1 alert(s) out of 21 reports.

@@ -30,3 +30,4 @@ t2,1,4,"Given a new player's stats, tell me what type of player he is",30,1,4227
 t2,1,5,"Are our top young prospects really better than the rest, or did we just get lucky?",26,1,4830,1378,0.0331,12.1,0.5,sonnet
 t2,1,6,Do players with more skill moves (fancy dribbling tricks) really have higher ratings?,31,1,5542,1150,0.0337,10.0,0.4,sonnet
 t2,1,7,"As new scouting reports come in one at a time, tell me right away if each player is worth a closer look",31,1,6300,1018,0.0354,9.6,1.4,sonnet
+t2,1,8,Tell me as soon as a new scouting report beats everyone on my shortlist,26,1,6915,1137,0.039,11.3,0.1,sonnet
