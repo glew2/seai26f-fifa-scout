@@ -1,0 +1,12 @@
+Average OVR by number of skill moves (stars):
+  1 skill moves:  126 players, mean OVR 64.7, mean age 26.8
+  2 skill moves:  470 players, mean OVR 64.6, mean age 25.0
+  3 skill moves:  341 players, mean OVR 68.3, mean age 25.8
+  4 skill moves:   62 players, mean OVR 73.5, mean age 26.7
+  5 skill moves:    1 players, mean OVR 86.0, mean age 27.0
+
+Raw: correlation +0.330, +1 skill move ~ +2.95 OVR, permutation p = 0.0005
+Age-adjusted: correlation +0.356, permutation p = 0.0005
+
+Verdict: yes, players with more skill moves tend to have higher ratings (skill moves explain about 11% of OVR variation).
+Note: this is association, not causation; skill moves travel with other strong attributes such as dribbling and agility.
