@@ -1,0 +1,6 @@
+Young players (age <= 25): 533; prospects = top 10 by OVR z-score vs. age
+  prospects mean OVR 81.6, other young players mean OVR 63.6
+  gap 18.0 OVR points (2.6 std devs), bootstrap 95% CI [16.7, 19.3]
+  permutation p-value (random groups of 10): 0.0001
+Verdict: the prospects are genuinely better than chance would produce.
+Note: prospects were picked for high OVR, so this confirms they are better on the rating itself; it does not prove future development.
