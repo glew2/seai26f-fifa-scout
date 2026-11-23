@@ -1,0 +1,26 @@
+1000 players, predicting OVR from 43 stats (5-fold CV)
+
+model         MAE   RMSE     R2
+Ridge        1.71   2.17  0.903
+GradBoost    1.12   1.48  0.955
+
+Top drivers of OVR (standardized ridge weights):
+  Reactions        +2.52
+  DRI              +1.85
+  Ball Control     +1.67
+  PAS              +1.61
+  Heading Accuracy +1.43
+  Positioning      -1.16
+  Dribbling        -1.09
+  Short Passing    +0.92
+
+Sample guesses (GradBoost, out-of-fold):
+ row  actual   guess
+   0      71    71.1
+   1      77    77.4
+   2      65    63.7
+   3      66    65.7
+   4      67    65.0
+   5      70    67.5
+   6      71    71.2
+   7      72    73.7
