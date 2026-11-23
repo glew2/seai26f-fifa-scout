@@ -1,9 +1,9 @@
-Ask,"T1: plain Python, not told to reuse","T2: plain Python, told to reuse"
-1,70,41
-2,159,44
-3,135,52
-4,90,31
-5,112,38
-6,134,40
-7,123,32
-8,120,30
+Ask,"T1: plain Python, not told to reuse","T2: plain Python, told to reuse","T3: scikit-learn, not told to reuse","T4: scikit-learn, told to reuse"
+1,70,41,25,16
+2,159,44,35,18
+3,135,52,39,16
+4,90,31,51,21
+5,112,38,55,17
+6,134,40,53,15
+7,123,32,47,22
+8,120,30,40,18
