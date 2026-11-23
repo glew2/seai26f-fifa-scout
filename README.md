@@ -41,13 +41,26 @@ rival wins.
 
 ## Steps and tags
 
-Each finished step is committed and tagged `<treatment>-step<n>`,
-for example `t2-step3`. The tag `step0` marks this empty starting point.
-New code per step:
+Each finished step is committed and tagged `<treatment>-r<run>-step<n>`,
+for example `t2-r1-step3` (run 1 of treatment t2, step 3). The tag `step0`
+marks the empty starting point. New code per step:
 
 ```bash
-git diff --stat t2-step2..t2-step3 -- treatments/t2
+git diff --stat t2-r1-step2..t2-r1-step3 -- treatments/t2/r1
 ```
+
+## LLM treatments (t1, t2)
+
+```bash
+python scripts/run_ladder.py              # t1 and t2, asks 1-8, 3 runs each
+python scripts/run_ladder.py --summary    # mean new lines per step, tokens, cost
+```
+
+Each step is one fresh `claude -p` call in an empty temp folder, with no
+tools, no saved session and a one-line system prompt, so no call remembers
+another. The LLM sees its earlier steps' code; t2 is also told to reuse it.
+Every step is run, and its output saved next to it as `step<n>.out.txt`.
+Results go to `results/ladder.csv`.
 
 ## Run
 
