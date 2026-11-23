@@ -1,0 +1,20 @@
+Reference pool: 900 players; streaming 16 new reports
+
+Report  1: OVR 69 Age 36 Type 2 (high DEF + PHY) -> pass
+Report  2: OVR 64 Age 22 Type 3 (high DEF + PHY) -> pass
+Report  3: OVR 77 Age 29 Type 4 (high PAS + DRI) -> pass
+Report  4: OVR 75 Age 25 Type 3 (high DEF + PHY) -> pass
+Report  5: OVR 64 Age 21 Type 3 (high DEF + PHY) -> pass
+Report  6: OVR 74 Age 36 Type 3 (high DEF + PHY) -> pass
+Report  7: OVR 65 Age 24 Type 3 (high DEF + PHY) -> pass
+Report  8: OVR 62 Age 21 Type 1 (high PAC + SHO) -> pass
+Report  9: OVR 62 Age 34 Type 1 (high PAC + SHO) -> pass
+Report 10: OVR 59 Age 30 Type 2 (high DEF + PHY) -> pass
+Report 11: OVR 69 Age 29 Type 3 (high DEF + PHY) -> pass
+Report 12: OVR 66 Age 27 Type 1 (high PAC + SHO) -> pass
+Report 13: OVR 68 Age 24 Type 4 (high PAS + DRI) -> pass
+Report 14: OVR 60 Age 20 Type 2 (high DEF + PHY) -> pass
+Report 15: OVR 68 Age 28 Type 0 (high SHO + PHY) -> pass
+Report 16: OVR 88 Age 18 Type 4 (high PAS + DRI) -> LOOK CLOSER: rating far above age norm (z=4.16); on the best OVR/age frontier
+
+1 of 16 players flagged for a closer look.
