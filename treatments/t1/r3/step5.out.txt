@@ -1,0 +1,20 @@
+Players: 1000; young pool (age <= 21): 212
+Prospects = top 21 of the young pool; comparison = the other 191 young players
+
+=== 1) Naive check: prospects vs rest on OVR (selected on OVR, so biased) ===
+  Mean OVR gap: 13.4 points (2.20 SD of young players)
+  This gap is guaranteed by how we picked them; it cannot show luck vs skill.
+
+=== 2) Honest check: pick on one half of the stats, judge on the other half ===
+  Repeating 60 random splits of 34 attributes.
+  Gap on the stats used to pick them:   1.26 SD
+  Gap on the unseen stats:              1.10 SD (90% range 0.94 to 1.27)
+  Share of the gap that survives:       87%
+  Gap on true OVR (never used to pick): 10.6 points (90% range 9.0 to 12.0)
+  Splits significant at p<0.05 (unseen stats): 100%; median p = 0.0020
+  Splits significant at p<0.05 (OVR):          100%; median p = 0.0020
+
+=== Verdict ===
+  Prospects stay clearly better on stats that were NOT used to pick them,
+  so the advantage is mostly real skill, not luck. Some shrinkage (regression to the mean) is normal:
+  expect roughly 87% of the apparent edge to persist.
