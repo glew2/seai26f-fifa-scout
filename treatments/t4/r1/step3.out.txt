@@ -1,0 +1,10 @@
+Guessing OVR from stats (random forest, 5-fold out-of-fold predictions):
+MAE=1.25  R^2=0.943
+within 2 points: 81%
+row  actual  guess
+  0     71   70.3
+  1     77   76.7
+  2     65   63.5
+  3     66   68.0
+  4     67   64.8
+Most useful stats: Reactions, DRI, DEF, SHO, PHY
