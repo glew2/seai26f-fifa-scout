@@ -1,0 +1,25 @@
+Player types found by k-means (k=6) on skill attributes:
+
+Type 1: 251 players, avg OVR 73.0, avg age 27.3
+  strongest: Vision (+1.1), PAS (+1.0), Curve (+1.0), Free Kick Accuracy (+1.0)
+  weakest:   GK Kicking (+0.0), GK Handling (+0.0)
+
+Type 3: 235 players, avg OVR 62.2, avg age 23.8
+  strongest: Sliding Tackle (+0.5), Standing Tackle (+0.4), Interceptions (+0.4), Def Awareness (+0.4)
+  weakest:   Jumping (-0.5), SHO (-0.6)
+
+Type 5: 213 players, avg OVR 65.1, avg age 24.7
+  strongest: Finishing (+0.9), Volleys (+0.8), Penalties (+0.8), Positioning (+0.6)
+  weakest:   Sliding Tackle (-1.0), DEF (-1.2)
+
+Type 6: 175 players, avg OVR 65.7, avg age 25.8
+  strongest: Strength (+0.9), DEF (+0.8), Def Awareness (+0.8), Sliding Tackle (+0.8)
+  weakest:   DRI (-1.4), SHO (-1.4)
+
+Type 2: 64 players, avg OVR 58.8, avg age 24.5
+  strongest: SHO (+0.3), PAS (-0.1), DRI (-0.4), Strength (-0.8)
+  weakest:   GK Reflexes (-2.4), GK Positioning (-2.5)
+
+Type 4: 62 players, avg OVR 70.7, avg age 29.3
+  strongest: GK Positioning (+2.1), GK Handling (+2.1), GK Diving (+1.9), GK Reflexes (+1.9)
+  weakest:   Heading Accuracy (-2.1), Ball Control (-2.1)
