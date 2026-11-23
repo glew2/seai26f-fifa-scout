@@ -1,0 +1,12 @@
+Average OVR by number of skill moves:
+  1 star skill moves:  126 players, avg OVR 64.7
+  2 star skill moves:  470 players, avg OVR 64.6
+  3 star skill moves:  341 players, avg OVR 68.3
+  4 star skill moves:   62 players, avg OVR 73.5
+  5 star skill moves:    1 players, avg OVR 86.0
+
+Raw correlation skill moves vs OVR: r = +0.330, p = 0.0002
+After accounting for the other 41 skill stats: r = +0.111, p = 0.0004
+Skill moves vs age: r = +0.018, p = 0.5767
+
+Verdict: yes, players with more skill moves do have higher ratings, even beyond what their other stats explain.
