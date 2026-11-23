@@ -1,0 +1,7 @@
+player 919: LOOK CLOSER  OVR=82 age=24 z=2.55 type=3
+player 926: LOOK CLOSER  OVR=81 age=22 z=2.75 type=0
+player 950: LOOK CLOSER  OVR=75 age=23 z=1.58 type=3
+player 959: LOOK CLOSER  OVR=76 age=24 z=1.58 type=0
+player 971: LOOK CLOSER  OVR=70 age=18 z=1.93 type=1
+player 990: LOOK CLOSER  OVR=80 age=24 z=2.23 type=3
+6/100 new reports flagged
