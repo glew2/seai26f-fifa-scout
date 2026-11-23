@@ -1,0 +1,19 @@
+Reference pool: 800 players. Streaming 200 new reports one by one.
+Flag if: young (age <= 25) and OVR >= 1.5 robust-sd above age norm, or unbeaten on OVR+age.
+
+LOOK CLOSER  row 813: OVR 77, age 24 -> OVR 2.1 robust-sd above typical for age 24
+LOOK CLOSER  row 826: OVR 76, age 23 -> OVR 2.1 robust-sd above typical for age 23
+LOOK CLOSER  row 838: OVR 73, age 20 -> OVR 2.3 robust-sd above typical for age 20
+LOOK CLOSER  row 841: OVR 77, age 25 -> OVR 1.9 robust-sd above typical for age 25
+LOOK CLOSER  row 884: OVR 73, age 21 -> OVR 2.0 robust-sd above typical for age 21
+LOOK CLOSER  row 891: OVR 76, age 25 -> OVR 1.7 robust-sd above typical for age 25
+LOOK CLOSER  row 903: OVR 75, age 25 -> OVR 1.6 robust-sd above typical for age 25
+LOOK CLOSER  row 919: OVR 82, age 24 -> OVR 3.1 robust-sd above typical for age 24
+LOOK CLOSER  row 926: OVR 81, age 22 -> OVR 3.3 robust-sd above typical for age 22
+LOOK CLOSER  row 950: OVR 75, age 23 -> OVR 1.9 robust-sd above typical for age 23
+LOOK CLOSER  row 959: OVR 76, age 24 -> OVR 1.9 robust-sd above typical for age 24
+LOOK CLOSER  row 971: OVR 70, age 18 -> OVR 2.3 robust-sd above typical for age 18; best OVR-for-age seen so far (Pareto)
+LOOK CLOSER  row 990: OVR 80, age 24 -> OVR 2.7 robust-sd above typical for age 24
+
+13 of 200 new reports flagged (6%); the rest can wait.
+Avg age-adjusted z: flagged +2.23 vs not flagged -0.12
