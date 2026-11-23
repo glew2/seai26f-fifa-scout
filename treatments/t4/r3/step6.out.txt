@@ -1,0 +1,9 @@
+             count  mean
+Skill moves             
+1              126  64.7
+2              470  64.6
+3              341  68.3
+4               62  73.5
+5                1  86.0
+Spearman rho=0.305, p=6.4e-23
+Controlling for age: rho=0.315, p=1.6e-24
