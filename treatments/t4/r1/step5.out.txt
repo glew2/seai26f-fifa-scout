@@ -1,0 +1,4 @@
+Top 10 prospects: actual OVR 80.7 vs other young 63.7
+Stat-based OVR guess (out-of-fold): 78.2 vs 63.7  (gap 14.5)
+Chance of a gap this big from 10 random young players: p=0.0000
+Verdict: really better, not luck
