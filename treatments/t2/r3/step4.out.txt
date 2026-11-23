@@ -1,0 +1,20 @@
+New player 1 (OVR 62, age 37) -> Type 5
+  type size 68, avg OVR 59.2, avg age 24.5
+  type strengths: SHO (+0.3), PAS (-0.1), DRI (-0.3), PAC (-0.7), Strength (-0.8)
+  this player's best stats: PAS (+0.3), SHO (+0.3), Composure (+0.2)
+New player 2 (OVR 66, age 22) -> Type 1
+  type size 56, avg OVR 71.3, avg age 29.6
+  type strengths: GK Positioning (+2.3), GK Handling (+2.3), GK Diving (+2.2), GK Reflexes (+2.1), GK Kicking (+2.0)
+  this player's best stats: SHO (+0.8), PAS (+0.6), GK Handling (+0.5)
+New player 3 (OVR 61, age 34) -> Type 2
+  type size 192, avg OVR 63.0, avg age 24.5
+  type strengths: Sliding Tackle (+0.7), Standing Tackle (+0.7), Def Awareness (+0.7), DEF (+0.6), Interceptions (+0.6)
+  this player's best stats: Agility (+0.6), Sliding Tackle (+0.6), Crossing (+0.6)
+New player 4 (OVR 62, age 24) -> Type 0
+  type size 241, avg OVR 64.2, avg age 24.3
+  type strengths: Finishing (+0.8), Volleys (+0.7), Penalties (+0.7), Positioning (+0.6), Long Shots (+0.5)
+  this player's best stats: PAC (+1.2), Agility (+1.1), Acceleration (+1.0)
+New player 5 (OVR 71, age 28) -> Type 0
+  type size 241, avg OVR 64.2, avg age 24.3
+  type strengths: Finishing (+0.8), Volleys (+0.7), Penalties (+0.7), Positioning (+0.6), Long Shots (+0.5)
+  this player's best stats: Skill moves (+2.1), Curve (+1.9), Vision (+1.7)
