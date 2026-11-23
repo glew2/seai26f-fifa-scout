@@ -1,0 +1,39 @@
+Loaded 1000 players
+
+Trend: OVR = 49.7 + 0.65*Age (residual sd 6.31)
+Young = age <= 25; unusual = OVR at least 1.5 sd above age trend
+
+52 unusually good young players (top 20 by z-score):
+  row  231  age   24  OVR   85  z +3.11
+  row  724  age   24  OVR   85  z +3.11
+  row  294  age   22  OVR   82  z +2.84
+  row  926  age   22  OVR   81  z +2.68
+  row  919  age   24  OVR   82  z +2.63
+  row   21  age   25  OVR   82  z +2.53
+  row  753  age   22  OVR   80  z +2.52
+  row  219  age   22  OVR   79  z +2.37
+  row  990  age   24  OVR   80  z +2.32
+  row  109  age   25  OVR   80  z +2.21
+  row  683  age   25  OVR   80  z +2.21
+  row  588  age   21  OVR   77  z +2.15
+  row   14  age   23  OVR   78  z +2.10
+  row  763  age   23  OVR   78  z +2.10
+  row  363  age   24  OVR   78  z +2.00
+  row  469  age   24  OVR   78  z +2.00
+  row  728  age   21  OVR   76  z +1.99
+  row  404  age   23  OVR   77  z +1.95
+  row  311  age   20  OVR   75  z +1.94
+  row  432  age   19  OVR   74  z +1.88
+
+Pareto-optimal players (best OVR for their age, none beaten on both): 11
+  row  128  age   17  OVR   69  z +1.30
+  row  971  age   18  OVR   70  z +1.35
+  row  432  age   19  OVR   74  z +1.88
+  row  795  age   19  OVR   74  z +1.88
+  row  311  age   20  OVR   75  z +1.94
+  row  588  age   21  OVR   77  z +2.15
+  row  294  age   22  OVR   82  z +2.84
+  row  231  age   24  OVR   85  z +3.11
+  row  724  age   24  OVR   85  z +3.11
+  row   96  age   26  OVR   88  z +3.38
+  row  417  age   32  OVR   89  z +2.92
