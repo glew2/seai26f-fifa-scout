@@ -1,0 +1,14 @@
+Goals: ['OVR+', 'Age-']
+11 unusually good young players (no other player is both better rated and younger) out of 1000:
+  Row   OVR+   Age-
+  128     69     17
+  971     70     18
+  432     74     19
+  795     74     19
+  311     75     20
+  588     77     21
+  294     82     22
+  231     85     24
+  724     85     24
+   96     88     26
+  417     89     32
