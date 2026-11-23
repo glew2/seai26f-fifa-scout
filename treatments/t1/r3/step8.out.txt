@@ -1,0 +1,29 @@
+Shortlist built from 500 earlier reports: 3 players (Pareto-optimal and young overperformers (z >= 2))
+  Row  Age  OVR
+  590   21   77
+  928   22   81
+  233   24   85
+Bar to beat: OVR >= 85 AND age <= 21 (and not an exact copy of a shortlisted player)
+
+=== Streaming 500 new scouting reports ===
+  No report in this stream beat the whole shortlist.
+  Closest misses:
+    row 726: age 24, OVR 85 -> exactly ties a shortlisted player
+    row 296: age 22, OVR 82 -> 3 OVR short of the best; 1 yr older than the youngest
+    row 921: age 24, OVR 82 -> 3 OVR short of the best; 3 yr older than the youngest
+    row 395: age 27, OVR 86 -> 6 yr older than the youngest
+    row 845: age 28, OVR 85 -> 7 yr older than the youngest
+  Alerts: 0; disagreements with brute-force check: 0
+
+=== Demo with hand-typed reports ===
+  Beats the bar by a point of OVR: age 21, OVR 86 -> ALERT (OVR 86 >= best shortlist OVR 85 and age 21 <= youngest shortlist age 21)
+  Matches the bar on both: age 21, OVR 85 -> ALERT (OVR 85 >= best shortlist OVR 85 and age 21 <= youngest shortlist age 21)
+  Better rated but older: age 23, OVR 88 -> no alert (2 yr older than the youngest)
+  Younger but weaker: age 20, OVR 80 -> no alert (5 OVR short of the best)
+  Same OVR, one year younger: age 20, OVR 85 -> ALERT (OVR 85 >= best shortlist OVR 85 and age 20 <= youngest shortlist age 21)
+
+=== Changing the shortlist on the fly ===
+  Removed row 590: new bar is OVR >= 85.0 and age <= 22.0
+  Re-added row 590: bar is back to OVR >= 85 and age <= 21
+
+Use ShortlistWatcher: add(label, ovr, age) / remove(label) to manage the shortlist, and check(ovr, age) on each new report -> (beats_everyone, why).
