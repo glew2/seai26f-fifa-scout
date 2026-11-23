@@ -1,0 +1,38 @@
+Loaded 1000 players
+Choosing number of player types:
+  k=4: silhouette 0.377, inertia 15881
+  k=5: silhouette 0.319, inertia 15116
+  k=6: silhouette 0.328, inertia 12409
+  k=7: silhouette 0.310, inertia 11720
+
+Player types found (k = 4):
+  Dribbler / creator: 423 training players
+  Destroyer: 277 training players
+  Finisher: 54 training players
+  Goalkeeper: 46 training players
+
+New (unseen) players:
+  row    0 age 34 OVR 71: Goalkeeper  (confidence 0.71, runner-up Destroyer)
+      standout stats: GK Positioning (+3.0), GK Handling (+2.5), GK Diving (+2.4), Short Passing (-2.4)
+  row    5 age 31 OVR 70: Destroyer  (confidence 0.47, runner-up Dribbler / creator)
+      standout stats: DEF (+1.2), Interceptions (+1.2), Heading Accuracy (+1.1), DRI (-1.1)
+  row   10 age 33 OVR 77: Destroyer  (confidence 0.31, runner-up Dribbler / creator)
+      standout stats: Vision (-2.4), DEF (+1.7), Interceptions (+1.6), Aggression (+1.6)
+  row   15 age 25 OVR 77: Dribbler / creator  (confidence 0.51, runner-up Destroyer)
+      standout stats: PAC (+2.2), Free Kick Accuracy (+2.0), DRI (+1.8), Acceleration (+1.7)
+  row   20 age 26 OVR 65: Dribbler / creator  (confidence 0.24, runner-up Destroyer)
+      standout stats: DEF (-1.7), Sliding Tackle (-1.6), Standing Tackle (-1.5), Interceptions (-1.4)
+  row   25 age 26 OVR 65: Dribbler / creator  (confidence 0.56, runner-up Destroyer)
+      standout stats: Free Kick Accuracy (+1.8), Weak foot (+1.6), Penalties (+1.4), Volleys (+1.0)
+
+Type mix of the 200 unseen players:
+  Dribbler / creator: 101
+  Destroyer: 73
+  Goalkeeper: 16
+  Finisher: 10
+
+Scouting report with only a few stats known:
+  fast winger-like prospect: Dribbler / creator  (confidence 0.30, runner-up Destroyer, 34 stats missing)
+      standout stats: PAC (+2.0), Acceleration (+1.7), Sprint Speed (+1.6), Agility (+1.5)
+  goalkeeper-like prospect: Goalkeeper  (confidence 0.03, runner-up Destroyer, 37 stats missing)
+      standout stats: GK Handling (+5.7), GK Reflexes (+5.6), GK Diving (+5.4), GK Positioning (+5.1)
