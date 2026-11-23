@@ -1,0 +1,10 @@
+report 826: LOOK CLOSER - age 23, OVR 76 is 2.1 robust SDs above the typical OVR for that age
+report 838: LOOK CLOSER - age 20, OVR 73 is 2.3 robust SDs above the typical OVR for that age
+report 884: LOOK CLOSER - age 21, OVR 73 is 2.0 robust SDs above the typical OVR for that age
+report 926: LOOK CLOSER - age 22, OVR 81 is 3.3 robust SDs above the typical OVR for that age
+report 971: LOOK CLOSER - age 18, OVR 70 is 2.3 robust SDs above the typical OVR for that age; nobody in our records is both better and younger
+
+200 reports screened one by one, 5 flagged (young <= 23 and z >= 2.0)
+sample report 800: no - age 26, OVR 68: not unusual for age (z 0.1)
+sample report 801: no - age 27, OVR 73: not unusual for age (z 0.9)
+sample report 802: no - age 25, OVR 62: not unusual for age (z -0.9)
