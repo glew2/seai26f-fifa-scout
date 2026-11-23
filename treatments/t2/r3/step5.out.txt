@@ -1,0 +1,18 @@
+Top young prospects (Pareto front): 11 of 1000 players
+Permutation test: 5000 random groups of 11 players vs the prospects
+
+OVR                          prospects avg   78.91 vs all players   66.43  p(random group >= this) = 0.0002
+Age                          prospects avg   22.00 vs all players   25.61  p(random group >= this) = 0.9964
+Skill score (avg std. stat)  prospects avg    0.70 vs all players    0.00  p(random group >= this) = 0.0002
+
+Individual stats clearly higher than chance (15 of 42), avg std. units:
+  DRI                +1.58  p=0.0010
+  PAS                +1.40  p=0.0010
+  SHO                +1.27  p=0.0010
+  Vision             +1.22  p=0.0010
+  Reactions          +1.21  p=0.0010
+  Composure          +1.10  p=0.0010
+  Skill moves        +1.08  p=0.0010
+  Short Passing      +1.06  p=0.0010
+
+Verdict: the prospects are genuinely better, not luck.
