@@ -1,0 +1,11 @@
+16 top young prospects vs 517 other young players (age <= 25)
+Permutation test: could a random same-size group of young players look this good by luck?
+
+OVR+          prospects  80.31 | random groups  63.44 (sd 1.57) | z=+10.7 | p=0.0002
+Reactions     prospects  76.81 | random groups  58.80 (sd 2.21) | z=+8.1 | p=0.0002
+Composure     prospects  75.19 | random groups  54.21 (sd 2.88) | z=+7.3 | p=0.0002
+Ball Control  prospects  79.25 | random groups  57.44 (sd 4.04) | z=+5.4 | p=0.0002
+Age-          prospects  23.38 | random groups  22.06 (sd 0.53) | z=+2.5 | p=0.0052
+
+Verdict: prospects are really better than other young players, not luck.
+Note: prospects were selected on OVR, so OVR is biased in their favour; the other stats (Reactions, Composure, Ball Control) are the fairer check.
