@@ -22,3 +22,4 @@ t3,3,4,"Given a new player's stats, tell me what type of player he is",57,1,6191
 t3,3,5,"Are our top young prospects really better than the rest, or did we just get lucky?",56,1,55685,2472,0.0704,33.0,2.9,claude-sonnet-5-5
 t3,3,6,Do players with more skill moves (fancy dribbling tricks) really have higher ratings?,51,1,65035,1771,0.0709,22.5,1.4,claude-sonnet-5-5
 t3,3,7,"As new scouting reports come in one at a time, tell me right away if each player is worth a closer look",50,1,66235,1511,0.0731,21.4,0.2,claude-sonnet-5-5
+t3,3,8,Tell me as soon as a new scouting report beats everyone on my shortlist,38,1,67327,1736,0.0797,24.5,0.2,claude-sonnet-5-5
