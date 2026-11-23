@@ -1,0 +1,15 @@
+1000 players -> 4 player types (silhouette 0.25)
+Types are described by the attributes where each group sits furthest above the pool average.
+
+Type 0: 526 players | avg OVR 68.9 | avg age 25.9
+  signature: Finishing (+0.8sd), Long Shots (+0.7sd), Volleys (+0.7sd), Positioning (+0.7sd), Shot Power (+0.7sd)
+  top rows (row:OVR/age): 96:88/26, 796:87/30, 755:87/29
+Type 2: 348 players | avg OVR 63.3 | avg age 24.7
+  signature: Sliding Tackle (+0.6sd), Standing Tackle (+0.5sd), Def Awareness (+0.5sd), Interceptions (+0.5sd), DEF (+0.5sd)
+  top rows (row:OVR/age): 131:88/27, 616:85/31, 626:81/33
+Type 3: 64 players | avg OVR 58.8 | avg age 24.5
+  signature: SHO (+0.3sd), PAS (-0.1sd), DRI (-0.4sd), Strength (-0.8sd), PAC (-0.8sd)
+  top rows (row:OVR/age): 289:65/26, 313:65/32, 809:65/27
+Type 1: 62 players | avg OVR 70.7 | avg age 29.3
+  signature: GK Positioning (+2.1sd), GK Handling (+2.1sd), GK Diving (+1.9sd), GK Reflexes (+1.9sd), GK Kicking (+1.8sd)
+  top rows (row:OVR/age): 417:89/32, 121:80/31, 875:79/30

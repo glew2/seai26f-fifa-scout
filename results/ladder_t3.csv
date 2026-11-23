@@ -8,3 +8,4 @@ t3,1,6,Do players with more skill moves (fancy dribbling tricks) really have hig
 t3,1,7,"As new scouting reports come in one at a time, tell me right away if each player is worth a closer look",45,1,59190,1454,0.2513,23.8,0.3,claude-sonnet-5-5
 t3,1,8,Tell me as soon as a new scouting report beats everyone on my shortlist,48,1,67439,1724,0.08,24.9,0.4,claude-sonnet-5-5
 t3,2,1,Find me unusually good young players,30,1,52270,1172,0.0419,20.8,0.3,claude-sonnet-5-5
+t3,2,2,"Group players into types (finishers, playmakers, destroyers...) even though we lost the position labels",37,1,53066,1273,0.0461,22.6,17.4,claude-sonnet-5-5
