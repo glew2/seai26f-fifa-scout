@@ -1,0 +1,40 @@
+Loaded 1000 players
+
+Choosing number of player types (k-means on standardized attributes):
+  k=4: silhouette 0.381, inertia 19831
+  k=5: silhouette 0.364, inertia 16888
+  k=6: silhouette 0.348, inertia 15601
+  k=7: silhouette 0.328, inertia 14423
+
+Chosen k = 4
+
+[Finisher] 526 players, avg OVR 68.9, avg age 25.9
+  defining traits (z vs all players): Finishing (+0.8), Long Shots (+0.7), Volleys (+0.7), Positioning (+0.7), Shot Power (+0.7)
+  e.g. row   96  age 26  OVR 88
+  e.g. row  755  age 29  OVR 87
+  e.g. row  796  age 30  OVR 87
+
+[Destroyer] 348 players, avg OVR 63.3, avg age 24.7
+  defining traits (z vs all players): Sliding Tackle (+0.6), Standing Tackle (+0.5), Def Awareness (+0.5), Interceptions (+0.5), DEF (+0.5)
+  e.g. row  131  age 27  OVR 88
+  e.g. row  616  age 31  OVR 85
+  e.g. row  626  age 33  OVR 81
+
+[Playmaker] 72 players, avg OVR 59.5, avg age 24.9
+  defining traits (z vs all players): SHO (+0.3), PAS (-0.1), DRI (-0.3), PAC (-0.7), PHY (-0.8)
+  e.g. row  173  age 33  OVR 67
+  e.g. row  476  age 24  OVR 66
+  e.g. row  996  age 22  OVR 66
+
+[Goalkeeper] 54 players, avg OVR 71.5, avg age 29.4
+  defining traits (z vs all players): GK Positioning (+2.4), GK Handling (+2.3), GK Diving (+2.3), GK Reflexes (+2.2), GK Kicking (+2.1)
+  e.g. row  417  age 32  OVR 89
+  e.g. row  121  age 31  OVR 80
+  e.g. row  875  age 30  OVR 79
+
+Sample assignments:
+  row    0 -> Goalkeeper
+  row    1 -> Finisher
+  row    2 -> Finisher
+  row    3 -> Finisher
+  row    4 -> Destroyer
