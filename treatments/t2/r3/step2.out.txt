@@ -1,0 +1,25 @@
+Player types found by clustering 1000 players on 42 skill columns (k=6):
+
+Type 3: 270 players, avg OVR 72.2, avg age 27.3
+  defining strengths: Vision (+1.0), PAS (+1.0), Long Passing (+0.9), Curve (+0.9), Composure (+0.9)
+  top example rows: 96 (OVR 88), 131 (OVR 88), 755 (OVR 87)
+
+Type 4: 241 players, avg OVR 64.5, avg age 25.3
+  defining strengths: Sliding Tackle (+0.8), Def Awareness (+0.7), Standing Tackle (+0.7), DEF (+0.7), Interceptions (+0.7)
+  top example rows: 626 (OVR 81), 219 (OVR 79), 868 (OVR 79)
+
+Type 0: 211 players, avg OVR 61.6, avg age 22.9
+  defining strengths: Balance (+0.6), Acceleration (+0.5), Agility (+0.4), Sprint Speed (+0.4), Dribbling (+0.4)
+  top example rows: 743 (OVR 74), 838 (OVR 73), 478 (OVR 72)
+
+Type 1: 152 players, avg OVR 67.4, avg age 25.9
+  defining strengths: Finishing (+1.1), Penalties (+1.0), Volleys (+1.0), SHO (+0.9), Positioning (+0.8)
+  top example rows: 119 (OVR 84), 170 (OVR 82), 949 (OVR 82)
+
+Type 5: 72 players, avg OVR 59.5, avg age 24.9
+  defining strengths: SHO (+0.3), PAS (-0.1), DRI (-0.3), PAC (-0.7), PHY (-0.8)
+  top example rows: 173 (OVR 67), 476 (OVR 66), 996 (OVR 66)
+
+Type 2: 54 players, avg OVR 71.5, avg age 29.4
+  defining strengths: GK Positioning (+2.4), GK Handling (+2.3), GK Diving (+2.3), GK Reflexes (+2.2), GK Kicking (+2.1)
+  top example rows: 417 (OVR 89), 121 (OVR 80), 875 (OVR 79)
