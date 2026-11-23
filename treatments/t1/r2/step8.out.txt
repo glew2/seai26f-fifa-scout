@@ -1,0 +1,20 @@
+Loaded 1000 players
+
+Shortlist (top 5 age-adjusted prospects from the first 100 reports):
+  row 96    age 26  OVR 88
+  row 21    age 25  OVR 82
+  row 81    age 28  OVR 81
+  row 14    age 23  OVR 78
+  row 98    age 21  OVR 75
+
+Watching 900 incoming reports one at a time...
+
+0 alert(s) in 900 reports. Each alert's player joined the shortlist, so the bar rises.
+Final shortlist size: 5
+
+Hand-entered reports (checked against the current shortlist, not added):
+  beats everyone: ALERT - beats all 5 shortlisted players (OVR 89 >= best 88, age 20 <= youngest 21)
+  better but older: no alert - beats 2 of 5 shortlisted players
+  exact tie with a member: no alert - beats 1 of 5 shortlisted players
+  no OVR, strong stats, young: no alert - beats 3 of 5 shortlisted players [OVR estimated from stats]
+  no age given: no alert - need the player's age to judge
