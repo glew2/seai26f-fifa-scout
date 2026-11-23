@@ -1,0 +1,33 @@
+24 unusually good young players (age <= 25.0, OVR z-score > 2 vs same-age peers)
+     OVR+  Age-         z
+231    85    24  2.682158
+724    85    24  2.682158
+294    82    22  2.630106
+926    81    22  2.479377
+311    75    20  2.436447
+21     82    25  2.401181
+432    74    19  2.357007
+795    74    19  2.357007
+588    77    21  2.338106
+753    80    22  2.328649
+743    74    20  2.272510
+698    74    20  2.272510
+919    82    24  2.225659
+728    76    21  2.183537
+219    79    22  2.177920
+14     78    23  2.139727
+763    78    23  2.139727
+971    70    18  2.110648
+144    73    20  2.108572
+838    73    20  2.108572
+
+Spearman correlation, skill moves vs OVR: r = 0.305, p = 6.4e-23
+             count  mean
+Skill moves             
+1              126  64.7
+2              470  64.6
+3              341  68.3
+4               62  73.5
+5                1  86.0
+Same, controlling for age (within-age-group): r = 0.328, p = 1.6e-26
+Yes, higher skill moves go with higher ratings
