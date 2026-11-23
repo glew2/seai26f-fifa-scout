@@ -1,0 +1,23 @@
+Predicting OVR from 42 skill columns (ridge regression), trained on 800 players, tested on 200 unseen players:
+  typical error (MAE): 1.67 rating points, RMSE 2.14, R^2 0.912
+
+Stats that move the rating most (per 1 std dev):
+  Reactions          +2.46
+  PAS                +2.00
+  DRI                +1.97
+  Ball Control       +1.74
+  Heading Accuracy   +1.50
+  Dribbling          -1.41
+  Positioning        -1.36
+  Long Passing       -1.01
+
+Sample test players:
+  Row  actual  guess
+  696      48    46.0
+  965      72    70.7
+  547      72    70.2
+  649      63    59.9
+  587      73    72.2
+   46      75    66.1
+  224      51    48.9
+  714      72    72.4
