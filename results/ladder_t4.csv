@@ -7,3 +7,4 @@ t4,1,5,"Are our top young prospects really better than the rest, or did we just 
 t4,1,6,Do players with more skill moves (fancy dribbling tricks) really have higher ratings?,22,1,62383,685,0.0494,15.8,1.7,claude-sonnet-5-5
 t4,1,7,"As new scouting reports come in one at a time, tell me right away if each player is worth a closer look",24,1,63021,1082,0.0559,19.2,0.2,claude-sonnet-5-5
 t4,1,8,Tell me as soon as a new scouting report beats everyone on my shortlist,23,1,63576,1162,0.059,18.7,0.2,claude-sonnet-5-5
+t4,2,1,Find me unusually good young players,10,1,59510,336,0.0295,13.4,1.1,claude-sonnet-5-5
