@@ -1,0 +1,23 @@
+1000 players; pool = 281 young (age <= 22); prospects = top 15
+Honest test: choose prospects with one half of the attributes, check them on the OTHER half
+(judging them on the same numbers they were picked on would always look impressive).
+
+Random split 1:
+  held-out attributes        prospects +0.75  rest-of-young -0.49  d=1.34  95% CI [+0.48,+0.99]  luck-p=0.0001
+  held-out OVR               prospects +1.08  rest-of-young -0.79  d=2.02  95% CI [+0.84,+1.31]  luck-p=0.0001
+Random split 2:
+  held-out attributes        prospects +0.99  rest-of-young -0.46  d=1.56  95% CI [+0.77,+1.23]  luck-p=0.0001
+  held-out OVR               prospects +1.21  rest-of-young -0.80  d=2.17  95% CI [+0.90,+1.51]  luck-p=0.0001
+Random split 3:
+  held-out attributes        prospects +0.86  rest-of-young -0.37  d=1.33  95% CI [+0.60,+1.11]  luck-p=0.0001
+  held-out OVR               prospects +1.20  rest-of-young -0.80  d=2.16  95% CI [+0.93,+1.49]  luck-p=0.0001
+Random split 4:
+  held-out attributes        prospects +1.04  rest-of-young -0.42  d=1.57  95% CI [+0.87,+1.21]  luck-p=0.0001
+  held-out OVR               prospects +1.09  rest-of-young -0.79  d=2.03  95% CI [+0.73,+1.42]  luck-p=0.0001
+Random split 5:
+  held-out attributes        prospects +0.88  rest-of-young -0.45  d=1.47  95% CI [+0.67,+1.08]  luck-p=0.0001
+  held-out OVR               prospects +1.13  rest-of-young -0.80  d=2.09  95% CI [+0.94,+1.35]  luck-p=0.0001
+
+Median luck-p over splits: 0.0001  (small = not luck)
+Share of the selection edge that survives on unseen attributes: 81% (the rest is luck / regression to the mean)
+Verdict: REAL: prospects stay clearly better on data not used to pick them.
