@@ -1,0 +1,23 @@
+Loaded 1000 players
+Young = age <= 23 (360 players); prospect list = top 20
+
+Question: if we pick prospects using only part of the evidence, are they
+really better on a measure that played no role in picking them (OVR)?
+Prospects are chosen from out-of-fold scores built from a random half of the
+stat columns; OVR of the player is never used for his own selection.
+
+split  prospect OVR  rest-young    all      gap vs young [95% CI]     d   perm p
+    1          75.8        61.6   66.4      +14.2 [+12.8,+15.7]  2.51   0.0002
+    2          75.8        61.6   66.4      +14.2 [+12.9,+15.7]  2.53   0.0002
+    3          75.7        61.6   66.4      +14.1 [+12.7,+15.6]  2.50   0.0002
+    4          75.7        61.6   66.4      +14.1 [+12.7,+15.7]  2.50   0.0002
+    5          75.8        61.6   66.4      +14.2 [+12.8,+15.8]  2.53   0.0002
+    6          75.8        61.5   66.4      +14.3 [+12.9,+15.7]  2.54   0.0002
+
+Naive list (top young by OVR) re-checked on independent evidence:
+  Prospects' stat-based score is on average +1.97 SD above other young players
+  (their raw OVR gap is +15.1, which is partly guaranteed by selecting on OVR)
+
+Verdict:
+  6/6 independent selections beat chance (p<0.05, CI above 0); average OVR gap vs other young players +14.2.
+  The top prospects are genuinely better, not just lucky: the advantage holds when the player's own rating is not used to pick him.
