@@ -1,0 +1,13 @@
+Type descriptions:
+  Type 0: high SHO + PAS (n=40)
+  Type 1: high PAS + DRI (n=187)
+  Type 2: high PAC + SHO (n=177)
+  Type 3: high DEF + PHY (n=182)
+  Type 4: high SHO + PHY (n=142)
+  Type 5: high DEF + PHY (n=272)
+
+Classifying new players:
+  [PAC 72, SHO 70, PAS 65, DRI 71, DEF 42, PHY 73, GK Diving 72] -> Type 1 (high PAS + DRI)
+  [PAC 82, SHO 72, PAS 73, DRI 81, DEF 71, PHY 76, GK Diving 66] -> Type 1 (high PAS + DRI)
+  [PAC 60, SHO 29, PAS 43, DRI 52, DEF 62, PHY 71, GK Diving 66] -> Type 3 (high DEF + PHY)
+  [PAC 90, SHO 85, PAS 70, DRI 85, DEF 30, PHY 70, GK Diving 10] -> Type 0 (high SHO + PAS)
