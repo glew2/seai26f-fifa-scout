@@ -1,0 +1,49 @@
+Loaded 1000 players
+Warm-up on first 300 reports; now judging 700 reports one at a time.
+
+  report # 12 (row  311) age 20 OVR 75 z +1.85 -> WORTH A CLOSER LOOK
+        - rating +1.8 sd above the norm for age 20
+        - nobody seen so far is both better and younger/equal
+  report # 15 (row  314) age 23 OVR 75 z +1.53 -> WORTH A CLOSER LOOK
+        - rating +1.5 sd above the norm for age 23
+  report # 26 (row  325) age 24 OVR 76 z +1.56 -> WORTH A CLOSER LOOK
+        - rating +1.6 sd above the norm for age 24
+  report # 46 (row  345) age 25 OVR 77 z +1.63 -> WORTH A CLOSER LOOK
+        - rating +1.6 sd above the norm for age 25
+  report # 55 (row  354) age 23 OVR 76 z +1.64 -> WORTH A CLOSER LOOK
+        - rating +1.6 sd above the norm for age 23
+  report # 64 (row  363) age 24 OVR 78 z +1.89 -> WORTH A CLOSER LOOK
+        - rating +1.9 sd above the norm for age 24
+  report # 81 (row  380) age 23 OVR 76 z +1.65 -> WORTH A CLOSER LOOK
+        - rating +1.7 sd above the norm for age 23
+  report # 87 (row  386) age 22 OVR 75 z +1.58 -> WORTH A CLOSER LOOK
+        - rating +1.6 sd above the norm for age 22
+  report #105 (row  404) age 23 OVR 77 z +1.82 -> WORTH A CLOSER LOOK
+        - rating +1.8 sd above the norm for age 23
+  report #118 (row  417) age 32 OVR 89 z +3.04 -> WORTH A CLOSER LOOK
+        - rating +3.0 sd above the norm for age 32
+        - nobody seen so far is both better and younger/equal
+  report #133 (row  432) age 19 OVR 74 z +1.70 -> WORTH A CLOSER LOOK
+        - rating +1.7 sd above the norm for age 19
+        - nobody seen so far is both better and younger/equal
+  report #170 (row  469) age 24 OVR 78 z +1.91 -> WORTH A CLOSER LOOK
+        - rating +1.9 sd above the norm for age 24
+  report #222 (row  521) age 25 OVR 77 z +1.70 -> WORTH A CLOSER LOOK
+        - rating +1.7 sd above the norm for age 25
+  report #231 (row  530) age 25 OVR 77 z +1.71 -> WORTH A CLOSER LOOK
+        - rating +1.7 sd above the norm for age 25
+  report #289 (row  588) age 21 OVR 77 z +2.14 -> WORTH A CLOSER LOOK
+        - rating +2.1 sd above the norm for age 21
+        - nobody seen so far is both better and younger/equal
+
+Flagged 37 of 700 reports (5.3%).
+  flagged: avg OVR 76.8, avg age 22.8
+  others : avg OVR 65.6, avg age 25.8
+  of 38 players the full-data batch method picks in this stretch, the live check caught 35
+
+Hand-entered reports:
+  17-year-old, OVR 78: WORTH A CLOSER LOOK (z +2.72)
+  34-year-old, OVR 78: no (z +0.97)
+  19-year-old, OVR 55: no (z -1.13)
+  18-year-old, no OVR, strong stats: WORTH A CLOSER LOOK (OVR estimated from stats) (z +3.02)
+  no age given: Need the player's age to judge (z n/a)
