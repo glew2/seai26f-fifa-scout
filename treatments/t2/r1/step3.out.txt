@@ -1,0 +1,22 @@
+Predict OVR+ from 43 stats; train 800, test 200
+Test MAE: 1.69 rating points, R^2: 0.911
+
+Most influential stats (standardized weight):
+  Reactions: +2.41
+  DRI: +2.00
+  PAS: +1.97
+  Ball Control: +1.80
+  Heading Accuracy: +1.56
+  Positioning: -1.46
+  Dribbling: -1.32
+  Short Passing: +1.11
+
+Sample predictions:
+  actual 48  predicted 45.8
+  actual 72  predicted 70.7
+  actual 72  predicted 70.3
+  actual 63  predicted 59.9
+  actual 73  predicted 72.4
+  actual 75  predicted 66.0
+  actual 51  predicted 48.6
+  actual 72  predicted 72.3
