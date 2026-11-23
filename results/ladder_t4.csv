@@ -10,3 +10,4 @@ t4,1,8,Tell me as soon as a new scouting report beats everyone on my shortlist,2
 t4,2,1,Find me unusually good young players,10,1,59510,336,0.0295,13.4,1.1,claude-sonnet-5-5
 t4,2,2,"Group players into types (finishers, playmakers, destroyers...) even though we lost the position labels",11,1,59817,707,0.0394,15.6,3.2,claude-sonnet-5-5
 t4,2,3,Guess a player's overall rating from his stats,13,1,60176,436,0.0381,15.2,7.6,claude-sonnet-5-5
+t4,2,4,"Given a new player's stats, tell me what type of player he is",16,1,60593,826,0.0437,17.7,3.2,claude-sonnet-5-5

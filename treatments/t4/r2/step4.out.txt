@@ -1,0 +1,34 @@
+24 unusually good young players (age <= 25.0, OVR z-score > 2 vs same-age peers)
+     OVR+  Age-         z
+231    85    24  2.682158
+724    85    24  2.682158
+294    82    22  2.630106
+926    81    22  2.479377
+311    75    20  2.436447
+21     82    25  2.401181
+432    74    19  2.357007
+795    74    19  2.357007
+588    77    21  2.338106
+753    80    22  2.328649
+743    74    20  2.272510
+698    74    20  2.272510
+919    82    24  2.225659
+728    76    21  2.183537
+219    79    22  2.177920
+14     78    23  2.139727
+763    78    23  2.139727
+971    70    18  2.110648
+144    73    20  2.108572
+838    73    20  2.108572
+Type 0: 185 players, mean OVR 74.0, mean age 27.5, top traits: Vision, PAS, Shot Power, Curve, Free Kick Accuracy
+Type 1: 184 players, mean OVR 63.1, mean age 24.7, top traits: Sliding Tackle, Standing Tackle, Def Awareness, DEF, Interceptions
+Type 2: 240 players, mean OVR 64.0, mean age 24.3, top traits: Finishing, Volleys, Penalties, Positioning, Skill moves
+Type 3: 62 players, mean OVR 58.6, mean age 24.3, top traits: SHO, PAS, DRI, PAC, Strength
+Type 4: 64 players, mean OVR 70.5, mean age 29.3, top traits: GK Positioning, GK Handling, GK Diving, GK Reflexes, GK Kicking
+Type 5: 265 players, mean OVR 66.4, mean age 25.6, top traits: Sliding Tackle, Interceptions, Standing Tackle, Def Awareness, DEF
+Player 0: OVR 71, age 34 -> Type 4 (top traits: GK Positioning, GK Handling, GK Diving, GK Reflexes, GK Kicking); step2 type = 4.0
+Player 1: OVR 77, age 26 -> Type 0 (top traits: Vision, PAS, Shot Power, Curve, Free Kick Accuracy); step2 type = 0.0
+Player 2: OVR 65, age 25 -> Type 2 (top traits: Finishing, Volleys, Penalties, Positioning, Skill moves); step2 type = 2.0
+Player 3: OVR 66, age 30 -> Type 5 (top traits: Sliding Tackle, Interceptions, Standing Tackle, Def Awareness, DEF); step2 type = 5.0
+Player 4: OVR 67, age 24 -> Type 5 (top traits: Sliding Tackle, Interceptions, Standing Tackle, Def Awareness, DEF); step2 type = 5.0
+Agreement with step2 on all players: 1.0
