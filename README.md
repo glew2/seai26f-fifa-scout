@@ -62,6 +62,16 @@ another. The LLM sees its earlier steps' code; t2 is also told to reuse it.
 Every step is run, and its output saved next to it as `step<n>.out.txt`.
 Results go to `results/ladder.csv`.
 
+## Statistics
+
+```bash
+lua scripts/same.lua      # t1 vs t2 per step, per run total, and step 1 vs last step
+```
+
+Uses `cohen`, `ks`, `cliffs` and `same` copied unchanged from the course's
+`ezr.lua` (defaults: same if cohen <= .35 and cliffs <= .195 and ks <= 1.36).
+A difference is reported only when `same` says DIFFERENT.
+
 ## Run
 
 ```bash
