@@ -19,3 +19,4 @@ t3,3,1,Find me unusually good young players,24,1,59465,1004,0.0362,17.8,0.2,clau
 t3,3,2,"Group players into types (finishers, playmakers, destroyers...) even though we lost the position labels",38,1,60106,1257,0.046,19.2,3.8,claude-sonnet-5-5
 t3,3,3,Guess a player's overall rating from his stats,40,1,60997,947,0.0465,15.8,4.6,claude-sonnet-5-5
 t3,3,4,"Given a new player's stats, tell me what type of player he is",57,1,61917,1843,0.0591,24.0,9.0,claude-sonnet-5-5
+t3,3,5,"Are our top young prospects really better than the rest, or did we just get lucky?",56,1,55685,2472,0.0704,33.0,2.9,claude-sonnet-5-5

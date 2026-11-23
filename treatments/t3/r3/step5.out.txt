@@ -1,0 +1,12 @@
+1000 players; 35 top young prospects (age <= 24, OVR z >= 2)
+
+OVR gap vs all others          : +10.1  95% CI [+8.8, +11.5]  effect 1.45 SD  p=0.0001
+OVR gap vs other young players : +14.0  95% CI [+12.6, +15.4]  effect 2.06 SD  p=0.0001
+
+Avg detailed-skill z (not used for selection): prospects +0.53 vs rest -0.02
+  gap +0.55  95% CI [+0.40, +0.69]  effect 0.87 SD  p=0.0001
+
+Split-half replication (20 random splits): selected on half the skills, scored on the other half
+  mean held-out gap +0.69 SD-units; significant (p<0.05) in 20/20 splits
+
+Verdict: prospects are genuinely better, not just lucky.
