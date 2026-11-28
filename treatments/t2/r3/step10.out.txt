@@ -1,0 +1,8 @@
+Loaded 1000 players. Method: step-1 young gems (10 picks).
+Method picks: mean OVR 78.3, mean age 21.9
+Compared with 5000 random draws of 10 players each:
+baseline               pool OVR pool age  beats OVR  beats age
+random (everyone)          66.4     25.6     100.0%      99.6%
+random (age <= 23)         62.3     20.9     100.0%       1.7%
+Answer: Yes - our picks are both better-rated and younger than random picks.
+{"verdict": "yes", "picks": [294, 926, 753, 219, 588, 14, 763, 728, 404, 311]}
