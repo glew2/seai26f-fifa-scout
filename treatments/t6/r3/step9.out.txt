@@ -1,0 +1,14 @@
+Checked 100 reports against 1000 known players (no labels spent)
+
+rank  row  column                value  nbrMean   zGap
+   1    1  PAS                     670     68.2   62.1
+   2    7  Composure               580     56.2   41.9
+   3   27  Sprint Speed            690     72.6   39.8
+   4    4  Sliding Tackle          760     72.8   33.0
+   5   94  PHY                     -76     68.6   14.8
+   6   74  Balance                 -82     65.6   10.1
+   7   49  DRI                       5     55.6    5.4
+   8   61  GK Handling              61     56.2    1.9
+   9   36  Crossing                  4     39.0    1.9
+  10   75  GK Positioning           62     56.8    1.8
+{"suspects": [1, 7, 27, 4, 94, 74, 49, 61, 36, 75]}
