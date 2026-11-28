@@ -1,0 +1,55 @@
+Pool players: 1000, new reports: 100, free columns: 42 (no oracle labels used)
+Each stat is predicted from the other stats with a ridge model fitted on the pool.
+Flag line: largest |z| >= 20.6 (pool players over it: 5 of 1000)
+Reports with hard problems: 7, reports over the line: 5
+
+Suspected data entry errors (most suspicious first): 9
+
+ 1. report row 94: suspicion score 224.6, largest |z| 124.6
+     - PHY = -76 is outside the possible range 0-99
+     - Strength = 74, but the other stats suggest about -51 (z +124.6)
+     - Stamina = 89, but the other stats suggest about -88 (z +45.1)
+     - Aggression = 66, but the other stats suggest about -98 (z +28.8)
+
+ 2. report row 1: suspicion score 133.4, largest |z| 33.4
+     - PAS = 670 is outside the possible range 0-99
+     - Short Passing = 74, but the other stats suggest about 127 (z -33.4)
+     - Vision = 65, but the other stats suggest about 150 (z -31.0)
+     - Crossing = 60, but the other stats suggest about 148 (z -23.6)
+
+ 3. report row 27: suspicion score 121.0, largest |z| 21.0
+     - Sprint Speed = 690 is outside the possible range 0-99
+     - Acceleration = 69, but the other stats suggest about 43 (z +21.0)
+     - Def Awareness = 66, but the other stats suggest about 24 (z +21.0)
+
+ 4. report row 73: suspicion score 114.0, largest |z| 14.0
+     - Heading Accuracy = -11 is outside the possible range 0-99
+     - Strength = 41, but the other stats suggest about 55 (z -14.0)
+
+ 5. report row 74: suspicion score 110.2, largest |z| 10.2
+     - Balance = -82 is outside the possible range 0-99
+     - Dribbling = 77, but the other stats suggest about 87 (z -10.2)
+
+ 6. report row 49: suspicion score 106.7, largest |z| 106.7
+     - Dribbling = 59, but the other stats suggest about -48 (z +106.7)
+     - Ball Control = 61, but the other stats suggest about -63 (z +85.5)
+     - DRI = 5, but the other stats suggest about 59 (z -53.9)
+
+ 7. report row 4: suspicion score 103.3, largest |z| 3.3
+     - Sliding Tackle = 760 is outside the possible range 0-99
+
+ 8. report row 7: suspicion score 102.4, largest |z| 2.4
+     - Composure = 580 is outside the possible range 0-99
+
+ 9. report row 61: suspicion score 38.8, largest |z| 38.8
+     - Finishing = 47, but the other stats suggest about 8 (z +38.8)
+     - Sprint Speed = 22, but the other stats suggest about 45 (z -22.7)
+     - Dribbling = 6, but the other stats suggest about 28 (z -22.3)
+
+Closest reports that were not flagged:
+  row  83: largest |z| 20.5 on Strength (78 vs about 57)
+  row  76: largest |z| 19.5 on Strength (80 vs about 61)
+  row  86: largest |z| 18.0 on Strength (42 vs about 60)
+
+Note: a flag means the stats do not fit together like a real player's; check the original report before using it.
+{"suspects": [94, 1, 27, 73, 74, 49, 4, 7, 61]}
