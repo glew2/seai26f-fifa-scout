@@ -1,0 +1,14 @@
+labels spent: 0   (oddness cut-off 0.162)
+ row  out-of-range  oddness  worst cell
+   1          9.37    0.119  PAS=670
+   4          8.63    0.137  Sliding Tackle=760
+  27          7.44    0.133  Sprint Speed=690
+   7          6.85    0.164  Composure=580
+  94          2.13    0.162  PHY=-76
+  74          1.40    0.131  Balance=-82
+  49          0.46    0.145  DRI=5
+  73          0.23    0.039  Heading Accuracy=-11
+  36          0.06    0.137  Crossing=4
+  93          0.05    0.151  Shot Power=21
+10 suspect reports of 100
+{"suspects": [1, 4, 27, 7, 94, 74, 49, 73, 36, 93]}
