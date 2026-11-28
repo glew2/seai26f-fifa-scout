@@ -1,0 +1,43 @@
+method: acquirer labelled 28 (spent 28 of 50)
+method: labelled 38 in total after checking the tree's top 10 (spent 38)
+random arm: labelled 12 (spent 50 of 50)
+
+method picks (best first):
+rank    row   OVR+   Age-     d2h
+   1    294     82     22   0.163
+   2    231     85     24   0.253
+   3     98     75     21   0.273
+   4    386     75     22   0.289
+   5    363     78     24   0.300
+   6    109     80     25   0.340
+   7    683     80     25   0.340
+   8    330     75     24   0.356
+   9    345     77     25   0.372
+  10    261     76     25   0.388
+
+random picks:
+   1    748     70     25   0.529
+   2    602     63     19   0.607
+   3    188     60     23   0.673
+   4    480     66     23   0.573
+   5     16     68     22   0.506
+   6    636     79     30   0.626
+   7    978     52     18   0.694
+   8     89     66     21   0.551
+   9    656     68     30   0.780
+  10    761     77     28   0.554
+
+summary:
+  method picks           n=10  mean OVR  78.3  mean age 23.7  mean d2h 0.307  median d2h 0.340
+  random picks           n=10  mean OVR  66.9  mean age 23.9  mean d2h 0.609  median d2h 0.607
+  random arm (all)       n=12  mean OVR  67.3  mean age 24.8  mean d2h 0.621  median d2h 0.607
+
+method vs random picks: cohen d=3.94  cliffs=1.00  ks=2.24 -> DIFFERENT
+10 of 10 method picks beat the random arm's median player
+
+equal budget (38 labels, keep best 10), bootstrapped from the random arm:
+  random scout expected mean d2h 0.531 vs method 0.307; p = 0.0005
+
+Answer: YES. The scouting method's picks are clearly better (higher rated, younger) than random picks.
+labels spent 50 of 50
+{"verdict": "yes", "picks": [294, 231, 98, 386, 363, 109, 683, 330, 345, 261]}
