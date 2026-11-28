@@ -1,0 +1,20 @@
+Learned stat relationships from 1000 players in ..\..\..\data\fifa1000.csv
+Checking 100 reports from ..\..\..\data\suspect_reports.csv
+Suspect threshold (99.5% of clean-data scores, at least 4): 4.93
+
+rank   row  GK   score  why
+   1    73 yes 2000000.0  Skill moves = -1, expected about 1 (surprise 2000000.0); Skill moves = -1 (must be 1-5)
+   2    27      1255.8  PAC = 69, expected about 411 (surprise 1255.8); Sprint Speed = 690, expected about 69 (surprise 1231.0)
+   3     7       630.0  Composure = 580 (must be 1-99); Composure = 580, expected about 56 (surprise 130.6)
+   4    49       419.2  DRI = -59, expected about 59 (surprise 419.2); Dribbling = 59, expected about -189 (surprise 391.2)
+   5     4       174.0  Age- = 104 (impossible age); Age- = 104, expected about 29 (surprise 23.1)
+   6     1       126.0  Age- = 4 (impossible age); Age- = 4, expected about 25 (surprise 6.4)
+   7    36        26.6  PAS = 51, expected about 44 (surprise 26.6); Crossing = 4, expected about 42 (surprise 26.4)
+   8    61 yes    17.7  Finishing = 47, expected about 10 (surprise 17.7); Curve = 34, expected about 10 (surprise 10.5)
+   9    94        12.3  OVR+ = 99, expected about 73 (surprise 12.3); Reactions = 70, expected about 89 (surprise 5.8)
+  10    40         9.9  Positioning = 4, expected about 50 (surprise 9.9); SHO = 40, expected about 37 (surprise 9.6)
+
+11 of 100 reports look like data entry errors; the top 10 are listed.
+Most normal reports score below 2.2. Check the flagged values against the original scouting notes.
+
+{"suspects": [73, 27, 7, 49, 4, 1, 36, 61, 94, 40]}
