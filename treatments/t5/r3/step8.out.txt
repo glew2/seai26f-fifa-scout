@@ -1,0 +1,20 @@
+players: 1000   OVR mean 66.4 sd 7.0   Age mean 25.6 sd 4.6
+model: ridge regression of OVR on 36 stats, fit on the 150 most
+similar players; each stat is tried at +10 points (capped at 99).
+
+  row  OVR  Age fitErr  best stats to train (predicted OVR gain)    
+    8   59   20   0.90  Ball Control 59->+1.85, Reactions 62->+1.61, Sprint Speed 69->+1.11
+  263   60   19   0.79  Standing Tackle 60->+1.74, Reactions 55->+1.41, Def Awareness 60->+0.92
+  311   75   20   0.55  Ball Control 75->+1.65, Positioning 76->+1.10, Finishing 79->+1.03
+  398   59   20   0.89  Standing Tackle 59->+1.86, Ball Control 60->+1.43, Reactions 61->+1.34
+  433   63   20   0.70  Ball Control 68->+1.54, Positioning 61->+1.34, Dribbling 69->+1.20
+  443   54   20   1.00  Reactions 45->+1.53, Heading Accuracy 53->+1.13, Standing Tackle 63->+1.04
+  466   68   20   0.98  Short Passing 69->+1.99, Reactions 69->+1.95, Ball Control 72->+1.74
+  477   65   20   1.05  Reactions 65->+1.89, Short Passing 64->+1.78, Ball Control 64->+1.77
+  501   55   18   0.96  Reactions 55->+1.51, Standing Tackle 55->+1.20, Heading Accuracy 52->+0.91
+  899   58   20   0.83  Ball Control 63->+1.63, Reactions 41->+1.19, Crossing 52->+1.07
+
+For each youngster, the first stat listed is the one whose
++10 points of training is predicted to lift his OVR the most,
+judged by how OVR rises with that stat among players like him.
+{"advice": {"8": "Ball Control", "263": "Standing Tackle", "311": "Ball Control", "398": "Standing Tackle", "433": "Ball Control", "443": "Reactions", "466": "Short Passing", "477": "Reactions", "501": "Reactions", "899": "Ball Control"}}
