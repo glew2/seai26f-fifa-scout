@@ -1,0 +1,26 @@
+Loaded 1000 players, 42 free columns.
+Coverage labels: 30
+Targeted round 1: spent=35
+Targeted round 2: spent=40
+Targeted round 3: spent=45
+Targeted round 4: spent=50
+Labelled 50 players: OVR 54-89, Age 19-37
+Stars (top 10% of utility, bar 1.146): 100 players; mean OVR 78.0, mean Age 26.7
+Candidate conditions: 1371
+
+Best rule per number of conditions (F1 for finding stars):
+  1: F1=0.706  Reactions >= 74
+  2: F1=0.755  Short Passing >= 70 AND Reactions >= 71
+  3: F1=0.762  Short Passing >= 70 AND Dribbling >= 45 AND Reactions >= 71
+
+Rule of thumb - a future star when ALL of these hold:
+  Short Passing >= 70
+  Reactions >= 71
+Pool: rule flags 112 players; 80 are stars (precision 71%, finds 80% of stars; base rate 10%).
+Flagged players: mean OVR 77.5, mean Age 27.1 vs others 65.8, 26.1
+Check on 50 labelled players (true labels): rule flags 21
+  flagged: mean OVR 81.3, mean Age 26.8, mean utility 1.347
+  others:  mean OVR 67.2, mean Age 26.7, mean utility 0.953
+Note: the stars come from a model fitted on 50 labels, so the rule is a rough guide, not a guarantee.
+Labels used: 50 / 50
+{"rule": [["Short Passing", ">=", 70], ["Reactions", ">=", 71]]}
