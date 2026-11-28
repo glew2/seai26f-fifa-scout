@@ -1,0 +1,11 @@
+Loaded 1000 players.
+skill players  mean OVR mean age-adj
+    1     126      64.7         -2.6
+    2     470      64.6         -1.4
+    3     341      68.3         +1.7
+    4      62      73.5         +6.3
+    5       1      86.0        +18.7
+Trend: +2.95 OVR per extra skill-move star (correlation r = 0.33)
+Age-adjusted: +2.88 OVR per star (r = 0.36)
+Answer: Yes - more skill moves go with higher ratings.
+{"verdict": "yes"}
