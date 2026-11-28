@@ -1,0 +1,31 @@
+players: 1000   mean OVR 66.4   mean Skill moves 2.34
+
+OVR+ by number of skill moves:
+ stars     n   mean    p10 median    p90     sd
+     1   126   64.7     55     65     73   7.35
+     2   470   64.6     56     65     73   6.50
+     3   341   68.3     61     68     76   5.99
+     4    62   73.5     65     73     84   7.26
+     5     1   86.0     86     86     86   0.00
+
+Statistical ranks (0 = best; ties = not significantly different):
+  rank 0  sm=5  (median OVR 86)
+  rank 1  sm=4  (median OVR 73)
+  rank 2  sm=3  (median OVR 68)
+  rank 3  sm=2  (median OVR 65)
+  rank 3  sm=1  (median OVR 65)
+
+Spearman rho(Skill moves, OVR+) over all players: 0.305
+Fewest vs most stars (groups with n>=20): 1 stars vs 4 stars
+  mean gap 8.83 OVR   cohen 1.21   cliffs 0.60   ks 2.78   -> real difference
+
+Within age bands (controls for age):
+     ages     n     rho
+   0-21     212   0.430
+  22-25     321   0.392
+  26-29     250   0.291
+  30-99     217   0.226
+
+Answer: YES. More skill moves goes with higher OVR (rho 0.30, 4-star players avg 8.8 more OVR than 1-star), and it holds within 4/4 age bands.
+Note: this is association, not cause; skill moves are part of a player's card.
+{"verdict": "yes"}
