@@ -1,0 +1,26 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Low-rated = bottom 25% (OVR <= 62): 266 players (typical others: mean OVR 69.5)
+Goalkeepers detected: 183 (87 low-rated)
+
+Models of OVR from stats:
+  outfield   n= 817  ridge cross-validated MAE 1.66 OVR points
+  goalkeeper n= 183  ridge cross-validated MAE 0.86 OVR points
+
+Low-rated players sit 11.5 OVR points below the others.
+Stats that cost low-rated players the most OVR points (average over low-rated):
+rank                 stat  pts lost  % hurt  gap (SD)
+   1            Reactions      2.81   98.9%     -1.49
+   2         Ball Control      1.32   84.2%     -0.82
+   3        Short Passing      0.96   85.3%     -0.90
+   4                  DRI      0.94   94.4%     -1.06
+   5                  PHY      0.85   91.4%     -1.09
+   6            Composure      0.78   92.5%     -1.20
+   7                  PAS      0.49   95.1%     -1.08
+   8     Heading Accuracy      0.49   80.8%     -0.68
+   9                  SHO      0.47   83.1%     -0.76
+  10              Stamina      0.39   73.7%     -0.85
+Sum of all stat blames: 10.6 OVR points
+
+Answer: low-rated players are low-rated mainly because of weak Reactions, Ball Control and Short Passing.
+
+{"stats": ["Reactions", "Ball Control", "Short Passing"]}
