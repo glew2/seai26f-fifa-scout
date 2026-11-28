@@ -1,0 +1,13 @@
+Labels spent: 50
+
+skill  n   meanOVR
+    1   2    60.50
+    2  23    64.83
+    3  20    68.60
+    4   5    74.20
+
+low  skill (1-2): n=25 mean=64.48 median=66
+high skill (3-5): n=25 mean=69.72 median=69
+cohen=0.79 cliffs=0.41 ks=1.56
+Statistically same? false. Higher skill moves -> higher OVR? yes
+{"verdict": "yes"}
