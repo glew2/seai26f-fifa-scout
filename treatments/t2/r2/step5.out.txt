@@ -1,0 +1,13 @@
+Players: 1000, labelled: 50, low-rated group: 16 (OVR <= 64)
+Stat                  gap(sd)  corr   blame
+Reactions                1.58  +0.93    1.47
+DRI                      1.31  +0.71    0.94
+Composure                1.18  +0.73    0.86
+PAS                      1.08  +0.68    0.73
+Vision                   1.16  +0.63    0.73
+Shot Power               0.98  +0.61    0.60
+PHY                      0.98  +0.58    0.58
+Long Passing             0.95  +0.58    0.55
+Jumping                  0.86  +0.64    0.55
+GK Reflexes              1.13  +0.45    0.50
+{"stats": ["Reactions", "DRI", "Composure"]}
