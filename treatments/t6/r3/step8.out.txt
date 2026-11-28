@@ -1,0 +1,12 @@
+row     OVR   Age  model  work on                  gain
+8        59    20  61.02  Reactions               10.03
+263      60    19  59.60  Reactions                6.53
+311      75    20  74.80  Reactions                8.62
+398      59    20  60.25  Reactions                9.83
+433      63    20  63.40  Reactions                7.85
+443      54    20  54.10  DEF                      3.99
+466      68    20  67.61  Reactions               10.71
+477      65    20  65.84  Reactions                9.97
+501      55    18  56.25  Reactions                9.16
+899      58    20  58.75  PAC                      2.11
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "DEF", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "PAC"}}
