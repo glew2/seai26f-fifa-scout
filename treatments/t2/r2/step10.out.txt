@@ -1,0 +1,16 @@
+Players: 1000, labelled: 50 (30 by method, 20 at random)
+ Row   OVR  Age  Score   (method picks)
+  96    88   26  +1.49
+ 724    85   24  +1.72
+ 231    85   24  +1.72
+ 131    88   27  +1.22
+ 393    86   27  +1.01
+ 919    82   24  +1.40
+ 315    84   26  +1.06
+ 755    87   29  +0.57
+  21    82   25  +1.12
+ 453    83   26  +0.96
+Method picks mean score: +1.23
+Random players mean score: -0.64
+Random teams of 10 that match or beat the method: p = 0.0002
+{"verdict": "yes", "picks": [96, 724, 231, 131, 393, 919, 315, 755, 21, 453]}
