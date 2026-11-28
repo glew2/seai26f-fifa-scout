@@ -1,0 +1,92 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Trainable stats considered: 34 (training adds up to 5 points, no stat above 99)
+Goalkeepers detected: 183
+
+Group-wide models of OVR from stats + age (cross-validated MAE):
+  outfield   n= 817  MAE 1.65 OVR points
+  goalkeeper n= 183  MAE 1.35 OVR points
+
+Row 8: age 20, OVR 59, outfield; model fit on his 200 most similar players
+                  stat   now  +pts  OVR per pt  OVR gain
+             Reactions    62     5       0.177     +0.89
+          Ball Control    59     5       0.170     +0.85
+         Short Passing    52     5       0.110     +0.55
+  -> work on Reactions (group-wide model says Reactions, gain +1.29)
+
+Row 263: age 19, OVR 60, outfield; model fit on his 200 most similar players
+                  stat   now  +pts  OVR per pt  OVR gain
+             Reactions    55     5       0.161     +0.80
+          Ball Control    58     5       0.112     +0.56
+         Short Passing    57     5       0.093     +0.46
+  -> work on Reactions (group-wide model says Reactions, gain +1.29)
+
+Row 311: age 20, OVR 75, outfield; model fit on his 200 most similar players
+                  stat   now  +pts  OVR per pt  OVR gain
+          Ball Control    75     5       0.154     +0.77
+           Positioning    76     5       0.111     +0.56
+             Dribbling    70     5       0.100     +0.50
+  -> work on Ball Control (group-wide model says Reactions, gain +1.29)
+
+Row 398: age 20, OVR 59, outfield; model fit on his 200 most similar players
+                  stat   now  +pts  OVR per pt  OVR gain
+             Reactions    61     5       0.149     +0.74
+          Ball Control    60     5       0.120     +0.60
+             Dribbling    63     5       0.097     +0.48
+  -> work on Reactions (group-wide model says Reactions, gain +1.29)
+
+Row 433: age 20, OVR 63, outfield; model fit on his 200 most similar players
+                  stat   now  +pts  OVR per pt  OVR gain
+          Ball Control    68     5       0.174     +0.87
+             Dribbling    69     5       0.119     +0.60
+             Reactions    62     5       0.107     +0.54
+  -> work on Ball Control (group-wide model says Reactions, gain +1.29)
+
+Row 443: age 20, OVR 54, goalkeeper; model fit on his 182 most similar players
+                  stat   now  +pts  OVR per pt  OVR gain
+               Jumping    59     5       0.462     +2.31
+           GK Handling    64     5       0.224     +1.12
+             Reactions    45     5       0.205     +1.02
+  -> work on Jumping (group-wide model says Jumping, gain +2.32)
+
+Row 466: age 20, OVR 68, outfield; model fit on his 200 most similar players
+                  stat   now  +pts  OVR per pt  OVR gain
+          Ball Control    72     5       0.196     +0.98
+         Short Passing    69     5       0.163     +0.82
+             Reactions    69     5       0.139     +0.70
+  -> work on Ball Control (group-wide model says Reactions, gain +1.29)
+
+Row 477: age 20, OVR 65, outfield; model fit on his 200 most similar players
+                  stat   now  +pts  OVR per pt  OVR gain
+             Reactions    65     5       0.183     +0.91
+          Ball Control    64     5       0.126     +0.63
+         Short Passing    64     5       0.105     +0.52
+  -> work on Reactions (group-wide model says Reactions, gain +1.29)
+
+Row 501: age 18, OVR 55, goalkeeper; model fit on his 182 most similar players
+                  stat   now  +pts  OVR per pt  OVR gain
+               Jumping    56     5       0.458     +2.29
+           GK Handling    64     5       0.227     +1.14
+             Reactions    55     5       0.208     +1.04
+  -> work on Jumping (group-wide model says Jumping, gain +2.32)
+
+Row 899: age 20, OVR 58, outfield; model fit on his 200 most similar players
+                  stat   now  +pts  OVR per pt  OVR gain
+          Ball Control    63     5       0.199     +0.99
+             Reactions    41     5       0.137     +0.69
+              Crossing    52     5       0.107     +0.53
+  -> work on Ball Control (group-wide model says Reactions, gain +1.29)
+
+Personal and group-wide models agree for 6 of 10 youngsters.
+Answer: for each youngster, the stat below gives the biggest rating gain per 5 points of training:
+  row 8: Reactions
+  row 263: Reactions
+  row 311: Ball Control
+  row 398: Reactions
+  row 433: Ball Control
+  row 443: Jumping
+  row 466: Ball Control
+  row 477: Reactions
+  row 501: Jumping
+  row 899: Ball Control
+
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Ball Control", "398": "Reactions", "433": "Ball Control", "443": "Jumping", "466": "Ball Control", "477": "Reactions", "501": "Jumping", "899": "Ball Control"}}
