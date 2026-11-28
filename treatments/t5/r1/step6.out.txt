@@ -1,0 +1,27 @@
+players: 1000   future star = best 10% by d2h (d2h <= 0.328)
+stars: 102   their mean OVR 74.0, mean Age 22.7 (all players: OVR 66.4, Age 25.6)
+
+Holdout check (rule learned on half the players):
+  rule: Short Passing >= 72  AND  Age- <= 25  AND  Reactions >= 63
+  train      n= 500 stars= 41  flagged=  29  hits= 29  precision 100.0%  recall  70.7%  lift 12.2x  F1 0.83
+  test       n= 500 stars= 61  flagged=  37  hits= 29  precision  78.4%  recall  47.5%  lift  6.4x  F1 0.59
+
+Rule of thumb (learned on all players):
+  IF  Ball Control >= 71  AND  Age- <= 25  THEN  take a closer look
+  all        n=1000 stars=102  flagged=  88  hits= 70  precision  79.5%  recall  68.6%  lift  7.8x  F1 0.74
+  Among flagged players 80% are future stars, vs 10% at random.
+
+Some flagged players:
+  row   OVR   Age    d2h  star?
+  311    75    20  0.110  yes
+  432    74    19  0.111  yes
+  795    74    19  0.111  yes
+  588    77    21  0.119  yes
+  698    74    20  0.124  yes
+  743    74    20  0.124  yes
+  728    76    21  0.125  yes
+   98    75    21  0.133  yes
+  144    73    20  0.142  yes
+  838    73    20  0.142  yes
+Note: OVR+ is never used; the rule only needs the report's stats and age.
+{"rule": [["Ball Control", ">=", 71], ["Age-", "<=", 25]]}
