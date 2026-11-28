@@ -1,0 +1,33 @@
+pool sizes by skill moves (free column):
+  1 stars:  126 players
+  2 stars:  470 players
+  3 stars:  341 players
+  4 stars:   62 players
+  5 stars:    1 players
+
+labelled 50 players (spent 50 of 50)
+
+OVR+ by skill moves (labelled sample):
+   stars    n meanOVR  median    min    max
+       1   13    65.8      68     48     78
+       2   12    61.6      64     48     68
+       3   12    71.8      72     64     83
+       4   12    74.8      75     66     82
+       5    1    86.0      86     86     86
+
+Spearman rho(skill moves, OVR+) = 0.540   permutation p = 0.0003  (n=50)
+
+low (1-2 stars): n=25 median OVR 64 mean 63.8
+high (4-5 stars): n=13 median OVR 75 mean 75.7
+cohen d=1.69  cliffs delta=0.79  ks=1.79  -> groups DIFFER
+
+ezr ranks of levels (0 = best OVR, ties share a rank):
+  1-stars  rank 3
+  2-stars  rank 4
+  3-stars  rank 2
+  4-stars  rank 1
+  5-stars  rank 0
+context (free, all players): Spearman rho(skill moves, DRI) = 0.455
+
+Answer: YES. More skill moves goes with higher OVR in this sample.
+{"verdict": "yes"}
