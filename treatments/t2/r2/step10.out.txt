@@ -1,0 +1,12 @@
+All 1,000 players:
+  method picks : mean OVR  77.0, mean age 20.7
+  random picks : mean OVR  66.4, mean age 25.6 (avg of 10000 draws)
+  random draws as good on both goals: 0 of 10000 (p = 0.0001)
+Last 200 players only (method rerun on them):
+  method picks : mean OVR  71.4, mean age 20.6
+  random picks : mean OVR  66.3, mean age 25.8 (avg of 10000 draws)
+  random draws as good on both goals: 0 of 10000 (p = 0.0001)
+
+Answer: Yes - our picks are younger and better than random picks, far beyond luck.
+(The method aims at youth and rating, so this checks the size of its edge. It does not show the picks will develop into better senior players.)
+{"verdict": "yes", "picks": [294, 926, 753, 795, 432, 219, 311, 588, 743, 698]}
