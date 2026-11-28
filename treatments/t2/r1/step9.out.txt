@@ -1,0 +1,13 @@
+Checked 100 reports against stat patterns of 1000 scout players
+ row     score               column  detail
+  94 1000000.0                  PHY  missing/out of range
+  74 1000000.0              Balance  missing/out of range
+  73 1000000.0     Heading Accuracy  missing/out of range
+  27 1000000.0         Sprint Speed  missing/out of range
+   7 1000000.0            Composure  missing/out of range
+   4 1000000.0       Sliding Tackle  missing/out of range
+   1 1000000.0                  PAS  missing/out of range
+  49      56.8                  DRI  value 5, expected ~59
+  61      22.7            Finishing  value 47, expected ~8
+  86       9.9                  SHO  value 64, expected ~56
+{"suspects": [94, 74, 73, 27, 7, 4, 1, 49, 61, 86]}
