@@ -1,0 +1,41 @@
+Loaded 1000 usable players from ..\..\..\data\fifa1000.csv
+Low-rated group: OVR <= 62 (266 players, mean OVR 58.0 vs 69.5 for the rest)
+Goalkeepers: 3 of the low group, 7 overall
+
+Biggest raw gaps (low group vs rest, in standard deviations):
+  stat                  low avg  rest avg  gap sd
+  Reactions                52.4      66.1   -1.49
+  Composure                47.0      62.0   -1.20
+  Jumping                  56.4      69.9   -1.10
+  PHY                      57.8      68.4   -1.09
+  PAS                      51.0      61.4   -1.08
+  DRI                      56.3      66.1   -1.06
+  Shot Power               48.7      61.4   -0.98
+  Short Passing            49.5      63.0   -0.90
+
+Ridge model of OVR on all stats (cross-validated):
+  lambda=1.0    CV MAE=1.70
+  lambda=10.0   CV MAE=1.69
+  lambda=30.0   CV MAE=1.70
+  lambda=100.0  CV MAE=1.77
+  lambda=300.0  CV MAE=1.97
+  chosen lambda=10.0
+
+Where the low group's -8.5 OVR points (vs average) come from:
+  rank stat                  OVR pts  weight  top3 in boot
+     1 Reactions               -2.76   +2.52     20/20
+     2 DRI                     -1.41   +1.81     20/20
+     3 PAS                     -1.25   +1.58     14/20
+     4 Ball Control            -0.97   +1.61      5/20
+     5 Heading Accuracy        -0.69   +1.38      0/20
+     6 Composure               -0.66   +0.75      0/20
+     7 PHY                     -0.63   +0.79      0/20
+     8 Short Passing           -0.61   +0.92      1/20
+     9 SHO                     -0.37   +0.66      0/20
+    10 Skill moves             -0.34   +0.81      0/20
+  controls: Age- -0.19, is_GK +0.00
+  'OVR pts' = model weight x how far below average the low group is; the most negative stats cost them the most.
+
+Answer: the low-rated players are held back most by Reactions, DRI, PAS.
+Note: this is an association from the rating model, not proof of cause.
+{"stats": ["Reactions", "DRI", "PAS"]}
