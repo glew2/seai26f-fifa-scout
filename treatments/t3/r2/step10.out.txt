@@ -1,0 +1,33 @@
+Loaded 1000 players; 1000 have both OVR+ and age.
+Young cutoff: age <= 23 (360 players).
+
+Method picks (step 1):
+  row  age  OVR      z  beats
+  294   22   82   3.40  77.1%
+  926   22   81   3.21  76.3%
+  753   22   80   3.02  75.8%
+  219   22   79   2.83  75.1%
+  588   21   77   2.69  81.1%
+  432   19   74   2.69  84.8%
+  795   19   74   2.69  84.8%
+  311   20   75   2.58  82.8%
+  728   21   76   2.50  78.9%
+   14   23   78   2.41  67.8%
+Picks: mean OVR 77.6, mean age 21.1  |  all players: mean OVR 66.4, mean age 25.6  |  young: mean OVR 62.3, mean age 20.9
+
+Scouting method: mean dominance share of its 10 picks = 0.784
+                baseline  random mean  random 95%  p-value
+    random (all players)        0.196       0.295   0.0001
+     random (young only)        0.248       0.367   0.0001
+
+Blind check: OVR predicted from other stats out of fold (MAE 1.05).
+Blind picks: [294, 404, 219, 98, 926, 753, 311, 128, 795, 432]  (overlap with method picks: 7 of 10); real mean OVR 76.6, mean age 20.7
+
+Blind method (judged on real OVR/age): mean dominance share of its 10 picks = 0.770
+                baseline  random mean  random 95%  p-value
+    random (all players)        0.196       0.297   0.0001
+     random (young only)        0.247       0.366   0.0001
+
+Answer:
+  Yes. The method's picks each beat 78% of the pool on both rating and youth on average, versus 20% for random picks and 25% for random youngsters; no random list out of 10000 did as well often enough to be chance (p < 0.05). Even picking blind from other stats it scores 77%.
+{"verdict": "yes", "picks": [294, 926, 753, 219, 588, 432, 795, 311, 728, 14]}
