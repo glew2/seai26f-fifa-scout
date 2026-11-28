@@ -1,0 +1,15 @@
+Labelled players: 0 (no goals needed to spot entry errors)
+Reports checked: 100 against 1000 known players
+
+  row   score  odd stat                value     pool
+    1  125.09  PAS                       670   27..89
+    7   84.34  Composure                 580   15..87
+   27   81.18  Sprint Speed              690   15..95
+    4   68.25  Sliding Tackle            760    9..87
+   94   29.17  PHY                       -76   35..87
+   74   20.13  Balance                   -82   20..93
+   49   11.34  DRI                         5   32..91
+   73    5.32  Heading Accuracy          -11    8..89
+   36    5.18  Crossing                    4    9..86
+   93    4.52  Shot Power                 21   24..89
+{"suspects": [1, 7, 27, 4, 94, 74, 49, 73, 36, 93]}
