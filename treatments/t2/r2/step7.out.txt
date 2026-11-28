@@ -1,0 +1,8 @@
+Players: 1000, labelled: 50, on trade-off front: 5
+ Row   OVR  Age
+ 417    89   32
+  96    88   26
+ 724    85   24
+  98    75   21
+ 795    74   19
+{"front": [417, 96, 724, 98, 795]}
