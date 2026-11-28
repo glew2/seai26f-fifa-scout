@@ -1,0 +1,27 @@
+players: 1000   OVR mean 66.4 sd 7.0   Age mean 25.6 sd 4.6
+star = best 10% by d2h (high OVR for age): 102 players, d2h <= 0.328
+searched 1402 candidate conditions over 43 columns (OVR+ excluded)
+
+Rule of thumb: a report is a likely future star if ALL hold:
+   Age- <= 25
+   Ball Control >= 71
+   Reactions >= 61
+
+train      n= 700 stars= 61 (base rate  8.7%)  fired=  52  precision  80.8%  recall  68.9%
+test       n= 300 stars= 41 (base rate 13.7%)  fired=  31  precision  87.1%  recall  65.9%
+all        n=1000 stars=102 (base rate 10.2%)  fired=  83  precision  83.1%  recall  67.6%
+
+Examples the rule picks (all data, best d2h first):
+   row   OVR   Age     d2h  star?
+   311    75    20   0.110  yes
+   432    74    19   0.111  yes
+   795    74    19   0.111  yes
+   588    77    21   0.119  yes
+   698    74    20   0.124  yes
+   743    74    20   0.124  yes
+   728    76    21   0.125  yes
+    98    75    21   0.133  yes
+
+Apply by hand: check each condition on the new report; if all
+hold, he is worth a closer look as a future star.
+{"rule": [["Age-", "<=", 25], ["Ball Control", ">=", 71], ["Reactions", ">=", 61]]}
