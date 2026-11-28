@@ -1,0 +1,7 @@
+C:\Program Files (x86)\Lua\5.1\lua.EXE: .../glewi/development/CSC491/fifa-scout/lib/ezr/ezr.lua:168: bad argument #1 to 'ipairs' (table expected, got nil)
+stack traceback:
+	[C]: in function 'ipairs'
+	.../glewi/development/CSC491/fifa-scout/lib/ezr/ezr.lua:168: in function 'Cols'
+	.../glewi/development/CSC491/fifa-scout/lib/ezr/ezr.lua:160: in function 'Tbl'
+	step2.lua:27: in main chunk
+	[C]: ?
