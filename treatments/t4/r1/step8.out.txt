@@ -1,0 +1,13 @@
+Labelled 50 players (budget 50). Each stat raised by 1 pool SD.
+  row  pred OVR            best stat   gain  runner-up
+    8      62.8            Reactions   4.73  DRI (1.23)
+  263      60.6            Reactions   2.07  DRI (1.30)
+  311      73.6                  DRI   1.89  Reactions (1.46)
+  398      64.2            Reactions   4.18  DRI (1.27)
+  433      61.8            Reactions   4.76  DRI (1.11)
+  443      54.0            Reactions   2.24  PHY (1.07)
+  466      68.5            Reactions   2.24  DRI (2.19)
+  477      67.2            Reactions   4.81  DRI (1.11)
+  501      58.5            Reactions   2.01  PHY (1.09)
+  899      56.7                  PAS   1.29  Reactions (1.24)
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "DRI", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "PAS"}}
