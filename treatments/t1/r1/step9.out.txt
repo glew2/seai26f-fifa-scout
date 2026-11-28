@@ -1,0 +1,23 @@
+Reference: 874 outfielders, 126 goalkeepers from scout1000 (no labels bought)
+Reference row score 99.5th percentile = 7.32; threshold = 7.32
+
+Most unusual reports (score = largest cell |z| or rule breach):
+ row   score     type  column             reason
+   1  1226.4 outfield  PAS                value 670, expected about 67 (z=+1226.4) <- suspect
+   4   721.0 outfield  Sliding Tackle     value 760 outside 0-99 <- suspect
+  27   651.0 outfield  Sprint Speed       value 690 outside 0-99 <- suspect
+   7   541.0 outfield  Composure          value 580 outside 0-99 <- suspect
+  94   273.6 outfield  PHY                value -76, expected about 76 (z=-273.6) <- suspect
+  74   142.0 outfield  Balance            value -82 outside 0-99 <- suspect
+  49   102.2 outfield  DRI                value 5, expected about 59 (z=-102.2) <- suspect
+  73    71.0       GK  Heading Accuracy   value -11 outside 0-99 <- suspect
+  61    18.0       GK  Finishing          value 47, expected about 9 (z=+18.0) <- suspect
+  36    12.5 outfield  PAS                value 51, expected about 45 (z=+12.5) <- suspect
+  40     9.3 outfield  Positioning        value 4, expected about 48 (z=-9.3) <- suspect
+  67     7.2 outfield  Dribbling          value 34, expected about 46 (z=-7.2)
+   9     6.4 outfield  Def Awareness      value 52, expected about 32 (z=+6.4)
+  33     5.8 outfield  Def Awareness      value 41, expected about 23 (z=+5.8)
+   2     5.7 outfield  Standing Tackle    value 65, expected about 52 (z=+5.7)
+
+Suspected data entry errors: 10 report(s). Each has a stat that is far off what the player's other stats imply, or that breaks a basic rule. Check these entries against the source.
+{"suspects": [1, 4, 27, 7, 94, 74, 49, 73, 61, 36]}
