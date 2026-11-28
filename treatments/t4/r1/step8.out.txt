@@ -1,0 +1,17 @@
+Players: 1000; OVR model: boosted trees (5-fold CV mean abs error 1.07)
+Each stat raised by one std dev (capped at the dataset max); advice = stat with the biggest predicted OVR gain
+
+  row  age  OVR  model              work on   gain
+    8   20   59   59.1                  SHO  +3.55
+  263   19   60   60.1            Reactions  +1.77
+  311   20   75   75.0            Reactions  +4.60
+  398   20   59   59.1                  DEF  +3.58
+  433   20   63   63.0                  DRI  +3.11
+  443   20   54   53.9                  DEF  +2.20
+  466   20   68   68.0            Reactions  +4.15
+  477   20   65   65.0            Reactions  +5.27
+  501   18   55   55.0            Reactions  +4.79
+  899   20   58   57.9                  SHO  +2.45
+
+(Model-based estimate; an association, not a guaranteed effect.)
+{"advice": {"8": "SHO", "263": "Reactions", "311": "Reactions", "398": "DEF", "433": "DRI", "443": "DEF", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "SHO"}}
