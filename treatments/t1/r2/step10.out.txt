@@ -1,0 +1,36 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Method (step 1): top 10 young players (age <= 23, 360 eligible) by OVR z-score for age
+Yardstick: age-peer percentile = share of players within +/-1 yr of his age with a lower OVR (model-free)
+
+Method's picks:
+  row  age  OVR      z  peer pct  beaten by
+  294   22   82  +2.92     99.8%          0
+  926   22   81  +2.76     99.3%          1
+  753   22   80  +2.59     98.9%          2
+  219   22   79  +2.43     98.5%          3
+  588   21   77  +2.31     97.8%          0
+  432   19   74  +2.31     97.6%          0
+  795   19   74  +2.31     97.6%          0
+  311   20   75  +2.22     98.3%          0
+  728   21   76  +2.15     97.3%          1
+   14   23   78  +2.08     95.7%          4
+
+Mean age-peer percentile over 20000 random draws of 10:
+  method picks:           98.1%
+  random young players:   49.0%   p = 0.00005
+  random any players:     49.8%   p = 0.00005
+
+Context (one fixed random draw shown for comparison):
+  method picks           mean OVR  77.6, mean age 21.1, avg players beating them on both counts    1.1, on Pareto front 5
+  random young players   mean OVR  63.4, mean age 21.0, avg players beating them on both counts   58.1, on Pareto front 0
+  random any players     mean OVR  64.9, mean age 23.8, avg players beating them on both counts  142.9, on Pareto front 0
+  pool averages: young mean OVR 62.3, all mean OVR 66.4
+
+Split-half check (curve fitted on one half, picks and judging on the other):
+  picks from half 0: method 96.6% vs random young 49.4%, p = 0.0002
+  picks from half 1: method 96.5% vs random young 49.0%, p = 0.0002
+
+Answer: YES. The method's picks sit at the 98% percentile of their age peers, versus about 49% for random youngsters. Random picks almost never do that well.
+Split-half check agrees (method still wins on unseen players).
+(Caveat: this is a single snapshot. It shows the picks are already unusually good for their age, not that they will become stars.)
+{"verdict": "yes", "picks": [294, 926, 753, 219, 588, 432, 795, 311, 728, 14]}
