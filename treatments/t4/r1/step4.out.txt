@@ -1,0 +1,9 @@
+Base players: 1000; stream reports: 200; 'young' means age <= 22
+Flag = would enter the current top-10 'unusually good young' list
+
+  row  age  OVR  score
+   56   21   76   2.15
+  135   22   80   2.57
+
+Flagged 2 of 200 reports
+{"flagged": [56, 135]}
