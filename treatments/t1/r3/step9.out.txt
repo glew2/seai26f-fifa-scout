@@ -1,0 +1,37 @@
+Reference: 1000 clean players from ..\..\..\data\fifa1000.csv
+Reports to check: 100 from ..\..\..\data\suspect_reports.csv
+Goalkeepers in reference: 7 (separate models: no)
+Soft bar: largest surprise >= 8.24 typical errors (99.5% of reference players stay below it)
+
+Surprise scores, top 15 reports (largest |value - prediction| / typical error):
+  row  GK   score  hard  worst columns (value vs expected)
+   27      202.81     1  Sprint Speed 690 vs 68.0 (+202.8); PAC 69 vs 350.9 (-164.1); DEF 65 vs 253.9 (-112.6)
+    7       95.29     1  Composure 580 vs 53.3 (+95.3); Vision 62 vs 152.7 (-17.6); OVR+ 59 vs 92.7 (-16.2)
+   49       94.70     1  DRI -59 vs 59.2 (-94.7); Dribbling 59 vs -62.8 (+48.9); SHO 61 vs 20.0 (+34.8)
+    4       22.82     1  Age- 104 vs 28.1 (+22.8); Composure 66 vs 94.2 (-5.1); Crossing 47 vs 69.9 (-4.4)
+    1        6.39     1  Age- 4 vs 25.3 (-6.4); Def Awareness 68 vs 59.8 (+1.9); Composure 72 vs 61.9 (+1.8)
+   73        6.15     1  GK Diving 52 vs 56.9 (-6.2); GK Reflexes 57 vs 53.4 (+4.6); GK Handling 56 vs 52.7 (+4.0)
+   61       13.18     0  Finishing 47 vs 8.0 (+13.2); SHO 61 vs 73.5 (-10.6); DRI 62 vs 56.6 (+4.3)
+   94       12.63     0  OVR+ 99 vs 72.6 (+12.6); Reactions 70 vs 90.4 (-5.4); DRI 68 vs 72.0 (-3.2)
+   74        9.28     0  OVR+ 99 vs 79.6 (+9.3); Reactions 80 vs 94.5 (-3.8); Heading Accuracy 59 vs 70.4 (-2.9)
+   40        8.31     0  Positioning 4 vs 48.1 (-8.3); Dribbling 62 vs 55.6 (+2.6); Curve 57 vs 44.1 (+2.2)
+   36        7.85     0  Crossing 4 vs 44.6 (-7.8); PAS 51 vs 45.6 (+4.1); Dribbling 65 vs 59.4 (+2.3)
+   83        7.14     0  GK Kicking 55 vs 62.5 (-7.1); PHY 64 vs 76.5 (-6.7); Strength 78 vs 62.3 (+5.3)
+   86        6.88     0  SHO 64 vs 55.9 (+6.9); PHY 65 vs 55.5 (+5.1); GK Kicking 68 vs 63.0 (+4.8)
+   76        6.04     0  PHY 64 vs 75.2 (-6.0); Strength 80 vs 65.6 (+4.8); GK Positioning 64 vs 60.6 (+3.8)
+   59   Y    5.48     0  GK Handling 55 vs 59.5 (-5.5); GK Reflexes 59 vs 61.8 (-3.6); GK Diving 61 vs 58.2 (+3.5)
+
+Likely data entry errors (most suspicious first):
+   1. row 27: impossible value(s): Sprint Speed=690 outside 0..99
+   2. row 7: impossible value(s): Composure=580 outside 0..99
+   3. row 49: impossible value(s): DRI=-59 outside 0..99
+   4. row 4: impossible value(s): Age-=104 outside 15..45
+   5. row 1: impossible value(s): Age-=4 outside 15..45
+   6. row 73: impossible value(s): Skill moves=-1 outside 1..5
+   7. row 61: Finishing = 47, but his other stats suggest about 8 (13.2 typical errors off)
+   8. row 94: OVR+ = 99, but his other stats suggest about 73 (12.6 typical errors off)
+   9. row 74: OVR+ = 99, but his other stats suggest about 80 (9.3 typical errors off)
+  10. row 40: Positioning = 4, but his other stats suggest about 48 (8.3 typical errors off)
+
+'score' = the largest surprise among the player's columns. A typo makes one column disagree sharply with all the stats it should follow.
+{"suspects": [27, 7, 49, 4, 1, 73, 61, 94, 74, 40]}
