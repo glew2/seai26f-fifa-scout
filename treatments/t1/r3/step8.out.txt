@@ -1,0 +1,82 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Goalkeepers: 7; outfield players: 993
+
+Model accuracy (mean absolute error in OVR points):
+  all       global ridge CV MAE=2.02  local ridge (K=150) leave-one-out MAE=1.10  lambda=1.0
+  all       global ridge CV MAE=2.02  local ridge (K=150) leave-one-out MAE=1.18  lambda=1.0
+
+Advice: the stat whose +5 point gain (capped at 99) raises predicted OVR the most
+
+Row 8: age 20, OVR 59 (model 61.8), outfield; PAC 66 SHO 55 PAS 50 DRI 64 DEF 52 PHY 54
+  stat                   now  pts/pt   +OVR
+  Reactions               62  +0.178  +0.89
+  Ball Control            59  +0.174  +0.87
+  Short Passing           52  +0.152  +0.76
+  -> work on Reactions (wins in 12/30 bootstrap refits)
+
+Row 263: age 19, OVR 60 (model 61.2), outfield; PAC 65 SHO 34 PAS 49 DRI 55 DEF 58 PHY 57
+  stat                   now  pts/pt   +OVR
+  Standing Tackle         60  +0.143  +0.72
+  Interceptions           58  +0.119  +0.59
+  Reactions               55  +0.112  +0.56
+  -> work on Standing Tackle (wins in 16/30 bootstrap refits)
+
+Row 311: age 20, OVR 75 (model 74.3), outfield; PAC 71 SHO 74 PAS 54 DRI 70 DEF 25 PHY 73
+  stat                   now  pts/pt   +OVR
+  Ball Control            75  +0.183  +0.92
+  Finishing               79  +0.113  +0.56
+  Positioning             76  +0.104  +0.52
+  -> work on Ball Control (wins in 29/30 bootstrap refits)
+
+Row 398: age 20, OVR 59 (model 62.2), outfield; PAC 61 SHO 53 PAS 57 DRI 61 DEF 56 PHY 62
+  stat                   now  pts/pt   +OVR
+  Standing Tackle         59  +0.204  +1.02
+  Reactions               61  +0.152  +0.76
+  Short Passing           61  +0.128  +0.64
+  -> work on Standing Tackle (wins in 24/30 bootstrap refits)
+
+Row 433: age 20, OVR 63 (model 63.6), outfield; PAC 72 SHO 58 PAS 56 DRI 67 DEF 26 PHY 37
+  stat                   now  pts/pt   +OVR
+  Ball Control            68  +0.202  +1.01
+  Vision                  63  +0.133  +0.67
+  Dribbling               69  +0.125  +0.62
+  -> work on Ball Control (wins in 28/30 bootstrap refits)
+
+Row 443: age 20, OVR 54 (model 54.0), outfield; PAC 58 SHO 28 PAS 30 DRI 36 DEF 56 PHY 57
+  stat                   now  pts/pt   +OVR
+  GK Handling             64  +5.019 +25.10
+  Heading Accuracy        53  +0.178  +0.89
+  Reactions               45  +0.166  +0.83
+  -> work on GK Handling (wins in 20/30 bootstrap refits)
+
+Row 466: age 20, OVR 68 (model 67.3), outfield; PAC 69 SHO 64 PAS 60 DRI 71 DEF 57 PHY 60
+  stat                   now  pts/pt   +OVR
+  Short Passing           69  +0.230  +1.15
+  Ball Control            72  +0.210  +1.05
+  Reactions               69  +0.134  +0.67
+  -> work on Short Passing (wins in 18/30 bootstrap refits)
+
+Row 477: age 20, OVR 65 (model 66.6), outfield; PAC 82 SHO 58 PAS 63 DRI 67 DEF 61 PHY 65
+  stat                   now  pts/pt   +OVR
+  Reactions               65  +0.228  +1.14
+  Ball Control            64  +0.194  +0.97
+  Short Passing           64  +0.124  +0.62
+  -> work on Reactions (wins in 19/30 bootstrap refits)
+
+Row 501: age 18, OVR 55 (model 56.4), outfield; PAC 62 SHO 28 PAS 42 DRI 44 DEF 56 PHY 56
+  stat                   now  pts/pt   +OVR
+  Standing Tackle         55  +0.162  +0.81
+  Reactions               55  +0.130  +0.65
+  Def Awareness           58  +0.110  +0.55
+  -> work on Standing Tackle (wins in 15/30 bootstrap refits)
+
+Row 899: age 20, OVR 58 (model 57.3), outfield; PAC 72 SHO 47 PAS 55 DRI 64 DEF 35 PHY 44
+  stat                   now  pts/pt   +OVR
+  Ball Control            63  +0.190  +0.95
+  Short Passing           57  +0.137  +0.68
+  Crossing                52  +0.115  +0.58
+  -> work on Ball Control (wins in 21/30 bootstrap refits)
+
+'pts/pt' = OVR points per attribute point among similar players; '+OVR' = expected rise from +5 in that stat.
+Note: this is from a rating model fitted to similar players, not a guarantee.
+{"advice": {"8": "Reactions", "263": "Standing Tackle", "311": "Ball Control", "398": "Standing Tackle", "433": "Ball Control", "443": "GK Handling", "466": "Short Passing", "477": "Reactions", "501": "Standing Tackle", "899": "Ball Control"}}
