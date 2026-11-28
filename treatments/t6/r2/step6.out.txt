@@ -1,0 +1,8 @@
+Rule of thumb (all must hold):
+  Age-                 <= 28
+  Reactions            >= 60
+  Age-                 <= 25
+               n meanOVR meanAge    d2h
+   matched   275    68.6    22.7  0.374
+  everyone  1000    66.4    25.6  0.551
+{"rule": [["Age-", "<=", 28], ["Reactions", ">=", 60], ["Age-", "<=", 25]]}
