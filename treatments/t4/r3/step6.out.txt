@@ -1,0 +1,29 @@
+Loaded 1000 players. Future star = age <= 23 and OVR >= 1 sd above typical for age: 54 players.
+
+Rule of thumb (all must hold):
+  Ball Control >= 71
+  Age- <= 23
+  PAC >= 64
+
+Players matching the rule: 44
+Precision: 82% of matches are future stars
+Recall:    67% of future stars are caught
+F1:        0.73
+
+  Row  Age  OVR  Score(sd)  Star?
+    6   22   71       1.12  yes
+   14   23   78       2.08  yes
+   16   22   68       0.63  no
+   18   18   67       1.44  yes
+   41   22   73       1.45  yes
+   89   21   66       0.52  no
+   98   21   75       1.99  yes
+  128   17   69       2.06  yes
+  144   20   73       1.89  yes
+  145   23   68       0.44  no
+  153   19   67       1.16  yes
+  162   21   71       1.33  yes
+  177   21   73       1.66  yes
+  191   23   72       1.09  yes
+  267   21   67       0.68  no
+{"rule": [["Ball Control", ">=", 71], ["Age-", "<=", 23], ["PAC", ">=", 64]]}
