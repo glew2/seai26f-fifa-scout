@@ -1,0 +1,17 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Young = age <= 23: 360 players
+Score = how many std devs above the mean OVR for players of the same age
+
+rank   row   age   OVR  age-avg      z  pareto
+   1   294    22    82     63.8   2.80  yes
+   2   926    22    81     63.8   2.64  
+   3   753    22    80     63.8   2.49  
+   4   432    19    74     59.9   2.42  yes
+   5   795    19    74     59.9   2.42  yes
+   6   219    22    79     63.8   2.34  
+   7   311    20    75     61.0   2.26  yes
+   8   588    21    77     62.3   2.22  yes
+   9   698    20    74     61.0   2.10  
+  10   743    20    74     61.0   2.10  
+
+{"picks": [294, 926, 753, 432, 795, 219, 311, 588, 698, 743]}
