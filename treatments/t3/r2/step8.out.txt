@@ -1,0 +1,78 @@
+Players: 1000, labelled: 50 (oracle spent=50), OVR range 51-80
+Model check (MAE): structural 2.35, ridge leave-one-out 2.41, forest out-of-bag 1.81
+Structural slope: 1.29 OVR per point of best position rating
+
+Gain in OVR from +5 points in one stat (capped at 99), average of structural, ridge and forest:
+
+row    8: best position GK, OVR 59, Age 20
+  stat                  now   gain  struct  ridge  forest
+  Reactions              62  +2.51   +0.71  +2.03   +4.79
+  Ball Control           59  +0.70   +0.00  +2.02   +0.07
+  Jumping                53  +0.62   +0.00  +1.87   +0.00
+  -> work on: Reactions
+
+row  263: best position GK, OVR 60, Age 19
+  stat                  now   gain  struct  ridge  forest
+  Reactions              55  +1.03   +0.71  +2.03   +0.34
+  Ball Control           58  +0.68   +0.00  +2.01   +0.03
+  Jumping                60  +0.64   +0.00  +1.87   +0.05
+  -> work on: Reactions
+
+row  311: best position ST, OVR 75, Age 20 (goalkeeper)
+  stat                  now   gain  struct  ridge  forest
+  GK Diving              66  +0.99   +0.00  +2.91   +0.05
+  Reactions              75  +0.88   +0.52  +1.91   +0.21
+  GK Positioning         64  +0.75   +0.00  +2.17   +0.08
+  -> work on: GK Diving
+
+row  398: best position GK, OVR 59, Age 20
+  stat                  now   gain  struct  ridge  forest
+  Reactions              61  +2.66   +0.71  +2.03   +5.24
+  Ball Control           60  +0.78   +0.00  +2.02   +0.32
+  Jumping                64  +0.66   +0.00  +1.87   +0.12
+  -> work on: Reactions
+
+row  433: best position GK, OVR 63, Age 20 (goalkeeper)
+  stat                  now   gain  struct  ridge  forest
+  GK Diving              66  +2.79   +1.36  +3.74   +3.28
+  GK Positioning         64  +2.56   +1.36  +2.99   +3.32
+  GK Reflexes            67  +2.01   +1.36  +1.36   +3.30
+  -> work on: GK Diving
+
+row  443: best position GK, OVR 54, Age 20 (goalkeeper)
+  stat                  now   gain  struct  ridge  forest
+  GK Diving              66  +1.74   +1.36  +3.74   +0.14
+  GK Positioning         64  +1.51   +1.36  +2.99   +0.18
+  Reactions              45  +0.97   +0.71  +2.02   +0.18
+  -> work on: GK Diving
+
+row  466: best position CAM, OVR 68, Age 20
+  stat                  now   gain  struct  ridge  forest
+  Reactions              69  +1.60   +0.46  +1.88   +2.45
+  Ball Control           72  +1.25   +0.99  +2.62   +0.15
+  Jumping                58  +0.63   +0.00  +1.87   +0.03
+  -> work on: Reactions
+
+row  477: best position W, OVR 65, Age 20
+  stat                  now   gain  struct  ridge  forest
+  Ball Control           64  +1.30   +0.92  +2.56   +0.43
+  Reactions              65  +1.11   +0.46  +1.88   +0.99
+  Jumping                71  +0.67   +0.00  +1.87   +0.13
+  -> work on: Ball Control
+
+row  501: best position GK, OVR 55, Age 18 (goalkeeper)
+  stat                  now   gain  struct  ridge  forest
+  GK Diving              66  +3.94   +1.36  +3.74   +6.71
+  GK Positioning         64  +3.71   +1.36  +2.99   +6.78
+  GK Reflexes            67  +3.16   +1.36  +1.36   +6.75
+  -> work on: GK Diving
+
+row  899: best position GK, OVR 58, Age 20 (goalkeeper)
+  stat                  now   gain  struct  ridge  forest
+  GK Diving              66  +1.72   +1.36  +3.74   +0.07
+  GK Positioning         64  +1.48   +1.36  +2.99   +0.10
+  Reactions              41  +0.94   +0.71  +2.03   +0.10
+  -> work on: GK Diving
+
+Note: gains are model estimates from 50 labels; they show which stat counts most for each player's best role, not a guaranteed rise.
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "GK Diving", "398": "Reactions", "433": "GK Diving", "443": "GK Diving", "466": "Reactions", "477": "Ball Control", "501": "GK Diving", "899": "GK Diving"}}
