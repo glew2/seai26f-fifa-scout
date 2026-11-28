@@ -1,0 +1,23 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Age range 17-39, OVR range 48-89
+
+Best trade-offs between rating and youth (Pareto front):
+No other player is both at least as good and at least as young.
+
+  #   row  age  OVR  trade-off vs previous step
+  1   128   17   69  
+  2   971   18   70  +1 OVR for +1 yr (1.0/yr)
+  3   432   19   74  +4 OVR for +1 yr (4.0/yr)
+  4   795   19   74  tie (same age and OVR)
+  5   311   20   75  +1 OVR for +1 yr (1.0/yr)
+  6   588   21   77  +2 OVR for +1 yr (2.0/yr)
+  7   294   22   82  +5 OVR for +1 yr (5.0/yr)
+  8   231   24   85  +3 OVR for +2 yr (1.5/yr)
+  9   724   24   85  tie (same age and OVR)
+ 10    96   26   88  +3 OVR for +2 yr (1.5/yr)
+ 11   417   32   89  +1 OVR for +6 yr (0.2/yr)
+
+11 of 1000 players are on the front.
+Youngest end: row 128 (age 17, OVR 69). Best end: row 417 (age 32, OVR 89).
+(Everyone else is beaten on both counts by someone on this list.)
+{"front": [128, 971, 432, 795, 311, 588, 294, 231, 724, 96, 417]}
