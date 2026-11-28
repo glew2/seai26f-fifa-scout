@@ -1,0 +1,19 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv (125 likely goalkeepers)
+What-if: +5 points on one stat (capped at 99); gain predicted by a local ridge model on the 200 most similar players of the same group
+
+ row  age  OVR group    advice                now   +OVR runner-up              +OVR   boot  locR2
+   8   20   59 outfield Ball Control           59  +0.83 Reactions             +0.72    66%  0.855
+ 263   19   60 outfield Reactions              55  +0.72 Ball Control          +0.42    98%  0.901
+ 311   20   75 outfield Ball Control           75  +0.74 Dribbling             +0.54   100%  0.956
+ 398   20   59 outfield Reactions              61  +0.82 Ball Control          +0.59    89%  0.867
+ 433   20   63 outfield Ball Control           68  +0.89 Dribbling             +0.57    99%  0.945
+ 443   20   54 outfield Reactions              45  +1.02 Heading Accuracy      +0.59   100%  0.926
+ 466   20   68 outfield Ball Control           72  +0.92 Short Passing         +0.79    71%  0.878
+ 477   20   65 outfield Reactions              65  +0.87 Short Passing         +0.59    92%  0.854
+ 501   18   55 outfield Reactions              55  +0.73 Standing Tackle       +0.46    98%  0.920
+ 899   20   58 outfield Ball Control           63  +0.95 Reactions             +0.64    94%  0.912
+
+Reading: '+OVR' is the predicted rating gain from 5 more points in that stat; 'boot' is how often the advice stays on top when the comparison group is resampled.
+(done in 6.6s)
+
+{"advice": {"8": "Ball Control", "263": "Reactions", "311": "Ball Control", "398": "Reactions", "433": "Ball Control", "443": "Reactions", "466": "Ball Control", "477": "Reactions", "501": "Reactions", "899": "Ball Control"}}
