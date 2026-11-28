@@ -1,0 +1,22 @@
+Labelled 50 players (budget 50); OVR range 48-89.
+Ridge model on 42 free columns: lambda=3.0, LOO RMSE=2.73
+Low-rated group: bottom 25% by predicted OVR (250 players, mean pred OVR 57.7 vs 66.8 overall).
+Cross-check group: 14 labelled players with OVR <= 62.
+
+Blame = OVR points lost vs an average player (weight x z-gap); most negative = most to blame
+column                 blame   z-gap  weight  labelled-low   corr
+Reactions              -3.47   -1.20    2.89         -2.55   0.93
+DRI                    -1.46   -0.82    1.78         -1.31   0.71
+PAS                    -1.44   -0.91    1.58         -1.12   0.72
+Jumping                -0.91   -0.82    1.11         -0.53   0.40
+Short Passing          -0.76   -0.76    1.00         -0.46   0.48
+Curve                  -0.76   -0.61    1.24         -0.41   0.33
+Ball Control           -0.58   -0.64    0.91         -0.35   0.34
+Composure              -0.48   -0.94    0.51         -0.31   0.73
+PHY                    -0.44   -0.82    0.54         -0.28   0.51
+Penalties              -0.44   -0.52    0.84         -0.17   0.28
+SHO                    -0.42   -0.57    0.74         -0.21   0.43
+Crossing               -0.42   -0.57    0.73         -0.26   0.26
+
+Answer: low-rated players are low-rated mainly because of weak Reactions, DRI, PAS.
+{"stats": ["Reactions", "DRI", "PAS"]}
