@@ -1,0 +1,13 @@
+Labelled 50 players; gain = predicted OVR rise from +10 in one stat
+ row   OVR  top stats to work on (predicted gain)
+   8    59  Reactions 62 (+2.78), DRI 64 (+1.85), GK Kicking 63 (+1.55)
+ 263    60  Reactions 55 (+2.87), DRI 55 (+1.98), GK Kicking 63 (+1.21)
+ 311    75  Reactions 75 (+2.98), DRI 70 (+1.90), PAS 54 (+1.25)
+ 398    59  Reactions 61 (+2.85), DRI 61 (+1.87), GK Kicking 63 (+1.57)
+ 433    63  Reactions 62 (+2.92), DRI 67 (+1.99), PAS 56 (+1.20)
+ 443    54  Reactions 45 (+2.96), DRI 36 (+2.05), PAS 30 (+1.16)
+ 466    68  Reactions 69 (+2.88), DRI 71 (+1.82), GK Kicking 63 (+1.40)
+ 477    65  Reactions 65 (+2.87), DRI 67 (+1.80), GK Kicking 63 (+1.43)
+ 501    55  Reactions 55 (+2.92), DRI 44 (+2.04), PAS 42 (+1.12)
+ 899    58  Reactions 41 (+2.85), DRI 64 (+2.01), PAS 55 (+1.18)
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
