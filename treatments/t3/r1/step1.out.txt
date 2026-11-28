@@ -1,0 +1,25 @@
+Loaded 1000 players, 42 free columns.
+Seed labelled: 15 players
+Round 1: kappa=1.35, labelled rows [805, 430, 787, 757, 900], spent=20
+Round 2: kappa=1.20, labelled rows [879, 15, 556, 139, 314], spent=25
+Round 3: kappa=1.05, labelled rows [393, 345, 294, 109, 800], spent=30
+Round 4: kappa=0.90, labelled rows [755, 843, 510, 796, 449], spent=35
+Round 5: kappa=0.75, labelled rows [866, 231, 784, 572, 96], spent=40
+Round 6: kappa=0.60, labelled rows [919, 170, 404, 322, 990], spent=45
+Round 7: kappa=0.45, labelled rows [949, 753, 363, 119, 838], spent=50
+
+Top 10 unusually good young players (true labels):
+rank   row    OVR   Age  score
+   1   294   82.0  22.0  1.652
+   2   231   85.0  24.0  1.631
+   3    96   88.0  26.0  1.611
+   4   753   80.0  22.0  1.591
+   5   919   82.0  24.0  1.540
+   6   393   86.0  27.0  1.495
+   7   838   73.0  20.0  1.490
+   8   990   80.0  24.0  1.480
+   9   404   77.0  23.0  1.444
+  10   784   84.0  27.0  1.434
+
+Labels used: 50 / 50
+{"picks": [294, 231, 96, 753, 919, 393, 838, 990, 404, 784]}
