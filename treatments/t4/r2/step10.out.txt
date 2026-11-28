@@ -1,0 +1,9 @@
+Our method (step 1) picks: [294, 926, 753, 219, 588, 432, 795, 311, 728, 14]
+  mean OVR+ 77.6, mean age 21.1, 5 of 10 on the trade-off list
+
+random baseline      mean OVR  p(OVR) mean age  p(age) on front p(front)
+all players              66.4  0.0001     25.6  0.0004     0.11   0.0001
+young (age <= 23)        62.4  0.0001     20.9  0.6536     0.20   0.0001
+
+Yes: our picks are much better rated than random young players of similar age (note: the method uses OVR+ to choose, so this edge is partly by design).
+{"verdict": "yes", "picks": [294, 926, 753, 219, 588, 432, 795, 311, 728, 14]}
