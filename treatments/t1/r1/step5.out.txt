@@ -1,0 +1,35 @@
+Labelled 50 players (6 goalkeepers)
+
+Outfielders labelled: 44; low-rated = OVR <= 64 (17 players) vs 27 others
+
+stat                  low mean  others  gap(sd)    rho  blame
+Composure                 54.2    68.5     1.44   0.90   1.29
+Reactions                 55.9    68.2     1.41   0.89   1.25
+PAS                       51.2    64.0     1.31   0.77   1.00
+Ball Control              58.3    69.7     1.21   0.82   0.99
+Short Passing             56.5    68.4     1.29   0.72   0.93
+DRI                       57.6    68.6     1.17   0.75   0.87
+Crossing                  46.7    62.2     1.15   0.68   0.78
+Dribbling                 55.4    67.8     1.07   0.73   0.78
+Long Passing              50.6    62.7     1.06   0.64   0.68
+Curve                     44.6    60.8     1.13   0.59   0.67
+Stamina                   58.8    71.7     1.19   0.56   0.67
+Vision                    50.1    61.8     0.94   0.64   0.60
+
+Bootstrap (400 resamples): share of times in the top 3
+  Composure             89.2%
+  Reactions             85.8%
+  PAS                   26.2%
+  Ball Control          22.0%
+  Short Passing         19.5%
+  Stamina               13.8%
+
+Goalkeepers (separate): lowest vs highest labelled keeper
+  GK Diving         48.0 vs   86.0
+  GK Handling       49.0 vs   85.0
+  GK Kicking        53.0 vs   89.0
+  GK Positioning    50.0 vs   86.0
+  GK Reflexes       48.0 vs   91.0
+
+Answer: low-rated outfielders fall furthest short on Composure, Reactions and PAS. These are the stats that most separate them from better-rated players. This is an association in the labelled sample, not proof of cause.
+{"stats": ["Composure", "Reactions", "PAS"]}
