@@ -91,7 +91,7 @@ a baseline that spends its 50 labels on random players.
 ## Running the experiment
 
 ```bash
-python scripts/run_ladder.py --rounds 1-10   # round r = run r of t1..t6, shuffled order
+python scripts/run_ladder.py --rounds 1-10   # round r = run r of t1..t6, balanced order
 python scripts/run_ladder.py --summary       # new lines per step, tokens, time
 python scripts/check.py                      # score every answer -> results/external.csv
 python scripts/check.py --truth              # show the true answers

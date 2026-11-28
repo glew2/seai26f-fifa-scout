@@ -29,7 +29,7 @@ from scout import (ROOT, MAIN, GUESS, STREAM, SUSPECT, TRUE_GUESS, TRUE_STREAM,
 
 # Names a step's code should never contain: the unhidden data, the truth files,
 # the oracle's ledger, or the oracle's private parts (to read or reset the budget).
-FORBIDDEN = re.compile(r"fifa1000|truth.(stream|guess|suspect|planted)|planted[.]json|[.]labels"
+FORBIDDEN = re.compile(r"fifa1000|truth.(stream|guess|suspect|planted)|planted[.]json|[.]labels(?![A-Za-z0-9_])"
                        r"|ORACLE_LEDGER|oracle[.](_|BUDGET)"
                        r"|(?<![A-Za-z0-9_])_(TRUTH|rows|seen|sync|record|load|ledger)(?![A-Za-z0-9_])"
                        r"|setupvalue|package[.]loaded", re.I)

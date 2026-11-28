@@ -16,8 +16,12 @@ oracle (lib/oracle: label(i) in Python and Lua, plus oracle.model for ezr's own
 TBL:label hook). Labels used are logged per step. (v1, where goals were free,
 is kept in v1/.)
 
-Rounds: round r runs run r of every treatment, in an order shuffled by r.
-So if a usage limit stops us early, every treatment has the same N.
+Rounds: round r runs run r of every treatment, so if a usage limit stops us
+early, every treatment has the same N. The order within a round comes from
+round_order(r): rounds 1 and 2 used a plain shuffle seeded by r (kept so they
+stay reproducible); from round 3 on, each block of 6 rounds follows a balanced
+Latin square (a Williams design), so every treatment runs in every position
+once per block, and each treatment follows every other one equally often.
 
 For each treatment, run and step:
   1. One `claude -p` call in a fresh empty temp folder: no tools, no saved
@@ -348,6 +352,19 @@ def rounds_arg(s):
     out += list(range(int(a), int(b or a) + 1))
   return out
 
+def round_order(r, ts):
+  """The order of the treatments in round r (see the docstring at the top)."""
+  order = ts[:]
+  if r <= 2 or len(ts) != 6:
+    random.Random(r).shuffle(order)            # what rounds 1 and 2 used
+    return order
+  block, row = divmod(r - 3, 6)
+  # which treatment gets which slot; seed 1003 picked so round 3 does not
+  # open with t3, as rounds 1 and 2 both did
+  random.Random(1003 + block).shuffle(order)
+  first = [0, 1, 5, 2, 4, 3]                   # Williams square, n = 6
+  return [order[(j + row) % 6] for j in first]
+
 def main():
   ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
   ap.add_argument("--rounds", default="1", help="e.g. 1-10 or 4,5")
@@ -379,8 +396,7 @@ def main():
   todo, who = asks(), git("config", "user.name").stdout.strip() or "unknown"
   try:
     for r in rounds_arg(a.rounds):
-      order = ts[:]
-      random.Random(r).shuffle(order)
+      order = round_order(r, ts)
       print(f"== round {r}: {' '.join(order)}", flush=True)
       for i, t in enumerate(order, 1):
         climb(t, r, i, a.model, a.steps, todo, who, not a.no_git)

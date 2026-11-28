@@ -9,8 +9,9 @@ same prompts, data and checks.
 
 A round runs one full 10-step ladder for each of the six LLM treatments
 (t1 to t6). Round `r` produces run `r` of every treatment, so after round 3,
-every treatment has N=3. The six treatments go in a shuffled order (seeded by
-the round number, so it is the same on every machine). That way, if a usage
+every treatment has N=3. The six treatments go in a set order (from the
+round number, so it is the same on every machine; from round 3 on, every
+treatment takes every position once per 6 rounds). That way, if a usage
 limit stops us early, every treatment still has the same N.
 
 One round is about 60 `claude -p` calls and takes roughly 25 to 40 minutes if
