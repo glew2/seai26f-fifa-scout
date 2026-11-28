@@ -1,0 +1,62 @@
+loaded 1000 players, 42 free columns
+acquirer labelled 30 players (spent=30)
+labelled 50 players in total (spent=50 of 50)
+
+leave-one-out mean absolute error of predicted d2h:
+  knn(k=3)     0.1399
+  knn(k=5)     0.1296
+  knn(k=8)     0.1259
+  tree         0.1700
+  ridge(l=1)   0.1240
+  ridge(l=10)  0.1230
+  ridge(l=30)  0.1202
+chosen: knn(k=8) + ridge(l=1)   (LOO MAE 0.1196)
+
+streaming reports (flag = predicted d2h in the best 15% so far):
+  row   PAC   SHO   PAS   DRI   DEF   PHY    d2h?     cut  decision
+    0    72    31    47    57    59    67   0.538   0.502  pass
+    1    71    73    55    67    28    71   0.527   0.502  pass
+    2    58    45    53    56    58    74   0.677   0.502  pass
+    3    59    23    30    32    59    57   0.700   0.502  pass
+    4    67    33    45    53    62    70   0.591   0.502  pass
+    5    74    47    59    65    59    56   0.562   0.502  pass
+    6    86    34    64    67    59    61   0.530   0.503  pass
+    7    74    55    57    62    62    73   0.564   0.503  pass
+    8    62    37    40    49    44    57   0.684   0.503  pass
+    9    53    32    40    40    68    77   0.611   0.503  pass
+   15    82    72    69    81    30    44   0.474   0.503  LOOK CLOSER
+   20    68    67    52    66    31    69   0.489   0.503  LOOK CLOSER
+   44    81    77    78    79    54    72   0.468   0.504  LOOK CLOSER
+   46    74    43    67    69    81    82   0.401   0.504  LOOK CLOSER
+   48    56    75    78    79    75    68   0.482   0.503  LOOK CLOSER
+   56    84    68    73    76    73    61   0.496   0.503  LOOK CLOSER
+   64    67    40    65    67    75    78   0.479   0.503  LOOK CLOSER
+   72    77    47    64    68    66    69   0.497   0.503  LOOK CLOSER
+   76    82    28    71    72    80    79   0.401   0.503  LOOK CLOSER
+   77    80    71    61    74    34    65   0.482   0.503  LOOK CLOSER
+   85    85    68    70    78    30    62   0.468   0.503  LOOK CLOSER
+   89    75    76    60    76    25    74   0.488   0.503  LOOK CLOSER
+   90    65    75    53    67    25    80   0.494   0.502  LOOK CLOSER
+   99    70    72    59    70    31    69   0.497   0.503  LOOK CLOSER
+  110    53    59    65    67    66    67   0.501   0.503  LOOK CLOSER
+  112    80    42    61    64    76    75   0.454   0.502  LOOK CLOSER
+  114    64    71    56    68    28    70   0.479   0.502  LOOK CLOSER
+  115    83    34    58    64    73    75   0.477   0.502  LOOK CLOSER
+  120    75    70    51    67    23    57   0.474   0.502  LOOK CLOSER
+  121    89    77    71    81    35    82   0.467   0.501  LOOK CLOSER
+  134    82    55    69    76    64    58   0.451   0.502  LOOK CLOSER
+  136    70    65    73    76    63    73   0.471   0.501  LOOK CLOSER
+  141    86    38    52    56    65    77   0.499   0.501  LOOK CLOSER
+  145    73    55    78    73    77    77   0.442   0.501  LOOK CLOSER
+  151    69    33    67    72    80    80   0.436   0.501  LOOK CLOSER
+  154    78    54    65    74    74    71   0.484   0.501  LOOK CLOSER
+  155    70    79    78    79    44    78   0.497   0.501  LOOK CLOSER
+  156    83    52    67    73    70    76   0.474   0.501  LOOK CLOSER
+  157    75    37    51    61    80    76   0.479   0.500  LOOK CLOSER
+  166    90    68    70    80    37    62   0.480   0.501  LOOK CLOSER
+  173    81    72    70    76    59    68   0.498   0.501  LOOK CLOSER
+  190    77    78    61    77    39    72   0.463   0.501  LOOK CLOSER
+
+32 of 200 reports flagged as worth a closer look
+total labels spent: 50 of 50
+{"flagged": [15, 20, 44, 46, 48, 56, 64, 72, 76, 77, 85, 89, 90, 99, 110, 112, 114, 115, 120, 121, 134, 136, 141, 145, 151, 154, 155, 156, 157, 166, 173, 190]}
