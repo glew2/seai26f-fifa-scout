@@ -1,0 +1,22 @@
+Loaded 1000 players, 42 free columns.
+Coverage labels: 20
+Targeted round 1: kappa=0.90, spent=25
+Targeted round 2: kappa=0.80, spent=30
+Targeted round 3: kappa=0.70, spent=35
+Targeted round 4: kappa=0.60, spent=40
+Targeted round 5: kappa=0.50, spent=45
+Targeted round 6: kappa=0.40, spent=50
+
+Labelled 50 players: OVR 54-88, Age 17-36
+
+Best trade-offs (Pareto front, true labels), youngest first:
+  row    OVR   Age  note
+  128   69.0  17.0  
+  588   77.0  21.0  +8 OVR for +4 yr
+  294   82.0  22.0  +5 OVR for +1 yr
+  231   85.0  24.0  +3 OVR for +2 yr
+   96   88.0  26.0  +3 OVR for +2 yr
+
+Note: the front uses only the 50 bought labels; other pool players could also sit on the true front.
+Labels used: 50 / 50
+{"front": [128, 588, 294, 231, 96]}
