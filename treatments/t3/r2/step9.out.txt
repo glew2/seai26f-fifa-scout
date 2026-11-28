@@ -1,0 +1,17 @@
+Base data: 1000 players. Suspect reports: 100 rows, 44 columns.
+Consistency check: in the base data, the largest cell |z| per player has median 2.5 and 99.5th percentile 14.2. Cutoff used: |z| >= 14.2.
+
+7 of 100 reports look like data entry errors. Most suspicious first:
+rank  row   score  details
+   1   27   779.8  Sprint Speed=690 impossible; Sprint Speed=690 (expected ~69, |z| 579.8), PAC=69 (expected ~83, |z| 22.8), DEF=65 (expected ~78, |z| 21.2)
+   2   49   394.8  DRI=-59 impossible; DRI=-59 (expected ~59, |z| 203.8), Dribbling=59 (expected ~13, |z| 35.5), GK Reflexes=66.7454 (expected ~55, |z| 22.8)
+   3    7   299.7  Composure=580 impossible; Composure=580 (expected ~53, |z| 99.7)
+   4    4   187.1  Age-=104 impossible; Age-=104 (expected ~28, |z| 22.1)
+   5    1   119.2  Age-=4 impossible
+   6   73   109.6  Skill moves=-1 impossible; GK Positioning=52 (expected ~56, |z| 7.6), Strength=41 (expected ~54, |z| 7.5)
+   7   61    33.5  Finishing=47 (expected ~9, |z| 33.5), SHO=61 (expected ~78, |z| 31.9), DEF=23 (expected ~9, |z| 22.1)
+
+The other 93 reports look consistent (largest |z| 13.8).
+
+Answer: the most likely data entry error is row 27 (Sprint Speed=690 impossible).
+{"suspects": [27, 49, 7, 4, 1, 73, 61]}
