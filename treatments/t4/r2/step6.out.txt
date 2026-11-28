@@ -1,0 +1,9 @@
+Loaded 1000 players; labels bought: 50
+Future star = predicted distance-to-heaven in best 10% (100 players)
+Rule of thumb (all must hold):
+  Dribbling >= 65
+  PHY <= 65
+  PAS >= 58
+On the pool: matches 149 players, 58% are predicted stars, catches 87% of them (base rate 10%)
+Labelled check: matched players' mean real d2h 0.294 vs 0.470 for the rest (n=22)
+{"rule": [["Dribbling", ">=", 65], ["PHY", "<=", 65], ["PAS", ">=", 58]]}
