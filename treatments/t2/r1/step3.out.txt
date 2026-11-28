@@ -1,0 +1,12 @@
+Loaded 1000 players.
+skill players  avg OVR  avg age-adj z
+    1     126    64.65          -0.41
+    2     470    64.59          -0.23
+    3     341    68.29           0.27
+    4      62    73.48           1.00
+    5       1    86.00           2.96
+Each extra skill-move star adds +2.95 OVR points on average.
+Correlation Skill moves vs OVR:          r = +0.330
+Correlation Skill moves vs age-adj. OVR: r = +0.356
+Answer: Yes, players with more skill moves tend to have higher ratings.
+{"verdict": "yes"}
