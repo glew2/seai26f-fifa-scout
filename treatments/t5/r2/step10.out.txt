@@ -1,0 +1,29 @@
+loaded 1000 players, 42 free columns
+method: acquirer labelled 20 players (spent=20)
+method: tree's top 10 guesses checked; method labelled 30 in total (spent=30)
+random: labelled 20 random players (spent=49 of 50)
+
+our method's 10 picks (best first):
+rank    row   OVR   Age     d2h
+   1    231    85    24   0.259
+   2    354    76    23   0.278
+   3     21    82    25   0.334
+   4    191    72    23   0.372
+   5     96    88    26   0.395
+   6    393    86    27   0.464
+   7    119    84    27   0.466
+   8    748    70    25   0.500
+   9    895    72    26   0.506
+  10    916    68    24   0.511
+
+comparison (d2h: lower is better):
+group             n  mean d2h   med d2h mean OVR mean Age
+our method       10     0.409     0.464     78.3     25.0
+random           20     0.573     0.616     67.1     24.5
+cohen=1.44 cliffs=0.71 ks=1.55 -> really different
+bootstrap: a random 10 matches our mean d2h in 0.00% of 2000 draws (p=0.0005)
+only 7 of 20 random players beat our 10th pick (d2h 0.511)
+
+answer: YES -- our picks are clearly better and younger-for-their-rating than random picks
+total labels spent: 49 of 50
+{"verdict": "yes", "picks": [231, 354, 21, 191, 96, 393, 119, 748, 895, 916]}
