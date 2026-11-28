@@ -1,0 +1,13 @@
+Best stat to train (gain from +0.5 sd, capped at best seen value):
+  row  age  OVR                 stat    now  OVR gain
+    8   20   59            Reactions     62      1.25
+  263   19   60            Reactions     55      1.25
+  311   20   75            Reactions     75      1.25
+  398   20   59            Reactions     61      1.25
+  433   20   63            Reactions     62      1.25
+  443   20   54            Reactions     45      1.25
+  466   20   68            Reactions     69      1.25
+  477   20   65            Reactions     65      1.25
+  501   18   55            Reactions     55      1.25
+  899   20   58            Reactions     41      1.25
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
