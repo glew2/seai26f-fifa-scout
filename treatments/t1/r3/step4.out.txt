@@ -1,0 +1,17 @@
+Reference pool: 1000 players from ..\..\..\data\fifa1000.csv
+Starting bar: young (age <= 23) and z >= 1.34 (top 10% of young players, min 1.0)
+
+Flagged reports as they arrive:
+  row  age  OVR  expect     z   bar  PAC  SHO  PAS  DRI  DEF  PHY
+   15   23   75    65.3  1.58  1.29   82   72   69   81   30   44
+   47   21   74    62.8  1.83  1.24   73   74   73   72   59   74
+   56   21   76    62.8  2.15  1.29   84   68   73   76   73   61
+   75   23   74    65.3  1.41  1.32   81   60   66   80   45   54
+   85   22   75    64.2  1.77  1.39   85   68   70   78   30   62
+  135   22   80    64.2  2.58  1.33   80   79   72   83   45   78
+
+Reports read: 200; skipped (missing age or OVR): 0; flagged: 6
+Final bar after all reports: z >= 1.27
+Each decision used only fifa1000.csv and the reports before it.
+'expect' = typical OVR for that age; z = gap above it in standard deviations.
+{"flagged": [15, 47, 56, 75, 85, 135]}
