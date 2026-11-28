@@ -1,0 +1,22 @@
+Labelled players: 50 (30 for the method, 20 for the random baseline)
+
+group       n     d2h    OVR+    Age-  rank
+method     10   0.382    78.3    25.0     0
+random     20   0.624    63.6    25.2     1
+cohen 2.27  cliffs 0.94  ks 2.32
+
+Method's 10 picks (best first):
+  row   OVR+  Age-    d2h
+  231     85    24  0.252
+  354     76    23  0.259
+   21     82    25  0.319
+  191     72    23  0.337
+   96     88    26  0.377
+  393     86    27  0.441
+  119     84    27  0.443
+  748     70    25  0.457
+  895     72    26  0.466
+  916     68    24  0.467
+
+Answer: yes, the method's picks are clearly better than random picks.
+{"verdict": "yes", "picks": [231, 354, 21, 191, 96, 393, 119, 748, 895, 916]}
