@@ -1,0 +1,11 @@
+Loaded 1000 base players; streaming 200 reports.
+Flag rule: age <= 23 and OVR surplus over age trend in top 10%.
+  row  age  OVR  surplus  cutoff
+   15   23   75    +10.3    +8.7  <- closer look
+   47   21   74    +10.5    +8.6  <- closer look
+   56   21   76    +12.5    +8.6  <- closer look
+   75   23   74     +9.3    +8.7  <- closer look
+   85   22   75    +10.9    +8.7  <- closer look
+  135   22   80    +15.9    +8.8  <- closer look
+Flagged 6 of 200 reports.
+{"flagged": [15, 47, 56, 75, 85, 135]}
