@@ -1,0 +1,20 @@
+players: 1000   OVR mean 66.4 sd 7.0   Age mean 25.6 sd 4.6
+best trade-offs (Pareto front on OVR+ up, Age- down): 11 players
+
+   row   Age   OVR      d2h  note
+   128    17    69    0.248  
+   971    18    70    0.212  
+   432    19    74    0.111  
+   795    19    74    0.111  
+   311    20    75    0.110  <- best single blend (lowest d2h)
+   588    21    77    0.119  
+   294    22    82    0.147  
+   231    24    85    0.251  
+   724    24    85    0.251  
+    96    26    88    0.379  
+   417    32    89    0.647  
+
+Read the list top to bottom: each step trades some youth for a
+higher rating. No other player is both younger (or same age) and
+better rated than anyone on this list.
+{"front": [128, 971, 432, 795, 311, 588, 294, 231, 724, 96, 417]}
