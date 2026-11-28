@@ -1,0 +1,34 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv (1000 with OVR and age)
+Young pool = age <= 23: 360 players
+Random scout = 10 young players drawn at random, 20000 times (seed 2024)
+
+Method picks (step 1 method):
+  row   age   OVR      z  pareto
+  294    22    82   2.80  yes
+  926    22    81   2.64  
+  753    22    80   2.49  
+  432    19    74   2.42  yes
+  795    19    74   2.42  yes
+  219    22    79   2.34  
+  311    20    75   2.26  yes
+  588    21    77   2.22  yes
+  698    20    74   2.10  
+  743    20    74   2.10  
+
+All data: method vs random young players
+               measure   method  random avg  random best  p-value
+     mean OVR (higher)    77.00       62.34        71.30   0.0000
+    mean age (younger)    20.70       20.94        19.00   0.3508
+       mean z (higher)     2.38       -0.04         1.40   0.0000
+       on Pareto front        5        0.20            3   0.0000
+Random sets that are as good on OVR and as young, and better on one: 0 of 20000 (0.00%)
+
+Fairness check: baseline learned on even rows, picks and scoring on odd rows (odd-row baseline)
+  method held-out mean z 2.09 vs random -0.04 (best random 1.21), p = 0.0000
+  method held-out mean OVR 74.50, p = 0.0000
+
+Answer: YES - the method's picks are far better than random young players. They rate higher for their age, and the win holds when picking and scoring use different players.
+Note: the picks are not younger than a random young player; the gain is in quality for their age.
+Random scouting here means choosing among young players only; the comparison is about this data, not future careers.
+
+{"verdict": "yes", "picks": [294, 926, 753, 432, 795, 219, 311, 588, 698, 743]}
