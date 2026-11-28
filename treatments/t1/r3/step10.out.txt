@@ -1,0 +1,33 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv (1000 with age and OVR)
+Young pool (age <= 23): 360 players; method picks 10
+
+Method vs 10000 random draws of 10 young players:
+  measure                              method   random  rand 95%        p
+  age-adjusted z (curve w/o picks)       2.53     0.01      0.55   0.0001
+  mean OVR                              77.60    62.33     65.70   0.0001
+  mean face stats (no OVR)              67.40    56.39     59.53   0.0001
+  picks on Pareto front                  5.00     0.19      1.00   0.0001
+  mean age                              21.10    20.94     20.10   0.6560
+  'rand 95%' = what the best 5% of random draws reach (lowest 5% for age).
+
+Best mean OVR in any of the 10000 random draws: 70.1 (method: 77.6)
+
+The method's picks:
+  row  age  OVR  z fair  face avg  front
+  294   22   82    3.04      72.0    yes
+  926   22   81    2.87      69.2       
+  753   22   80    2.71      71.8       
+  219   22   79    2.54      62.7       
+  588   21   77    2.43      62.8    yes
+  432   19   74    2.45      66.3    yes
+  795   19   74    2.45      65.2    yes
+  311   20   75    2.34      61.2    yes
+  728   21   76    2.26      71.7       
+   14   23   78    2.17      71.2       
+
+Conclusion:
+  Yes. The method's 10 picks are far better for their age than random
+  young players, even with the age curve fitted without them, and their
+  face stats (which do not use OVR) are higher too (p = 0.0001).
+  Caveat: 'better' is judged by current ratings; future growth is not in the data.
+{"verdict": "yes", "picks": [294, 926, 753, 219, 588, 432, 795, 311, 728, 14]}
