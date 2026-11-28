@@ -1,0 +1,7 @@
+#   condition                         n   stars%
+1   Age- <= 25                      533     19.1
+2   Ball Control >= 68              144     59.7
+3   Dribbling >= 77                  34    100.0
+stars: 102 of 1000 (base rate 10.2%)
+rule picks 34 players: precision 100.0%  recall 33.3%
+{"rule": [["Age-", "<=", 25], ["Ball Control", ">=", 68], ["Dribbling", ">=", 77]]}
