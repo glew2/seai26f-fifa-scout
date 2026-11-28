@@ -1,0 +1,24 @@
+Players: 1000, goalkeepers set aside: 336, outfield players analysed: 664
+Features: 37 free outfield stats (GK columns dropped)
+Labelled 50 outfield players (oracle spent=50), OVR range 56-88
+Model check: forest out-of-bag MAE 2.11, ridge leave-one-out MAE 2.17
+Low-rated line (bottom 30% of outfield pool): OVR <= 64.5
+Low-rated labelled players: 20 (mean OVR 61.2); reference players: 30 (mean OVR 72.5)
+
+Stats most to blame (OVR points the low-rated players would regain if this
+one stat were at the reference level, everything else unchanged):
+rank stat                  blame  forest  ridge  low avg  ref avg  gap(sd)   corr
+   1 Reactions              4.26    4.27   4.25     58.1     70.9     1.66  +0.95
+   2 Composure              1.54    1.48   1.59     53.9     68.0     1.53  +0.88
+   3 Ball Control           1.41    1.59   1.22     59.5     70.7     1.42  +0.84
+   4 DRI                    0.76    0.98   0.54     59.7     69.0     1.18  +0.74
+   5 Short Passing          0.75    0.36   1.13     60.2     70.5     1.40  +0.85
+   6 Heading Accuracy       0.51    0.08   0.94     50.8     61.4     0.91  +0.56
+   7 Jumping                0.37    0.38   0.35     61.3     72.0     1.00  +0.58
+   8 Shot Power             0.35    0.18   0.51     52.1     67.2     1.24  +0.74
+   9 Stamina                0.25    0.13   0.37     64.8     73.0     0.81  +0.52
+  10 Crossing               0.17    0.06   0.28     53.5     61.0     0.66  +0.55
+
+Answer: low-rated outfield players are held back most by Reactions, then Composure and Ball Control.
+These are associations learned from 50 labelled players, not proof of cause; goalkeepers were excluded because they are rated on different skills.
+{"stats": ["Reactions", "Composure", "Ball Control"]}
