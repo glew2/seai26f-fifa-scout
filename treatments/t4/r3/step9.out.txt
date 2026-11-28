@@ -1,0 +1,17 @@
+Reference: 1000 players. Checking 100 new reports.
+Suspect if a stat is >= 5 typical errors away from what the player's other stats imply, or outside the range seen in fifa1000.
+
+  Row   Score              Odd stat    Value  Expected  Range?
+   27   388.0          Sprint Speed    690.0      68.7     OUT <- suspect
+   49   134.9                   DRI    -59.0      59.1     OUT <- suspect
+    7   105.7             Composure    580.0      53.4     OUT <- suspect
+   61    33.4             Finishing     47.0       8.6     OUT <- suspect
+    4    33.0                  Age-    104.0      28.1     OUT <- suspect
+   94    22.6                  OVR+     99.0      72.8     OUT <- suspect
+   74    19.3                  OVR+     99.0      79.6     OUT <- suspect
+   36    18.6              Crossing      4.0      43.2     OUT <- suspect
+   83    18.1          Sprint Speed     42.0      28.7     OUT <- suspect
+    1    16.4                  Age-      4.0      25.2     OUT <- suspect
+
+10 suspect report(s).
+{"suspects": [27, 49, 7, 61, 4, 94, 74, 36, 83, 1]}
