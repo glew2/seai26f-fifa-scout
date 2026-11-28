@@ -1,0 +1,19 @@
+loaded 1000 players, 42 free columns
+acquirer labelled 30 players (spent=30)
+labelled 50 players in total (spent=50 of 50)
+stars = best 13 labelled by d2h (d2h <= 0.455): mean OVR 72.5, mean Age 23.9
+others: 37 players, mean OVR 66.5, mean Age 26.2
+
+5-fold cross-validation of the rule learner (labelled players):
+  stars caught 5 of 13, false alarms 4, precision 0.56, base rate 0.26
+
+rule of thumb: a future star has
+  Sprint Speed >= 73
+  Heading Accuracy >= 63
+  Volleys <= 70
+on the labelled players: matches 7, of which 7 stars (precision 1.00, recall 0.54)
+on all 1000 players: the rule flags 84 (8.4%)
+labelled flagged players: mean OVR 72.0, mean Age 23.7 (all labelled: OVR 68.0, Age 25.6)
+first flagged rows: 21, 65, 77, 86, 95, 96, 119, 142, 153, 177, 179, 190, 191, 198, 202, 205, 216, 219, 226, 241
+total labels spent: 50 of 50
+{"rule": [["Sprint Speed", ">=", 73], ["Heading Accuracy", ">=", 63], ["Volleys", "<=", 70]]}
