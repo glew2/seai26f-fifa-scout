@@ -1,0 +1,35 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv (1000 with OVR+ and Age-)
+Method (step 1): young = age <= 22; top 10 by age-curve z-score
+Age curve peaks at 31.7 (expected OVR 70.1); projected peak = OVR + remaining typical growth
+
+  row  age  OVR   proj   beats
+  294   22   82   88.0   77.1%
+  926   22   81   87.0   76.3%
+  753   22   80   86.0   75.8%
+  219   22   79   85.0   75.1%
+  588   21   77   84.3   81.1%
+  432   19   74   84.2   84.8%
+  795   19   74   84.2   84.8%
+  311   20   75   83.7   82.8%
+  728   21   76   83.3   78.9%
+  128   17   69   82.7   69.5%
+
+Method vs 20,000 random draws of 10 players (p = share of random draws at least as good)
+metric                   method   random  rand p95        p  rand young  p young
+projected peak OVR        84.83    70.14     73.34   0.0000       69.86   0.0000
+share of pool beaten      78.6%    19.6%     29.5%   0.0000       24.3%   0.0000
+OVR now                   76.70    66.46     70.10   0.0000       61.58   0.0000
+age                       20.50    25.61     23.30   0.0000       20.36   0.6601
+(for age, lower is better and 'rand p95' is the 5th percentile)
+
+Held-out check (200 half splits, method fit on one half, picks from the other):
+  beats the average random pick in 100.0% of splits (mean edge +12.98 projected-peak OVR points)
+  beats the average random YOUNG pick in 100.0% of splits
+
+Conclusion:
+  Primary test (projected peak OVR) p = 0.0000 (significant at 0.05)
+  Held-out win rate 100.0% (need >= 90%)
+  -> Yes: the method's picks are clearly better young-and-good players than random picks.
+(done in 1.9s)
+
+{"verdict": "yes", "picks": [294, 926, 753, 219, 588, 432, 795, 311, 728, 128]}
