@@ -1,0 +1,28 @@
+Labelled 50 players; flag bar (pred OVR - pred Age) = 47.15
+ row   pOVR   pAge   score  decision
+  15   75.4   25.4   50.07  LOOK CLOSER
+  40   74.4   26.0   48.40  LOOK CLOSER
+  44   79.3   30.7   48.63  LOOK CLOSER
+  46   78.0   28.9   49.04  LOOK CLOSER
+  47   73.1   24.7   48.38  LOOK CLOSER
+  48   80.6   32.9   47.73  LOOK CLOSER
+  56   74.1   25.1   48.99  LOOK CLOSER
+  60   81.5   27.3   54.20  LOOK CLOSER
+  68   79.6   30.9   48.76  LOOK CLOSER
+  76   78.7   27.2   51.46  LOOK CLOSER
+  83   75.1   26.5   48.58  LOOK CLOSER
+  89   76.2   28.1   48.11  LOOK CLOSER
+ 109   78.7   24.5   54.13  LOOK CLOSER
+ 121   80.6   25.5   55.09  LOOK CLOSER
+ 127   79.1   27.8   51.28  LOOK CLOSER
+ 135   80.9   28.5   52.38  LOOK CLOSER
+ 145   77.3   26.0   51.33  LOOK CLOSER
+ 151   77.4   28.9   48.50  LOOK CLOSER
+ 154   74.7   26.2   48.49  LOOK CLOSER
+ 155   80.6   27.6   52.99  LOOK CLOSER
+ 162   78.2   28.8   49.39  LOOK CLOSER
+ 166   75.0   25.1   49.85  LOOK CLOSER
+ 173   74.9   27.1   47.78  LOOK CLOSER
+ 190   76.8   28.7   48.02  LOOK CLOSER
+Flagged 24 reports.
+{"flagged": [15, 40, 44, 46, 47, 48, 56, 60, 68, 76, 83, 89, 109, 121, 127, 135, 145, 151, 154, 155, 162, 166, 173, 190]}
