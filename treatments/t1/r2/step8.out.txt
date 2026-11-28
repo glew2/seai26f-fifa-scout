@@ -1,0 +1,56 @@
+Labelled 50 players (budget 50).
+OVR model: kernel=mix gamma=0.007142857142857143 lambda=3.0 LOO RMSE=2.78
+Simulated training: +5 points on one attribute (capped at 99), linked face stats move with it.
+
+Row    8 (GK; true OVR 59, age 20; model OVR 59.3):
+    GK Diving            now    66  +5 -> +1.64 OVR
+    Jumping              now    53  +5 -> +1.49 OVR
+    Reactions            now    62  +5 -> +1.43 OVR
+  => work on GK Diving
+Row  263 (GK; true OVR 60, age 19; model OVR 60.1):
+    GK Diving            now    66  +5 -> +1.64 OVR
+    Jumping              now    60  +5 -> +1.35 OVR
+    Reactions            now    55  +5 -> +1.29 OVR
+  => work on GK Diving
+Row  311 (outfield; true OVR 75, age 20; model OVR 74.6):
+    Reactions            now    75  +5 -> +1.16 OVR
+    Ball Control         now    75  +5 -> +0.63 OVR
+    Stamina              now    68  +5 -> +0.39 OVR
+  => work on Reactions
+Row  398 (GK; true OVR 59, age 20; model OVR 63.0):
+    GK Diving            now    66  +5 -> +1.66 OVR
+    Jumping              now    64  +5 -> +1.51 OVR
+    Reactions            now    61  +5 -> +1.44 OVR
+  => work on GK Diving
+Row  433 (GK; true OVR 63, age 20; model OVR 62.1):
+    GK Diving            now    66  +5 -> +1.52 OVR
+    Jumping              now    39  +5 -> +1.46 OVR
+    Reactions            now    62  +5 -> +1.41 OVR
+  => work on GK Diving
+Row  443 (GK; true OVR 54, age 20; model OVR 53.4):
+    GK Diving            now    66  +5 -> +1.58 OVR
+    Jumping              now    59  +5 -> +1.27 OVR
+    Reactions            now    45  +5 -> +1.20 OVR
+  => work on GK Diving
+Row  466 (GK; true OVR 68, age 20; model OVR 67.0):
+    Jumping              now    58  +5 -> +1.67 OVR
+    GK Diving            now    66  +5 -> +1.60 OVR
+    Reactions            now    69  +5 -> +1.57 OVR
+  => work on Jumping
+Row  477 (GK; true OVR 65, age 20; model OVR 65.9):
+    Jumping              now    71  +5 -> +1.70 OVR
+    GK Diving            now    66  +5 -> +1.61 OVR
+    Reactions            now    65  +5 -> +1.57 OVR
+  => work on Jumping
+Row  501 (GK; true OVR 55, age 18; model OVR 55.8):
+    GK Diving            now    66  +5 -> +1.63 OVR
+    Jumping              now    56  +5 -> +1.29 OVR
+    Reactions            now    55  +5 -> +1.24 OVR
+  => work on GK Diving
+Row  899 (GK; true OVR 58, age 20; model OVR 57.4):
+    GK Diving            now    66  +5 -> +1.55 OVR
+    Jumping              now    43  +5 -> +1.41 OVR
+    Reactions            now    41  +5 -> +1.35 OVR
+  => work on GK Diving
+
+{"advice": {"8": "GK Diving", "263": "GK Diving", "311": "Reactions", "398": "GK Diving", "433": "GK Diving", "443": "GK Diving", "466": "Jumping", "477": "Jumping", "501": "GK Diving", "899": "GK Diving"}}
