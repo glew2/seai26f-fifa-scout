@@ -1,0 +1,36 @@
+Seed labelled: 26 players
+Total labelled: 50 players
+OVR+: features=core, lambda=0.5, LOO RMSE=1.24
+Age-: features=proxy, lambda=0.1, LOO RMSE=3.67
+Target: top 10% by z(OVR) - z(Age) (100 players, score >= 0.39)
+Candidate conditions: 1371
+
+Best F1 by number of conditions:
+  1: F1=0.637  Reactions >= 74
+  2: F1=0.667  Reactions >= 71 AND Acceleration >= 74
+  3: F1=0.689  Reactions >= 71 AND Curve >= 61 AND Stamina >= 63
+
+RULE OF THUMB - a future star if ALL of these hold:
+  Reactions >= 71
+  Curve >= 61
+  Stamina >= 63
+
+On all 1,000 players (true labels where bought, model elsewhere):
+  matches 83 players; 63 of them are stars (precision 76%, base rate 10%, recall 63%, F1 0.69)
+On the 50 labelled players (true OVR and age only):
+  matches 10; 8 of them are stars; 28 labelled stars in total (precision 80%, recall 29%)
+
+  row    OVR   Age   score  star?
+  231   85.0  24.0    3.75  yes
+  990   80.0  24.0    3.05  yes
+  345   77.0  25.0    1.95  yes
+  393   86.0  27.0    1.86  yes
+  256   73.0  25.0    1.38  yes
+  122   68.0  24.0    1.35  yes
+  843   85.0  28.0    1.05  yes
+  308   78.0  27.0    0.73  yes
+  796   87.0  30.0   -0.02  no
+  449   85.0  32.0   -1.66  no
+
+Note: this is a rule of thumb fitted on 50 labelled players plus model estimates for the rest. Use it to shortlist players, not as a final verdict.
+{"rule": [["Reactions", ">=", 71], ["Curve", ">=", 61], ["Stamina", ">=", 63]]}
