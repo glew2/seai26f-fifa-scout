@@ -1,0 +1,36 @@
+known players: 1000   OVR mean 66.4 sd 7.0   Age mean 25.6 sd 4.6
+rule: flag a report if its d2h is within the best 10% of all
+players seen so far (decided before the report is added).
+
+  row    OVR   Age      d2h      cut  decision
+   15   75.0    23    0.209    0.327  LOOK CLOSER
+   18   70.0    23    0.284    0.328  LOOK CLOSER
+   22   68.0    22    0.320    0.327  LOOK CLOSER
+   26   69.0    20    0.256    0.328  LOOK CLOSER
+   36   69.0    23    0.312    0.328  LOOK CLOSER
+   45   71.0    22    0.226    0.327  LOOK CLOSER
+   47   74.0    21    0.144    0.327  LOOK CLOSER
+   56   76.0    21    0.125    0.327  LOOK CLOSER
+   61   72.0    24    0.288    0.326  LOOK CLOSER
+   64   75.0    25    0.321    0.326  LOOK CLOSER
+   65   72.0    22    0.205    0.325  LOOK CLOSER
+   75   74.0    23    0.216    0.325  LOOK CLOSER
+   85   75.0    22    0.165    0.324  LOOK CLOSER
+   89   77.0    24    0.253    0.323  LOOK CLOSER
+   96   68.0    22    0.322    0.322  LOOK CLOSER
+   99   72.0    24    0.287    0.322  LOOK CLOSER
+  108   74.0    24    0.267    0.321  LOOK CLOSER
+  112   76.0    24    0.257    0.321  LOOK CLOSER
+  117   72.0    24    0.288    0.322  LOOK CLOSER
+  123   68.0    20    0.298    0.322  LOOK CLOSER
+  126   70.0    22    0.255    0.322  LOOK CLOSER
+  135   80.0    22    0.148    0.322  LOOK CLOSER
+  151   78.0    25    0.315    0.323  LOOK CLOSER
+  167   70.0    21    0.237    0.324  LOOK CLOSER
+  195   71.0    24    0.306    0.323  LOOK CLOSER
+  197   71.0    24    0.306    0.323  LOOK CLOSER
+
+reports read: 200   flagged: 26 (13.0%)
+Each flagged player, at the moment his report arrived, combined a
+rating and an age in the best 10% of every player seen up to then.
+{"flagged": [15, 18, 22, 26, 36, 45, 47, 56, 61, 64, 65, 75, 85, 89, 96, 99, 108, 112, 117, 123, 126, 135, 151, 167, 195, 197]}
