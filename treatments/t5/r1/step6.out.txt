@@ -1,0 +1,20 @@
+acquirer spent 25 labels
+labelled 50 players (spent 50 of 50)
+stars = best 12 labelled by d2h (<= 0.468): mean OVR 73.5 age 24.2 | others: OVR 66.9 age 27.3
+candidate conditions: 2321
+
+Rule of thumb for a future star (all must hold):
+  Sprint Speed >= 68
+  Heading Accuracy >= 59
+  Interceptions >= 22
+on the 50 labelled players: flags 12, of which 9 are stars (precision 75%, recall 75% of 12 stars)
+flagged labelled: mean OVR 73.1, mean age 25.6 | not flagged: mean OVR 67.1, mean age 26.8
+on the whole pool the rule flags 198 of 1000 players (19.8%)
+
+other strong rules:
+  F1 0.73  tp 9/12  Sprint Speed >= 68 AND Agility <= 70 AND PHY >= 50
+  F1 0.73  tp 9/12  Sprint Speed >= 68 AND Agility <= 70 AND Aggression >= 41
+  F1 0.73  tp 9/12  Sprint Speed >= 68 AND Agility <= 70 AND PHY >= 57
+  F1 0.73  tp 9/12  Sprint Speed >= 68 AND Agility <= 70 AND PHY >= 60
+labels spent 50 of 50
+{"rule": [["Sprint Speed", ">=", 68], ["Heading Accuracy", ">=", 59], ["Interceptions", ">=", 22]]}
