@@ -1,0 +1,14 @@
+Players: 1000
+
+skill moves  players  mean OVR
+          1      126     64.65
+          2      470     64.59
+          3      341     68.29
+          4       62     73.48
+          5        1     86.00
+
+Spearman rank correlation (skill moves vs OVR): 0.305
+Permutation test p-value: 0.0002
+Answer: Yes - more skill moves goes with higher ratings.
+(This is an association, not proof that skill moves cause higher ratings.)
+{"verdict": "yes"}
