@@ -1,0 +1,8 @@
+Players: 1000, labelled: 50, target stars (pool): 100
+  add Ball Control >= 75: F1 = 0.523
+  add Vision >= 68: F1 = 0.563
+  add Shot Power >= 66: F1 = 0.575
+Pool check: F1 0.575, precision 0.64, recall 0.52
+Labelled check: rule flags 4 of 50, catches 2 of 5 true young stars
+Rule: Ball Control >= 75 AND Vision >= 68 AND Shot Power >= 66
+{"rule": [["Ball Control", ">=", 75], ["Vision", ">=", 68], ["Shot Power", ">=", 66]]}
