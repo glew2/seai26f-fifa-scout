@@ -1,0 +1,9 @@
+Reference: 1000 players. Streaming 200 reports.
+Flag if age <= 23 and age-adjusted score >= 2.08 sd.
+
+  Row  Age  OVR  Score(sd)  Decision
+   56   21   76       2.15  CLOSER LOOK
+  135   22   80       2.57  CLOSER LOOK
+
+Flagged 2 of 200 reports.
+{"flagged": [56, 135]}
