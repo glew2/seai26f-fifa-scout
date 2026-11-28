@@ -1,0 +1,63 @@
+labelled 50 pool players (spent 50 of 50)
+labels: OVR mean 68.4 sd 8.5 | age mean 26.2 sd 4.9
+
+OVR+: leave-one-out MAE (baseline: always-the-mean 6.17)
+  ridge lam=10       1.88
+  ridge lam=3        1.89
+  ridge lam=1        2.09
+  ridge lam=30       2.14
+  chosen: ridge lam=10
+
+Age-: leave-one-out MAE (baseline: always-the-mean 4.09)
+  ridge lam=10       3.19
+  ridge lam=3        3.22
+  ridge lam=30       3.24
+  ridge lam=1        3.29
+  chosen: ridge lam=10
+
+threshold: predicted d2h <= 0.399 (best 15% of the pool)
+
+stream decisions (flagged reports only):
+  row predOVR predAge     d2h
+    6    70.5    21.2   0.299  -> LOOK
+   15    71.9    23.7   0.314  -> LOOK
+   19    73.0    23.6   0.287  -> LOOK
+   26    68.9    23.7   0.396  -> LOOK
+   45    73.0    24.7   0.334  -> LOOK
+   46    80.9    24.6   0.262  -> LOOK
+   51    72.7    25.9   0.395  -> LOOK
+   54    74.3    25.1   0.332  -> LOOK
+   56    77.0    24.2   0.260  -> LOOK
+   64    77.2    26.3   0.377  -> LOOK
+   72    72.0    23.8   0.318  -> LOOK
+   75    71.7    24.8   0.362  -> LOOK
+   76    81.7    21.8   0.136  -> LOOK
+   77    72.9    24.5   0.325  -> LOOK
+   85    73.4    25.1   0.343  -> LOOK
+   89    74.5    25.0   0.322  -> LOOK
+  108    70.8    22.1   0.303  -> LOOK
+  112    76.6    22.6   0.196  -> LOOK
+  113    70.1    24.7   0.396  -> LOOK
+  115    75.3    21.5   0.184  -> LOOK
+  119    72.8    25.1   0.353  -> LOOK
+  120    68.3    22.4   0.388  -> LOOK
+  121    81.0    26.8   0.394  -> LOOK
+  134    76.6    22.8   0.204  -> LOOK
+  140    71.0    24.3   0.358  -> LOOK
+  141    69.0    23.8   0.397  -> LOOK
+  142    72.4    23.5   0.297  -> LOOK
+  145    78.7    26.4   0.373  -> LOOK
+  151    78.9    25.6   0.324  -> LOOK
+  154    74.7    23.2   0.241  -> LOOK
+  156    74.9    23.8   0.263  -> LOOK
+  157    76.3    23.1   0.217  -> LOOK
+  166    75.3    24.7   0.299  -> LOOK
+  171    72.5    24.9   0.350  -> LOOK
+  173    75.1    26.3   0.390  -> LOOK
+  175    69.9    23.4   0.359  -> LOOK
+  186    69.9    23.8   0.371  -> LOOK
+  190    74.9    25.7   0.358  -> LOOK
+  195    72.2    22.0   0.263  -> LOOK
+
+reports seen 200, flagged 39 (20%); labels spent 50 of 50
+{"flagged": [6, 15, 19, 26, 45, 46, 51, 54, 56, 64, 72, 75, 76, 77, 85, 89, 108, 112, 113, 115, 119, 120, 121, 134, 140, 141, 142, 145, 151, 154, 156, 157, 166, 171, 173, 175, 186, 190, 195]}
