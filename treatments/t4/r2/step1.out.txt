@@ -1,0 +1,14 @@
+Loaded 1000 players with 42 free columns.
+Labels bought: 50
+Top young talents (row, OVR, Age, distance-to-heaven):
+  row  432  OVR  74.0  Age 19.0  d2h 0.099
+  row  588  OVR  77.0  Age 21.0  d2h 0.112
+  row  743  OVR  74.0  Age 20.0  d2h 0.119
+  row  698  OVR  74.0  Age 20.0  d2h 0.119
+  row  838  OVR  73.0  Age 20.0  d2h 0.144
+  row  386  OVR  75.0  Age 22.0  d2h 0.161
+  row  162  OVR  71.0  Age 21.0  d2h 0.216
+  row  246  OVR  75.0  Age 24.0  d2h 0.232
+  row  738  OVR  71.0  Age 22.0  d2h 0.237
+  row  521  OVR  77.0  Age 25.0  d2h 0.261
+{"picks": [432, 588, 743, 698, 838, 386, 162, 246, 738, 521]}
