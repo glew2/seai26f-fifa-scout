@@ -1,0 +1,19 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Assumed training gain: +5 points in one stat (capped at 99); local ridge model on the 150 most similar players of the same kind
+
+  row  age  OVR  GK           best stat  now  OVR/pt  +OVR   runners-up
+    8   20   59               Reactions   62   0.155  0.77   Ball Control +0.63, Crossing +0.56
+  263   19   60               Reactions   55   0.173  0.87   Ball Control +0.49, Short Passing +0.40
+  311   20   75            Ball Control   75   0.158  0.79   Reactions +0.59, Positioning +0.40
+  398   20   59               Reactions   61   0.140  0.70   Ball Control +0.66, Crossing +0.45
+  433   20   63            Ball Control   68   0.183  0.91   Dribbling +0.59, Reactions +0.58
+  443   20   54               Reactions   45   0.184  0.92   Heading Accuracy +0.74, Ball Control +0.44
+  466   20   68            Ball Control   72   0.168  0.84   Short Passing +0.80, Reactions +0.75
+  477   20   65               Reactions   65   0.176  0.88   Ball Control +0.67, Short Passing +0.66
+  501   18   55               Reactions   55   0.145  0.73   Standing Tackle +0.51, Heading Accuracy +0.47
+  899   20   58            Ball Control   63   0.174  0.87   Reactions +0.62, Crossing +0.52
+
++OVR = expected rating gain from +5 points in that stat, learned from similar players.
+This is an association from the data, not a guarantee of improvement.
+
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Ball Control", "398": "Reactions", "433": "Ball Control", "443": "Reactions", "466": "Ball Control", "477": "Reactions", "501": "Reactions", "899": "Ball Control"}}
