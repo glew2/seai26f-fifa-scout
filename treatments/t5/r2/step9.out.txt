@@ -1,0 +1,19 @@
+loaded 1000 reference players, 100 suspect reports
+calibrated on 300 normal players: 99th percentile of worst-cell surprise = 11.82
+
+7 of 100 reports look like data entry errors (worst-cell surprise > 11.82):
+rank   row    score   column                    value   expected
+   1     1    248.1   PAS                         670       69.5
+   2     4    132.0   Sliding Tackle              760       72.5
+   3    27    104.9   Sprint Speed                690       68.0
+   4     7    101.5   Composure                   580       53.5
+   5    94     40.5   PHY                         -76       74.0
+   6    49     18.9   DRI                           5       61.0
+   7    74     17.5   Balance                     -82       74.0
+
+next most surprising reports (below the alarm):
+  row 83  score 9.7  (GK Kicking)
+  row 40  score 9.5  (Positioning)
+  row 73  score 8.9  (Weak foot)
+total labels spent: 0 of 50 (no labels needed: errors show in the free columns)
+{"suspects": [1, 4, 27, 7, 94, 49, 74]}
