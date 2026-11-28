@@ -1,0 +1,9 @@
+Labelled 50 players; star = OVR - Age >= 45.0 (11 stars)
+Rule of thumb (all must hold):
+  PAS >= 65
+  PHY >= 68
+  Balance <= 82
+On labelled sample: matches 9, stars caught 9/11, precision 1.00, F1 0.90
+All 1000 players: predicted OVR 66.5, age 25.8
+153 rule matches: predicted OVR 74.4, age 28.3
+{"rule": [["PAS", ">=", 65], ["PHY", ">=", 68], ["Balance", "<=", 82]]}
