@@ -1,0 +1,14 @@
+reference: 99th pct nearest-neighbour distance = 0.160
+  row  score   maxz     nn  worst stat              value     mean
+    7  10.44  41.75  0.152  Composure                 580    58.05
+   27  10.09  40.37  0.119  Sprint Speed              690    63.98
+    4   4.28  17.14  0.123  Age-                      104    25.61
+   49   3.29  13.17  0.140  DRI                       -59    63.51
+   73   1.33   5.32  0.025  GK Diving                  52    65.78
+   82   1.23   1.63  0.197  Weak foot                   4      2.9
+    1   1.18   4.73  0.110  Age-                        4    25.61
+   74   1.17   4.67  0.060  OVR+                       99    66.43
+   94   1.17   4.67  0.111  OVR+                       99    66.43
+   81   1.02   4.07  0.044  GK Kicking                 52    62.95
+10 of 100 reports look suspect (showing up to 10)
+{"suspects": [7, 27, 4, 49, 73, 82, 1, 74, 94, 81]}
