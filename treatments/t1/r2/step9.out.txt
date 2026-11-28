@@ -1,0 +1,33 @@
+Checked 100 reports against 1000 scout1000 profiles (no labels bought).
+Each column is predicted from the others; a report is suspect if its score > 32.1
+(the 99.5th percentile of the same score on scout1000).
+
+ row   score  most suspicious entry
+   1  1353.3  Short Passing=74 but other stats suggest ~1333  [SUSPECT]
+  27   854.1  Sprint Speed=690 but other stats suggest ~69  [SUSPECT]
+  94   378.3  Strength=74 but other stats suggest ~-189  [SUSPECT]
+   4   358.0  Sliding Tackle=760 but other stats suggest ~75  [SUSPECT]
+   7   187.7  Composure=580 but other stats suggest ~55  [SUSPECT]
+  49   138.0  Dribbling=59 but other stats suggest ~-47  [SUSPECT]
+  83    50.8  Strength=78 but other stats suggest ~44  [SUSPECT]
+  61    48.7  Finishing=47 but other stats suggest ~8  [SUSPECT]
+  74    47.9  Balance=-82 but other stats suggest ~79  [SUSPECT]
+  86    35.4  Strength=42 but other stats suggest ~69  [SUSPECT]
+  76    31.4  Strength=80 but other stats suggest ~56  [-]
+  81    30.7  Strength=60 but other stats suggest ~37  [-]
+  36    25.0  Crossing=4 but other stats suggest ~43  [-]
+  11    24.8  Short Passing=44 but other stats suggest ~19  [-]
+  73    21.6  Strength=41 but other stats suggest ~52  [-]
+
+Suspected data entry errors (10):
+  row 1: Short Passing=74 but other stats suggest ~1333; PAS=670 outside seen range 27-89
+  row 27: Sprint Speed=690 but other stats suggest ~69; Sprint Speed=690 outside seen range 15-95
+  row 94: Strength=74 but other stats suggest ~-189; PHY=-76 outside seen range 35-87
+  row 4: Sliding Tackle=760 but other stats suggest ~75; Sliding Tackle=760 outside seen range 9-87
+  row 7: Composure=580 but other stats suggest ~55; Composure=580 outside seen range 15-87
+  row 49: Dribbling=59 but other stats suggest ~-47; DRI=5 outside seen range 32-91
+  row 83: Strength=78 but other stats suggest ~44; Crossing=8 outside seen range 9-86
+  row 61: Finishing=47 but other stats suggest ~8; Positioning=3 outside seen range 4-89
+  row 74: Balance=-82 but other stats suggest ~79; Balance=-82 outside seen range 20-93
+  row 86: Strength=42 but other stats suggest ~69
+{"suspects": [1, 27, 94, 4, 7, 49, 83, 61, 74, 86]}
