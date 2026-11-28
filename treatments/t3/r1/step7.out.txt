@@ -1,0 +1,28 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv (1000 with both OVR and age)
+Ages 17-39, OVR 48-89
+
+Best trade-offs between rating and youth (no other player is both at least as good and at least as young):
+  row  age  OVR  +OVR vs previous  pts per extra year
+  128   17   69                                      
+  971   18   70                +1                1.00
+  432   19   74                +4                4.00
+  795   19   74                                      
+  311   20   75                +1                1.00
+  588   21   77                +2                2.00
+  294   22   82                +5                5.00
+  231   24   85                +3                1.50
+  724   24   85                                      
+   96   26   88                +3                1.50
+  417   32   89                +1                0.17
+
+11 players are on the best trade-off list out of 1000.
+Youngest end: row 128, age 17, OVR 69. Best-rated end: row 417, age 32, OVR 89.
+
+Next 3 layers (near-misses, for a wider shortlist):
+  layer 2: row 515 (17y, 63), row 293 (18y, 69), row 600 (19y, 72), row 698 (20y, 74), row 743 (20y, 74), row 728 (21y, 76), row 926 (22y, 81), row 919 (24y, 82), row 315 (26y, 84), row 131 (27y, 88)
+  layer 3: row 520 (17y, 58), row 709 (17y, 58), row 668 (18y, 68), row 144 (20y, 73), row 838 (20y, 73), row 98 (21y, 75), row 753 (22y, 80), row 21 (25y, 82), row 453 (26y, 83), row 393 (27y, 86), row 755 (29y, 87)
+  layer 4: row 749 (17y, 55), row 890 (17y, 55), row 18 (18y, 67), row 65 (20y, 69), row 177 (21y, 73), row 253 (21y, 73), row 884 (21y, 73), row 219 (22y, 79), row 990 (24y, 80), row 277 (26y, 81), row 119 (27y, 84), row 784 (27y, 84), row 843 (28y, 85), row 796 (30y, 87)
+
+Answer: these players offer the best balance of rating and youth; to get a better rating you must accept an older player, and vice versa.
+
+{"front": [128, 971, 432, 795, 311, 588, 294, 231, 724, 96, 417]}
