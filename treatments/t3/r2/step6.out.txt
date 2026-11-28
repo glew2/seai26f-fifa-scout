@@ -1,0 +1,49 @@
+Players: 1000, free columns: 42, labelled: 50 (oracle spent=50)
+Score = z(OVR) - z(Age): high rating AND young age.
+Pool scale: OVR mean 66.4 sd 6.2, Age mean 25.1 sd 2.1
+Future star = top 10% by score (score >= 0.65): 100 players in the pool, 25 of them verified by label
+Candidate conditions: 651
+
+Rule of thumb (all must hold):
+  DRI >= 75
+  Interceptions <= 55
+  Sprint Speed >= 73
+
+On the pool (model estimates, true values where labelled):
+  players matching the rule: 34 (3.4%)
+  of these, future stars: 31 -> precision 91% (base rate 10%, lift x9.1)
+  share of all future stars caught: 31%  (F0.5 = 0.66)
+
+On the 50 labelled players only (verified answers):
+  matching the rule: 20, verified stars among them: 17
+  verified stars not matching: 8, non-stars matching: 3
+  matching labelled players:
+    row  109: OVR 80, Age 25, score +2.24  STAR
+    row  119: OVR 84, Age 27, score +1.94  STAR
+    row  170: OVR 82, Age 34, score -1.69
+    row  231: OVR 85, Age 24, score +3.52  STAR
+    row  246: OVR 75, Age 24, score +1.91  STAR
+    row  251: OVR 74, Age 28, score -0.14
+    row  294: OVR 82, Age 22, score +3.98  STAR
+    row  345: OVR 77, Age 25, score +1.76  STAR
+    row  393: OVR 86, Age 27, score +2.26  STAR
+    row  572: OVR 77, Age 31, score -1.08
+    row  588: OVR 77, Age 21, score +3.65  STAR
+    row  668: OVR 68, Age 18, score +3.62  STAR
+    row  698: OVR 74, Age 20, score +3.64  STAR
+    row  738: OVR 71, Age 22, score +2.21  STAR
+    row  743: OVR 74, Age 20, score +3.64  STAR
+    row  753: OVR 80, Age 22, score +3.66  STAR
+    row  755: OVR 87, Age 29, score +1.48  STAR
+    row  838: OVR 73, Age 20, score +3.48  STAR
+    row  843: OVR 85, Age 28, score +1.63  STAR
+    row  949: OVR 82, Age 28, score +1.14  STAR
+
+Other strong rules found:
+  F0.5 0.65, covers  38: DRI >= 75 AND Acceleration >= 70 AND Interceptions <= 55
+  F0.5 0.65, covers  42: DRI >= 75 AND Acceleration >= 70 AND Finishing >= 70
+  F0.5 0.65, covers  48: PAC >= 76 AND DRI >= 75 AND Sprint Speed >= 76
+  F0.5 0.65, covers  48: PAC >= 76 AND DRI >= 75 AND Finishing >= 61
+
+Note: the rule is fitted to model estimates built from 50 labels; treat it as a quick screen, not a guarantee.
+{"rule": [["DRI", ">=", 75], ["Interceptions", "<=", 55], ["Sprint Speed", ">=", 73]]}
