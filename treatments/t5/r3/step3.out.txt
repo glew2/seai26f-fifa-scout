@@ -1,0 +1,28 @@
+players: 1000
+
+ skillMoves     n  median    mean   rank
+          1   126    65.0    64.7      3
+          2   470    65.0    64.6      3
+          3   341    68.0    68.3      2
+          4    62    73.0    73.5      1
+          5     1    86.0    86.0      0
+(rank 0 = best OVR group; equal ranks = statistically same)
+
+Spearman rho (skill moves vs OVR), all players : 0.305
+
+All players:
+  low  (1-2 moves): n= 596 median  65.0 mean  64.6
+  high (4-5 moves): n=  63 median  73.0 mean  73.7
+  cohen d 1.35   cliffs delta 0.63   statistically same? true
+  spearman rho 0.305
+
+Outfield players only (GK Diving < 40):
+  low  (1-2 moves): n=   0 median   0.0 mean   0.0
+  high (4-5 moves): n=   0 median   0.0 mean   0.0
+  cohen d 0.00   cliffs delta 0.00   statistically same? true
+  spearman rho 0.000
+
+Answer: NO. Ratings of players with many skill moves are not
+reliably higher than those with few; the difference is small
+or statistically indistinguishable.
+{"verdict": "no"}
