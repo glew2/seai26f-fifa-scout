@@ -1,0 +1,12 @@
+Labels spent: 50
+
+Best trade-offs (no labelled player is both better and younger):
+   row   OVR   Age   d2h
+   602    63    19  0.56
+    98    75    21  0.17
+   354    76    23  0.22
+    21    82    25  0.32
+    96    88    26  0.40
+
+5 of 50 labelled players are on the front
+{"front": [602, 98, 354, 21, 96]}
