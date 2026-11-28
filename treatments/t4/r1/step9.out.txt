@@ -1,0 +1,20 @@
+Labelled 0 players (budget 50) - labels not needed for this check.
+Suspicion threshold (pool 99th percentile of worst-stat surprise) = 7.19 SD
+  row   score           worst stat    value  flag
+    1 1023.66                  PAS    670.0  SUSPECT
+   27  725.42         Sprint Speed    690.0  SUSPECT
+    4  520.15       Sliding Tackle    760.0  SUSPECT
+    7  480.90            Composure    580.0  SUSPECT
+   94  189.45                  PHY    -76.0  SUSPECT
+   74   91.34              Balance    -82.0  SUSPECT
+   49   77.65                  DRI      5.0  SUSPECT
+   61   20.92            Finishing     47.0  SUSPECT
+   73   18.47     Heading Accuracy    -11.0  SUSPECT
+   36   10.46             Crossing      4.0  SUSPECT
+   86    8.39                  SHO     64.0  -
+   40    8.21          Positioning      4.0  -
+   83    7.27         Sprint Speed     42.0  -
+   11    6.25        Short Passing     44.0  -
+   76    5.87                  PHY     64.0  -
+Flagged 10 of 100 reports.
+{"suspects": [1, 27, 4, 7, 94, 74, 49, 61, 73, 36]}
