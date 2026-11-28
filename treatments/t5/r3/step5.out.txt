@@ -1,0 +1,32 @@
+players: 1000   OVR mean 66.4 sd 7.0
+low-rated = OVR <= 62 (bottom 25%): n=266, mean OVR 58.0
+the rest  = OVR >  62           : n=734, mean OVR 69.5
+
+stat                      low     rest  cohen d  cliffs  verdict
+Reactions                52.4     66.1     1.97    0.87  LOW GROUP WORSE
+Composure                47.0     62.0     1.42    0.72  LOW GROUP WORSE
+Jumping                  56.4     69.9     1.26    0.62  LOW GROUP WORSE
+PHY                      57.8     68.4     1.24    0.63  LOW GROUP WORSE
+PAS                      51.0     61.4     1.22    0.64  LOW GROUP WORSE
+DRI                      56.3     66.1     1.20    0.67  LOW GROUP WORSE
+Shot Power               48.7     61.4     1.08    0.58  LOW GROUP WORSE
+Short Passing            49.5     63.0     0.98    0.62  LOW GROUP WORSE
+Long Passing             44.5     57.6     0.96    0.54  LOW GROUP WORSE
+Stamina                  52.6     66.9     0.92    0.56  LOW GROUP WORSE
+Vision                   45.8     57.5     0.92    0.53  LOW GROUP WORSE
+Ball Control             47.9     62.4     0.88    0.64  LOW GROUP WORSE
+  ... 42 stats in all (sorted by gap, biggest first)
+
+Cross-check: a regression tree on OVR+ says the lowest-rated
+leaf (n=122, mean OVR 55.4) is reached by:
+   Reactions <= 63
+   Reactions <= 56
+   DRI <= 60
+   DEF <= 56
+
+Answer: low-rated players are low-rated mainly because they fall
+furthest behind the rest on these stats (worst first):
+  1. Reactions
+  2. Composure
+  3. Jumping
+{"stats": ["Reactions", "Composure", "Jumping"]}
