@@ -1,0 +1,44 @@
+reference players: 1000   mean OVR 66.4   mean Age 25.6
+rule: flag if d2h in best 10% of pool so far, or age<=23 and zAge>=1.5
+
+  row   OVR   Age    d2h    cut   zAge    pool  decision
+    0    61    23  0.591  0.328  -0.66    1000  pass
+    1    71    27  0.476  0.328   0.34    1001  pass
+    2    60    34  0.895  0.328  -1.45    1002  pass
+    3    54    33  0.947  0.328  -2.69    1003  pass
+    4    63    20  0.499  0.327   0.47    1004  pass
+    5    64    18  0.456  0.327   1.00    1005  pass
+    6    67    27  0.551  0.328  -0.30    1006  pass
+    7    66    29  0.664  0.328  -0.39    1007  pass
+    8    49    20  0.702  0.327  -1.85    1008  pass
+    9    68    26  0.474  0.328  -0.11    1009  pass
+   15    75    23  0.209  0.327   1.66    1015  FLAG (top d2h+beats age peers)
+   18    70    23  0.284  0.328   0.80    1018  FLAG (top d2h)
+   22    68    22  0.320  0.327   0.52    1022  FLAG (top d2h)
+   26    69    20  0.256  0.328   1.47    1026  FLAG (top d2h)
+   36    69    23  0.312  0.328   0.63    1036  FLAG (top d2h)
+   45    71    22  0.226  0.327   0.98    1045  FLAG (top d2h)
+   47    74    21  0.144  0.327   1.91    1047  FLAG (top d2h+beats age peers)
+   56    76    21  0.125  0.327   2.17    1056  FLAG (top d2h+beats age peers)
+   61    72    24  0.288  0.326   0.70    1061  FLAG (top d2h)
+   64    75    25  0.321  0.325   1.26    1064  FLAG (top d2h)
+   65    72    22  0.205  0.322   1.12    1065  FLAG (top d2h)
+   75    74    23  0.216  0.321   1.48    1075  FLAG (top d2h)
+   85    75    22  0.165  0.322   1.57    1085  FLAG (top d2h+beats age peers)
+   89    77    24  0.253  0.323   1.47    1089  FLAG (top d2h)
+   96    68    22  0.322  0.322   0.47    1096  FLAG (top d2h)
+   99    72    24  0.287  0.322   0.68    1099  FLAG (top d2h)
+  108    74    24  0.267  0.321   0.98    1108  FLAG (top d2h)
+  112    76    24  0.257  0.321   1.28    1112  FLAG (top d2h)
+  117    72    24  0.288  0.322   0.65    1117  FLAG (top d2h)
+  123    68    20  0.298  0.322   1.30    1123  FLAG (top d2h)
+  126    70    22  0.255  0.322   0.78    1126  FLAG (top d2h)
+  135    80    22  0.148  0.322   2.33    1135  FLAG (top d2h+beats age peers)
+  151    78    25  0.315  0.323   1.77    1151  FLAG (top d2h)
+  167    70    21  0.237  0.324   1.23    1167  FLAG (top d2h)
+  195    71    24  0.306  0.323   0.50    1195  FLAG (top d2h)
+  197    71    24  0.306  0.323   0.50    1197  FLAG (top d2h)
+
+reports read: 200   flagged: 26 (13.0%)
+(rows not flagged are shown only for the first 10 reports)
+{"flagged": [15, 18, 22, 26, 36, 45, 47, 56, 61, 64, 65, 75, 85, 89, 96, 99, 108, 112, 117, 123, 126, 135, 151, 167, 195, 197]}
