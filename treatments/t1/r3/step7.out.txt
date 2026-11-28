@@ -1,0 +1,24 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv (1000 with age and OVR)
+
+Best trade-offs between rating and youth (youngest first):
+Nobody in the data is both at least as young and at least as good as
+these players while being strictly better on one of the two.
+
+  row  age  OVR  +OVR vs prev  PAC  SHO  PAS  DRI  DEF  PHY
+  128   17   69                 75   62   67   72   48   63
+  971   18   70       +1 / 1y   81   71   56   69   26   61
+  432   19   74       +4 / 1y   86   66   69   78   41   58
+  795   19   74                 67   52   66   69   70   67
+  311   20   75       +1 / 1y   71   74   54   70   25   73
+  588   21   77       +2 / 1y   78   70   76   76   26   51
+  294   22   82       +5 / 1y   80   77   82   84   53   56
+  231   24   85       +3 / 2y   85   84   73   86   39   74
+  724   24   85                 73   69   79   78   82   82
+   96   26   88       +3 / 2y   78   82   83   87   85   77
+  417   32   89       +1 / 6y   86   85   89   91   47   86
+
+Players on the trade-off list: 11 of 1000
+Youngest end: age 17 with OVR 69; best-rated end: OVR 89 at age 32.
+Check (no front player is beaten by anyone): passed
+'+OVR vs prev' = extra rating gained by accepting an older player.
+{"front": [128, 971, 432, 795, 311, 588, 294, 231, 724, 96, 417]}
