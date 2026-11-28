@@ -1,0 +1,28 @@
+Loaded 1000 reference players from ..\..\..\data\fifa1000.csv
+Loaded 100 reports to check from ..\..\..\data\suspect_reports.csv
+
+Normal spread learned for 44 columns (median spread 2.10 points)
+Suspect bar: worst-column z >= 14.15 (99.5th percentile of known players' worst z)
+
+Most unusual reports:
+rank   row   score suspect?  reason
+   1    27  651.50      yes  Sprint Speed = 690 (must be 1-99)
+   2     7  531.57      yes  Composure = 580 (must be 1-99)
+   3    49  206.33      yes  DRI = -59, expected about 59 from his other stats
+   4     4  109.10      yes  Age- = 104 (impossible age)
+   5     1   60.04      yes  Age- = 4 (impossible age)
+   6    73   52.14      yes  Skill moves = -1 (must be 1-5)
+   7    61   33.99      yes  Finishing = 47, expected about 9 from his other stats
+   8    86   14.02       no  SHO = 64, expected about 57 from his other stats
+   9    83   13.48       no  PHY = 64, expected about 76 from his other stats
+  10    76   12.65       no  PHY = 64, expected about 76 from his other stats
+  11    94   12.45       no  OVR+ = 99, expected about 73 from his other stats
+  12    11   10.94       no  GK Kicking = 68, expected about 63 from his other stats
+  13    40    9.96       no  Positioning = 4, expected about 49 from his other stats
+  14    36    9.66       no  Crossing = 4, expected about 43 from his other stats
+  15    74    9.19       no  OVR+ = 99, expected about 80 from his other stats
+
+Reports above the bar: 7 of 100
+Answer: row 27 looks most like a data entry error: Sprint Speed = 690 (must be 1-99).
+
+{"suspects": [27, 7, 49, 4, 1, 73, 61]}
