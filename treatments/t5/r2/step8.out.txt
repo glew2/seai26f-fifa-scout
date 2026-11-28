@@ -1,0 +1,19 @@
+players: 1000   OVR mean 66.4 sd 7.0   Age mean 25.6 sd 4.6
+method: local ridge model of OVR+ over 150 nearest players; try +0.5 sd
+        on each stat (capped at the best value seen); pick the biggest gain.
+
+  row  OVR  Age  model  work on                 now     to   +OVR  runner-up              +OVR
+    8   59   20   61.9  Ball Control             59     68   0.83  DRI                    0.71
+  263   60   19   60.7  Standing Tackle          60     71   0.78  DEF                    0.75
+  311   75   20   73.1  SHO                      74     81   0.59  Finishing              0.57
+  398   59   20   62.4  Standing Tackle          59     70   0.71  Reactions              0.64
+  433   63   20   63.4  Positioning              61     71   0.68  DRI                    0.64
+  443   54   20   53.7  DEF                      56     64   0.79  Standing Tackle        0.74
+  466   68   20   66.9  Short Passing            69     77   0.70  DRI                    0.69
+  477   65   20   66.9  Reactions                65     70   0.75  Crossing               0.67
+  501   55   18   57.1  DEF                      56     64   0.80  Standing Tackle        0.74
+  899   58   20   58.0  DRI                      64     69   0.68  Ball Control           0.60
+
+Note: model = local model's OVR+ for the player as he is now;
+      +OVR = predicted rating gain from the suggested improvement.
+{"advice": {"8": "Ball Control", "263": "Standing Tackle", "311": "SHO", "398": "Standing Tackle", "433": "Positioning", "443": "DEF", "466": "Short Passing", "477": "Reactions", "501": "DEF", "899": "DRI"}}
