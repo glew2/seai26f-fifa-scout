@@ -1,0 +1,12 @@
+  row  OVR  Age  guess  work on                from   gain
+    8   59   20   62.8  Reactions                62   6.96
+  263   60   19   61.3  Def Awareness            60   5.73
+  311   75   20   75.3  Reactions                75  13.00
+  398   59   20   60.6  Heading Accuracy         59   6.41
+  433   63   20   62.8  Reactions                62   6.96
+  443   54   20   53.7  DEF                      56   5.33
+  466   68   20   69.0  Reactions                69   8.80
+  477   65   20   65.5  Reactions                65   7.58
+  501   55   18   55.7  Reactions                55   8.33
+  899   58   20   57.0  Positioning              47   9.33
+{"advice": {"8": "Reactions", "263": "Def Awareness", "311": "Reactions", "398": "Heading Accuracy", "433": "Reactions", "443": "DEF", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Positioning"}}
