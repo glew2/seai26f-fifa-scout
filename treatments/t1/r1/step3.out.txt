@@ -1,0 +1,26 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+
+All players:
+skill moves  players  mean OVR  median
+          1      126     64.65    65.0
+          2      470     64.59    65.0
+          3      341     68.29    68.0
+          4       62     73.48    73.0
+          5        1     86.00    86.0
+
+Outfield players only (874; 126 goalkeepers removed):
+skill moves  players  mean OVR  median
+          2      470     64.59    65.0
+          3      341     68.29    68.0
+          4       62     73.48    73.0
+          5        1     86.00    86.0
+
+Spearman rank correlation, Skill moves vs OVR+ (permutation test, 2000 shuffles):
+  all players : rho = +0.305, p = 0.0005
+  outfield    : rho = +0.346, p = 0.0005
+  outfield, controlling for age: partial rho = +0.323
+
+Answer: YES - players with more skill moves tend to have higher ratings, even after removing goalkeepers and accounting for age.
+Note: this is an association, not proof that tricks cause a higher rating.
+
+{"verdict": "yes"}
