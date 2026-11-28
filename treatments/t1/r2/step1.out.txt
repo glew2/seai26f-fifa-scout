@@ -1,0 +1,19 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Young = age <= 23: 360 players
+Expected OVR by age (fitted): 17:56.4, 20:61.4, 23:65.3, 26:68.0, 29:69.6, 32:70.1, 35:69.4
+Residual spread (sd): 6.12 OVR points
+
+Unusually good young players (OVR far above typical for their age):
+rank   row  age  OVR  expect   +pts      z  pareto
+   1   294   22   82    64.1  +17.9   2.92  yes
+   2   926   22   81    64.1  +16.9   2.76  
+   3   753   22   80    64.1  +15.9   2.59  
+   4   219   22   79    64.1  +14.9   2.43  
+   5   588   21   77    62.8  +14.2   2.31  yes
+   6   432   19   74    59.9  +14.1   2.31  yes
+   7   795   19   74    59.9  +14.1   2.31  yes
+   8   311   20   75    61.4  +13.6   2.22  yes
+   9   728   21   76    62.8  +13.2   2.15  
+  10    14   23   78    65.3  +12.7   2.08  
+
+{"picks": [294, 926, 753, 219, 588, 432, 795, 311, 728, 14]}
