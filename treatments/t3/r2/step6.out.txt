@@ -1,0 +1,45 @@
+Loaded 1000 players; searching over 42 stats plus age.
+Future star = age <= 23 and OVR at least 1.5 robust sd above the typical OVR for his age: 37 players (3.7% of all).
+  fold rule: Age- <= 23  AND  Ball Control >= 71  AND  Stamina >= 59  -> held-out F1 0.67
+  fold rule: Age- <= 23  AND  PAC >= 63  AND  Short Passing >= 71  -> held-out F1 0.46
+  fold rule: Age- <= 23  AND  DRI >= 71  AND  Reactions >= 56  -> held-out F1 0.80
+  fold rule: Age- <= 23  AND  PAS >= 64  AND  DRI >= 70  -> held-out F1 0.40
+  fold rule: Age- <= 23  AND  PAC >= 65  AND  Ball Control >= 72  -> held-out F1 0.86
+Cross-validated: precision 0.73, recall 0.58, F1 0.64
+Best 2-condition rule: Age- <= 23  AND  Ball Control >= 72  (F1 0.703)
+Best 3-condition rule: Age- <= 23  AND  PAS >= 64  AND  DRI >= 70  (F1 0.738)
+
+Rule of thumb (all must hold):
+  Age- <= 23
+  PAS >= 64
+  DRI >= 70
+On the data it flags 28 players; 24 are future stars (precision 0.86 vs base rate 0.04, recall 0.65, F1 0.74).
+
+Players the rule flags (row, age, OVR, star?):
+  row   14  age  23  OVR  78  STAR
+  row   18  age  18  OVR  67  STAR
+  row   41  age  22  OVR  73  STAR
+  row   69  age  23  OVR  67  -
+  row   98  age  21  OVR  75  STAR
+  row  128  age  17  OVR  69  STAR
+  row  144  age  20  OVR  73  STAR
+  row  162  age  21  OVR  71  STAR
+  row  177  age  21  OVR  73  STAR
+  row  191  age  23  OVR  72  -
+  row  249  age  22  OVR  69  -
+  row  253  age  21  OVR  73  STAR
+  row  294  age  22  OVR  82  STAR
+  row  314  age  23  OVR  75  STAR
+  row  323  age  22  OVR  73  STAR
+  row  329  age  21  OVR  70  -
+  row  386  age  22  OVR  75  STAR
+  row  404  age  23  OVR  77  STAR
+  row  432  age  19  OVR  74  STAR
+  row  588  age  21  OVR  77  STAR
+  row  600  age  19  OVR  72  STAR
+  row  698  age  20  OVR  74  STAR
+  row  728  age  21  OVR  76  STAR
+  row  753  age  22  OVR  80  STAR
+  row  838  age  20  OVR  73  STAR
+  ... and 3 more
+{"rule": [["Age-", "<=", 23], ["PAS", ">=", 64], ["DRI", ">=", 70]]}
