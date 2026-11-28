@@ -1,0 +1,9 @@
+skill moves      n  median    mean  rank
+1              126      65   64.65     3
+2              470      65   64.59     3
+3              341      68   68.29     2
+4               62      73   73.48     1
+5                1      86      86     0
+correlation(skill moves, OVR) = 0.330
+lowest vs highest skill-move group differ: true
+{"verdict": "yes"}
