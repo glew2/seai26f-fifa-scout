@@ -1,0 +1,39 @@
+Labels spent: 50
+
+Tree of OVR+ (leaf value = mean OVR+):
+    n   d2h     OVR+     Age-
+   50 65.30     65.3    24.88  
+   21 59.62    59.62    23.05  PAS <= 56
+    9 54.78    54.78    21.44  |  Reactions <= 52
+▲   4 50.75    50.75    20.25  |  |  DRI <= 53
+    5 58.00       58     22.4  |  |  DRI >  53
+   12 63.25    63.25    24.25  |  Reactions >  52
+    8 61.13    61.13    22.63  |  |  Reactions <= 62
+    3 59.33    59.33    23.67  |  |  |  PAC <= 61
+    5 62.20     62.2       22  |  |  |  PAC >  61
+    4 67.50     67.5     27.5  |  |  Reactions >  62
+   29 69.41    69.41    26.21  PAS >  56
+   24 67.75    67.75    25.88  |  Ball Control <= 73
+   20 67.05    67.05    25.65  |  |  Balance >  42
+   15 66.27    66.27     25.2  |  |  |  Composure <= 63
+    5 69.40     69.4       27  |  |  |  Composure >  63
+    4 71.25    71.25       27  |  |  Balance <= 42
+▼   5 77.40     77.4     27.8  |  Ball Control >  73
+
+rank  column                 cut   n<=  OVR<=   n>   OVR>   spread
+   1  PAS                     56    21   59.6   29   69.4     5.11
+   2  DRI                     63    22   59.9   28   69.6     5.14
+   3  Reactions               60    21   59.8   29   69.3     5.22
+   4  Composure               63    38   62.8   12   73.2     5.48
+   5  Ball Control            62    24   61.0   26   69.2     5.73
+   6  Short Passing           73    44   63.8    6   76.0     5.84
+   7  Vision                  68    44   63.8    6   76.0     5.84
+   8  Positioning             71    45   64.0    5   77.0     5.84
+   9  Dribbling               72    44   63.9    6   75.5     6.00
+  10  Curve                   50    25   61.6   25   69.0     6.00
+C:\Program Files (x86)\Lua\5.1\lua.EXE: ...wi/development/CSC491/fifa-scout/lib/ezr/ezr-lib.lua:127: attempt to call field '?' (a string value)
+stack traceback:
+	...wi/development/CSC491/fifa-scout/lib/ezr/ezr-lib.lua:127: in function 'f'
+	...wi/development/CSC491/fifa-scout/lib/ezr/ezr-lib.lua:135: in function 'map'
+	step5.lua:51: in main chunk
+	[C]: ?
