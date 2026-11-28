@@ -1,0 +1,6 @@
+C:\Program Files (x86)\Lua\5.1\lua.EXE: ...wi/development/CSC491/fifa-scout/lib/ezr/ezr-lib.lua:127: attempt to call field '?' (a string value)
+stack traceback:
+	...wi/development/CSC491/fifa-scout/lib/ezr/ezr-lib.lua:127: in function 'f'
+	...wi/development/CSC491/fifa-scout/lib/ezr/ezr-lib.lua:135: in function 'map'
+	step1.lua:28: in main chunk
+	[C]: ?
