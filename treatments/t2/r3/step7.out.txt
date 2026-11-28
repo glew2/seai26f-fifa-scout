@@ -1,0 +1,16 @@
+Loaded 1000 players.
+Best trade-offs (no one is both better-rated and younger):
+  row  age  OVR  surplus
+  128   17   69     +8.2
+  971   18   70     +8.5
+  432   19   74    +11.9
+  795   19   74    +11.9
+  311   20   75    +12.2
+  588   21   77    +13.6
+  294   22   82    +17.9
+  231   24   85    +19.6
+  724   24   85    +19.6
+   96   26   88    +21.3
+  417   32   89    +18.4
+11 players on the trade-off front: to get a higher rating you must accept an older player.
+{"front": [128, 971, 432, 795, 311, 588, 294, 231, 724, 96, 417]}
