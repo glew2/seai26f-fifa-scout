@@ -1,0 +1,9 @@
+Loaded 1000 players; compared our 10 picks with 10000 random sets of 10.
+                avg OVR  avg age
+     our picks    78.30    21.90
+ random (mean)    66.42    25.61
+Our picks have higher average OVR than 100.0% of random sets.
+Our picks are younger on average than 99.7% of random sets.
+Our picks are better on both counts than 99.8% of random sets.
+Answer: Yes, our method clearly beats picking at random.
+{"verdict": "yes", "picks": [294, 926, 753, 219, 588, 14, 763, 728, 404, 311]}
