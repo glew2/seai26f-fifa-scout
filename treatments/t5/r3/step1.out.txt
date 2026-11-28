@@ -1,0 +1,19 @@
+players: 1000
+OVR  mean 66.4  sd 7.0
+Age  mean 25.6  sd 4.6
+
+rank    row   OVR   Age   OVR(z)      d2h
+   1    311    75    20     1.23    0.110
+   2    432    74    19     1.08    0.111
+   3    795    74    19     1.08    0.111
+   4    588    77    21     1.51    0.119
+   5    698    74    20     1.08    0.124
+   6    743    74    20     1.08    0.124
+   7    728    76    21     1.37    0.125
+   8     98    75    21     1.23    0.133
+   9    144    73    20     0.94    0.142
+  10    838    73    20     0.94    0.142
+
+These players combine ratings well above the pool mean with
+ages well below it: the strongest (OVR, youth) trade-offs.
+{"picks": [311, 432, 795, 588, 698, 743, 728, 98, 144, 838]}
