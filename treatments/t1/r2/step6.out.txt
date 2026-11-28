@@ -1,0 +1,19 @@
+Labelled 50 players (budget 50).
+OVR model: kernel=mix lambda=0.01 LOO RMSE=1.33
+Age model: kernel=lin lambda=30.0 LOO RMSE=3.57
+'Future star' = top 10% by z(OVR) - z(Age): 100 players.
+Searched 811 conditions, 155901 pairs, 21158 triples.
+
+Best rules by size (F1 vs star set):
+  1 condition : F1=0.548  PAC >= 80
+  2 conditions: F1=0.595  PAC >= 76 AND Dribbling >= 69
+  3 conditions: F1=0.609  Acceleration >= 76 AND Dribbling >= 69 AND Skill moves >= 3
+
+Rule of thumb: a player is a future-star prospect if ALL of:
+  - Acceleration >= 76
+  - Dribbling >= 69
+  - Skill moves >= 3
+Flags 97 of 1000 players; precision 0.62, recall 0.60, F1 0.609.
+Among labelled players: rule flags 6, 6 are stars; their true mean OVR 80.7, mean age 26.0 (all labelled: OVR 67.7, age 26.7).
+Mean true star score of flagged labelled players: +1.47 (labelled average 0).
+{"rule": [["Acceleration", ">=", 76], ["Dribbling", ">=", 69], ["Skill moves", ">=", 3]]}
