@@ -1,0 +1,7 @@
+Labelled 50 players (budget 50). Best trade-offs: 4 players where nobody is both better and younger.
+  row   OVR   Age
+  588    77    21
+  294    82    22
+  231    85    24
+   96    88    26
+{"front": [588, 294, 231, 96]}
