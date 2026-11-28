@@ -1,0 +1,17 @@
+Labelled 50 players (budget 50).
+Skill-move levels in the full file (count) and sample results:
+stars   pop   n  mean OVR   min   max
+    1   126  13     62.92    50    75
+    2   470  12     64.33    60    72
+    3   341  12     67.67    59    77
+    4    62  12     73.83    60    88
+    5     1   1     86.00    86    86
+
+Pearson r (skill moves vs OVR):   +0.586
+Spearman rho:                     +0.523
+OLS slope: +3.94 OVR per extra star  (bootstrap 95% CI +2.34 .. +5.52)
+Population-weighted slope:        +3.33 OVR per star
+One-sided permutation p-value:    0.0000
+Slope controlling for stat-quality heuristic: -0.72 OVR per star
+Answer: YES - players with more skill moves have significantly higher ratings (about +3.9 OVR per extra star in this sample).
+{"verdict": "yes"}
