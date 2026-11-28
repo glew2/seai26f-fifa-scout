@@ -1,0 +1,29 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Goalkeepers detected: 183, outfield players: 817
+
+All players: OVR by skill moves
+stars  players  mean OVR  median
+    1      126     64.65    65.0
+    2      470     64.59    65.0
+    3      341     68.29    68.0
+    4       62     73.48    73.0
+    5        1     86.00    86.0
+
+Outfield players only: OVR by skill moves
+stars  players  mean OVR  median
+    2      413     65.21    65.0
+    3      341     68.29    68.0
+    4       62     73.48    73.0
+    5        1     86.00    86.0
+
+Spearman rank correlation of skill moves vs OVR (one-sided permutation test, 5000 shuffles):
+                   check     n     rho   p-value  passes
+             all players  1000   0.305    0.0002     yes
+           outfield only   817   0.314    0.0002     yes
+       age-adjusted, all  1000   0.329    0.0002     yes
+  age-adjusted, outfield   817   0.298    0.0002     yes
+
+Outfield players: each extra skill-move star goes with about +3.74 OVR points on average.
+Answer: Yes. Players with more skill moves have higher ratings, and this holds even without goalkeepers and after allowing for age.
+
+{"verdict": "yes"}
