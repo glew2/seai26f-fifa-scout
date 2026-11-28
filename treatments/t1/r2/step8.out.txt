@@ -1,0 +1,19 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Trainable stats considered: 34 (excluded: Age-, DEF, DRI, OVR+, PAC, PAS, PHY, SHO, Skill moves, Weak foot)
+Local ridge model: 150 most similar players, lambda=5; gain = slope x min(+10, 99 - current)
+
+ row  age  OVR  work on               now   +OVR  runner-up (+OVR)                stable?
+   8   20   59  Reactions              62  +2.04  Ball Control         (+1.06)   2/2 alt K agree
+ 263   19   60  Reactions              55  +1.54  Standing Tackle      (+0.92)   2/2 alt K agree
+ 311   20   75  Reactions              75  +1.39  Ball Control         (+1.06)   2/2 alt K agree
+ 398   20   59  Reactions              61  +1.68  Ball Control         (+0.93)   2/2 alt K agree
+ 433   20   63  Ball Control           68  +1.33  Reactions            (+1.13)   2/2 alt K agree
+ 443   20   54  GK Handling            64  +3.26  Reactions            (+2.66)   2/2 alt K agree
+ 466   20   68  Reactions              69  +1.69  Short Passing        (+1.31)   2/2 alt K agree
+ 477   20   65  Reactions              65  +2.08  Ball Control         (+1.02)   2/2 alt K agree
+ 501   18   55  Reactions              55  +1.50  Standing Tackle      (+0.97)   2/2 alt K agree
+ 899   20   58  Reactions              41  +1.22  Ball Control         (+1.19)   1/2 alt K agree
+
+(+OVR = expected rating gain if this one stat improves by up to 10 points, judged from similar players.
+ An estimate from the data, not a promise: training also depends on the player.)
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Ball Control", "443": "GK Handling", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
