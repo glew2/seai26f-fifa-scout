@@ -1,0 +1,13 @@
+OVR+ model from step 2 (5-fold CV MAE 1.02). Each stat raised by +5 (+1 for Weak foot/Skill moves), capped at the data max.
+  row  age  OVR  model  best stat             gain  runner-up
+    8   20   59   59.9  DRI                  +2.35  Reactions (+1.45)
+  263   19   60   59.0  Reactions            +1.17  Crossing (+0.89)
+  311   20   75   74.7  Reactions            +2.55  DRI (+0.59)
+  398   20   59   60.1  Reactions            +1.36  DRI (+1.27)
+  433   20   63   63.2  DRI                  +1.22  Reactions (+0.89)
+  443   20   54   53.9  DEF                  +1.52  Reactions (+1.21)
+  466   20   68   67.8  Reactions            +2.11  DRI (+1.41)
+  477   20   65   65.7  DRI                  +1.59  Reactions (+1.14)
+  501   18   55   55.1  Reactions            +2.40  DEF (+1.52)
+  899   20   58   57.9  DRI                  +1.51  PAC (+0.50)
+{"advice": {"8": "DRI", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "DRI", "443": "DEF", "466": "Reactions", "477": "DRI", "501": "Reactions", "899": "DRI"}}
