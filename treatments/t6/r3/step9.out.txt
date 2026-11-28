@@ -1,0 +1,18 @@
+row     score  worst stat                 value  expected
+27     149.24  Sprint Speed                 690      72.6 *
+7      133.59  Composure                    580      56.2 *
+49      56.18  DRI                          -59      55.6 *
+75      37.41  GK Positioning                62      56.8 *
+61      30.19  GK Handling                   61      56.2 *
+4       27.14  Age-                         104      27.6 
+83      24.46  GK Positioning                64      67.4 
+11      20.69  GK Reflexes                   71      74.6 
+76      19.54  GK Reflexes                   66      62.6 
+73      17.58  GK Diving                     52      55.2 
+94      16.92  OVR+                          99      69.4 
+81      15.46  GK Kicking                    52        55 
+86      15.46  GK Kicking                    68        65 
+59      14.29  GK Diving                     61      58.4 
+74      10.98  OVR+                          99      79.8 
+100 reports read; cutoff (99th pct of normal players) 27.84; 5 flagged
+{"suspects": [27, 7, 49, 75, 61]}
