@@ -1,0 +1,14 @@
+Loaded 1000 players. Model: ridge OVR+ from 43 stats.
+Each stat raised by 10% of its range (capped at max); best gain shown.
+  row  age  OVR stat                      now   gain
+    8   20   59 Reactions                62.0  +1.64
+  263   19   60 Reactions                55.0  +1.64
+  311   20   75 Reactions                75.0  +1.64
+  398   20   59 Reactions                61.0  +1.64
+  433   20   63 Reactions                62.0  +1.64
+  443   20   54 Reactions                45.0  +1.64
+  466   20   68 Reactions                69.0  +1.64
+  477   20   65 Reactions                65.0  +1.64
+  501   18   55 Reactions                55.0  +1.64
+  899   20   58 Reactions                41.0  +1.64
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
