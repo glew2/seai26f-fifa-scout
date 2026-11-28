@@ -1,0 +1,32 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Future star = age <= 23 and OVR at least 1 std above players of the same age: 49 players
+
+Check: rule found on even rows only:
+  Age- <= 23 AND DRI >= 71 AND DEF >= 25
+  even rows (fit) : F1 0.85, precision 92%, recall 79%
+  odd rows (new)  : F1 0.50, precision 73%, recall 38%
+
+Rule of thumb (all conditions must hold):
+  Age- <= 23
+  Ball Control >= 68
+  PAC >= 66
+
+On all 1000 players: flags 64, of which 43 are future stars
+  precision 67% (flagged players who are stars), recall 88% (stars caught of 49), F1 0.76
+
+Example flagged players:
+  row   age   OVR  star
+    6    22    71   yes
+   14    23    78   yes
+   16    22    68      
+   18    18    67   yes
+   38    19    66   yes
+   41    22    73   yes
+   65    20    69   yes
+   69    23    67      
+   84    21    70   yes
+   89    21    66      
+
+This is a quick screening rule, not a guarantee of a star.
+
+{"rule": [["Age-", "<=", 23], ["Ball Control", ">=", 68], ["PAC", ">=", 66]]}
