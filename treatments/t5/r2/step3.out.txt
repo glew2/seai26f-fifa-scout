@@ -1,0 +1,16 @@
+players: 1000   OVR mean 66.4 sd 7.0
+
+skill moves     n  median    mean     sd  rank
+          1   126    65.0    64.7    7.3     3
+          2   470    65.0    64.6    6.5     3
+          3   341    68.0    68.3    6.0     2
+          4    62    73.0    73.5    7.3     1
+          5     1    86.0    86.0    0.0     0
+(rank 0 = best; groups sharing a rank are statistically the same)
+
+Spearman rho (skill moves vs OVR+): 0.305
+lowest group (1 stars) median OVR 65.0 vs highest (5 stars) 86.0
+statistically different (cohen+cliffs+ks): true
+
+Answer: yes - more skill moves goes with higher overall ratings.
+{"verdict": "yes"}
