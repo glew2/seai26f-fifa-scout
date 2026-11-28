@@ -1,0 +1,15 @@
+Loaded 1000 players. OVR model: gboost (5-fold CV MAE 1.02).
+Each stat tried at +5 points (+1 star for weak foot/skill moves).
+
+  Row  Age  OVR  Pred               Work on   Now    To   Gain
+    8   20   59  59.9             Reactions    62    67  +1.39
+  263   19   60  58.9             Reactions    55    60  +1.24
+  311   20   75  74.7             Reactions    75    80  +2.35
+  398   20   59  60.1             Reactions    61    66  +1.42
+  433   20   63  63.1             Reactions    62    67  +0.98
+  443   20   54  54.1             Reactions    45    50  +0.86
+  466   20   68  67.8             Reactions    69    74  +1.82
+  477   20   65  65.5             Reactions    65    70  +1.34
+  501   18   55  55.1             Reactions    55    60  +2.22
+  899   20   58  57.9          Ball Control    63    68  +0.34
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Ball Control"}}
