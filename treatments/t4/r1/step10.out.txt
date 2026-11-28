@@ -1,0 +1,9 @@
+Players: 1000; young pool (age <= 22): 281
+Our 10 picks (step 1): [294, 926, 753, 219, 588, 432, 795, 311, 728, 128]
+  mean OVR 76.70, mean age 20.5
+Random 10 young players (10000 draws):
+  mean OVR 61.58 (95% of draws between 57.80 and 65.70)
+  best random draw: 70.80
+Share of random draws as good as ours (p-value): 0.0001
+Answer: Yes - our picks are clearly better than random young players.
+{"verdict": "yes", "picks": [294, 926, 753, 219, 588, 432, 795, 311, 728, 128]}
