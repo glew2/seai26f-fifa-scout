@@ -1,0 +1,19 @@
+Loaded 1000 players. Low-rated = OVR+ <= 62 (bottom 25%, 266 players).
+Mean OVR: low-rated 58.0, all players 66.4.
+Ridge model fit R^2 on all players: 0.911
+
+Stats pulling low-rated players' OVR down the most (vs. average player):
+                Stat  OVR pts  Low mean  All mean
+           Reactions    -2.76      52.4      62.4
+                 DRI    -1.41      56.3      63.5
+                 PAS    -1.24      51.0      58.6
+        Ball Control    -0.97      47.9      58.5
+    Heading Accuracy    -0.70      43.0      52.2
+           Composure    -0.65      47.0      58.0
+                 PHY    -0.64      57.8      65.5
+       Short Passing    -0.61      49.5      59.4
+                 SHO    -0.37      46.8      54.5
+         Skill moves    -0.34       2.0       2.3
+
+Most to blame: Reactions, DRI, PAS.
+{"stats": ["Reactions", "DRI", "PAS"]}
