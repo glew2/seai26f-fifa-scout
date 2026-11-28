@@ -1,0 +1,10 @@
+ skill     n meanOVR  medOVR  rank
+   sm1   126    64.7      65     3
+   sm2   470    64.6      65     3
+   sm3   341    68.3      68     2
+   sm4    62    73.5      73     1
+   sm5     1    86.0      86     0
+Skill moves <=2: n=596 mean OVR 64.6
+Skill moves >=4: n=63 mean OVR 73.7
+cohen 1.35  cliffs 0.63  ks 3.65  statistically same? false
+{"verdict": "yes"}
