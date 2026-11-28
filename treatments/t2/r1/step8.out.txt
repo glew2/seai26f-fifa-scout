@@ -1,0 +1,13 @@
+Loaded 1000 players; goal = 90th percentile of each stat.
+  row  age  OVR  model              work on    now   goal OVR gain
+    8   20   59   62.0                  PAS   50.0   71.0    +3.82
+  263   19   60   60.5            Reactions   55.0   74.0    +5.18
+  311   20   75   73.5                  PAS   54.0   71.0    +3.10
+  398   20   59   63.2            Reactions   61.0   74.0    +3.55
+  433   20   63   61.1     Heading Accuracy   32.0   72.0    +3.59
+  443   20   54   50.4                  DRI   36.0   75.0    +9.25
+  466   20   68   67.0                  PAS   60.0   71.0    +2.00
+  477   20   65   67.7            Reactions   65.0   74.0    +2.45
+  501   18   55   57.0                  DRI   44.0   75.0    +7.35
+  899   20   58   57.3            Reactions   41.0   74.0    +9.00
+{"advice": {"8": "PAS", "263": "Reactions", "311": "PAS", "398": "Reactions", "433": "Heading Accuracy", "443": "DRI", "466": "PAS", "477": "Reactions", "501": "DRI", "899": "Reactions"}}
