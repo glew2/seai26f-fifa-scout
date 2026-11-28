@@ -30,4 +30,4 @@ Twenty asks, in the scout's words, each tagged with the skill it demos.
 | 19 | Does our scouting method beat just picking players at random? | race |
 | 20 | Does our scouting method beat the off-the-shelf prediction tools other clubs use? | race |
 
-Status: awaiting lecturer approval.
+Status: sent to the lecturer (Nov 24); his reply: "20 looks excessive. 10?" We list all 20 and build 10, one per skill (asks 1, 3, 6, 7, 9, 12, 14, 16, 17, 19). If the lecturer wants all 20 built, the other 10 can be added as steps 11 to 20. See the README.

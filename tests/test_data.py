@@ -14,6 +14,19 @@ def test_data():
   for r in body:
     [float(x) for x in r]  # every cell is a number
 
+def test_new_reports():
+  "The three files of new players: right sizes, OVR+ hidden in guess_reports, 10 planted."
+  import json
+  d = DATA.parent
+  for name, n in (("guess_reports.csv", 200), ("stream_reports.csv", 200), ("suspect_reports.csv", 100)):
+    rows = list(csv.reader(open(d / name)))
+    assert len(rows) == n + 1, f"{name}: expected {n} rows"
+  guess = list(csv.DictReader(open(d / "guess_reports.csv")))
+  assert all(r["OVR+"] == "?" for r in guess), "OVR+ must be hidden"
+  planted = json.loads((d.parent / "scripts" / "planted.json").read_text())
+  assert len(planted) == 10
+
 if __name__ == "__main__":
   test_data()
+  test_new_reports()
   print("failures: 0")
