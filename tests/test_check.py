@@ -18,6 +18,8 @@ def test_check():
   assert score(T, step_of(14), {"front": sorted(T.front)})["recall"] == 1
   assert score(T, step_of(17), {"suspects": sorted(T.planted)})["caught"] == 10
   assert score(T, step_of(19), {"verdict": "yes", "picks": T.top10})["verdict_ok"] == 1
+  assert score(T, step_of(1), {"picks": T.top10})["wins"] > 95
+  assert max(T.rand_means) < 95, "random labelling should not look perfect"
   assert len(STEPS) == 10
 
 if __name__ == "__main__":

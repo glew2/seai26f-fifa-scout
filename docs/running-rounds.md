@@ -66,8 +66,8 @@ throwaway folder (nothing is committed):
 python scripts/run_ladder.py --scratch ../scout-test --rounds 99 --treatments t2 --steps 2
 ```
 
-You should see two steps with `runs: yes, answer: yes` and about **1,500 to
-3,000 tokens in**, and **no line starting with `WARNING`**. If you see a
+You should see two steps with `runs: yes, answer: yes`, up to 50 labels, about
+**1,700 to 4,000 tokens in**, and **no line starting with `WARNING`**. If you see a
 WARNING, or tens of thousands of input tokens, stop and tell teammate 1 before
 running real rounds. Then delete `../scout-test`.
 
@@ -82,7 +82,7 @@ That is the whole job. The script:
 - runs each step with a fresh, memoryless `claude -p` call (model: Sonnet),
 - saves code and output to `treatments/<t>/r<round>/`,
 - logs one row per step to `results/runs/<t>-r<round>.csv`,
-- makes one git commit per step and tags it `exp-<t>-r<round>-step<k>`,
+- makes one git commit per step and tags it `v2-<t>-r<round>-step<k>`,
 - if a Pro usage limit is hit, logs it to `results/limits.csv`, waits 10
   minutes, and retries the same step, so it pauses by itself.
 
@@ -122,11 +122,12 @@ Then send teammate 1 the `--summary` table and `results/limits.csv` (if it exist
   because you did not like its result. Bad results are results.
 - Run `scripts/make_data.py` (it is only for rebuilding data that is already
   committed).
+- Touch `v1/` or `pilot/` (earlier tries, kept for the record).
 
 ## What gets logged (for the report)
 
 Per step, in `results/runs/*.csv`: new lines of code, running total, whether
 it ran, whether it printed a usable answer, output lines, how many earlier
 steps it imports, input/output tokens, the CLI's cost estimate, LLM seconds,
-run seconds, exact model, place in the shuffled order, who ran it, and when.
+run seconds, labels bought (at most 50), exact model, place in the shuffled order, who ran it, and when.
 `scripts/check.py` scores every saved answer afterwards, at no LLM cost.

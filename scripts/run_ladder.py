@@ -1,4 +1,4 @@
-"""Climb the 10-step ladder with an LLM: treatments t1 to t6.
+"""Climb the 10-step ladder with an LLM: treatments t1 to t6 (v2: goals cost labels).
 
   t1: plain Python, standard library only. Sees its earlier steps. Not told to reuse.
   t2: same as t1, plus one instruction: reuse the earlier steps as much as you can.
@@ -9,6 +9,12 @@
 
 Steps: the 10 asks in scripts/scout.py (one per skill). Each step must end by
 printing its answer as one JSON line, which scripts/check.py scores.
+
+Goals cost labels (v2). The code reads data/scout1000.csv, where OVR+ and Age-
+are "?". It may buy at most 50 players' goals per program run through the label
+oracle (lib/oracle: label(i) in Python and Lua, plus oracle.model for ezr's own
+TBL:label hook). Labels used are logged per step. (v1, where goals were free,
+is kept in v1/.)
 
 Rounds: round r runs run r of every treatment, in an order shuffled by r.
 So if a usage limit stops us early, every treatment has the same N.
@@ -23,27 +29,31 @@ For each treatment, run and step:
      can run different rounds and merge without conflicts).
   4. git commit and tag exp-<t>-r<r>-step<k>.
 If Claude says a usage limit was hit, the wait is logged to results/limits.csv
-and the same step is retried every 10 minutes.
+and the same step is retried every 10 minutes. Other failed calls (for example
+the claude program missing while it updates) go to results/errors.csv and are
+retried 5 times, 2 minutes apart, before that run is skipped.
 
 Usage:
   python scripts/run_ladder.py --rounds 1-3                 # rounds 1 to 3, t1 to t6
   python scripts/run_ladder.py --rounds 1 --treatments t5   # one run of t5
+  python scripts/run_ladder.py --rounds 1-3 --stop-at 04:00   # no new call after 4 am
   python scripts/run_ladder.py --summary
 
 Safe to stop and rerun: finished steps are skipped.
 """
 import argparse, csv, datetime, json, os, pathlib, random, re, shutil, subprocess, sys, tempfile, time
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from scout import ROOT, MAIN, GUESS, STREAM, SUSPECT, STEPS, ROWS_NOTE
+from scout import ROOT, SCOUT, GUESS, STREAM, SUSPECT, STEPS, ROWS_NOTE, ORACLE, BUDGET
 
 REQS = ROOT / "docs" / "requirements.md"
 EZR = ROOT / "lib" / "ezr"
 RUNS = ROOT / "results" / "runs"
 LIMITS = ROOT / "results" / "limits.csv"
+ERRORS = ROOT / "results" / "errors.csv"
 TREAT = ROOT / "treatments"
-TAG = "exp-{t}-r{r}-step{k}"
+TAG = "v2-{t}-r{r}-step{k}"
 FIELDS = ["treatment", "run", "step", "ask", "new_loc", "total_loc", "runs_ok", "json_ok",
-          "out_lines", "imports_earlier", "in_tokens", "out_tokens", "cost_usd",
+          "out_lines", "imports_earlier", "labels_used", "budget_hit", "in_tokens", "out_tokens", "cost_usd",
           "llm_secs", "run_secs", "model", "round_order", "who", "finished_at"]
 
 PY_SYSTEM = "You are a Python programmer. Reply with one python code block and nothing else."
@@ -81,7 +91,7 @@ def prompt(t, k, ask, run_dir):
   ext = lang
   rel = lambda p: os.path.relpath(p, run_dir).replace("\\", "/")
   step = STEPS[k - 1]
-  lines = MAIN.read_text(encoding="utf-8").splitlines()
+  lines = SCOUT.read_text(encoding="utf-8").splitlines()
   earlier = ""
   for j in range(1, k):
     f = run_dir / f"step{j}.{ext}"
@@ -92,16 +102,34 @@ def prompt(t, k, ask, run_dir):
   how = ('require and call their functions' if lang == "lua"
          else 'import and call their functions')
   library = f"\n{ezr_source()}\n" if lang == "lua" else ""
+  if lang == "lua":
+    api = ('`local oracle = require"oracle"` (already on package.path). '
+           '`oracle.label(i)` returns {["OVR+"]=74, ["Age-"]=21} for row i. '
+           '`oracle.spent()` says how many rows you have labelled. For ezr, '
+           '`tbl.model = oracle.model` makes ezr\'s own tbl:label(row) and '
+           'tbl:disty(row) buy the goals of rows whose goals are "?", counted '
+           'against the same budget.')
+  else:
+    api = ('`from oracle import label, spent, BudgetSpent` (already importable). '
+           '`label(i)` returns {"OVR+": 74.0, "Age-": 21.0} for row i. '
+           '`spent()` says how many rows you have labelled.')
   return f"""We are building tools for a youth football scout, one feature per step.
 
-Data: a CSV file at the path "{rel(MAIN)}" (relative to the working folder).
-1,000 players, all columns numeric. Header and two rows:
+Data: a CSV file at the path "{rel(SCOUT)}" (relative to the working folder).
+1,000 players, all columns numeric except the two goals. Header and two rows:
 {lines[0]}
 {lines[1]}
 {lines[2]}
 Columns ending in "+" are goals to maximize, "-" are goals to minimize:
 OVR+ is the player's overall rating (higher is better), Age- is age (younger is better).
 {ROWS_NOTE}
+
+The goals are hidden ("?") because they are expensive: every other column is free
+to read, but a player's OVR+ and Age- must be bought from a label oracle. Each run of
+your program may label at most {BUDGET} different players; asking again for the same
+player is free; a {BUDGET + 1}st different player raises an error. Only the 1,000
+players in this file can be labelled. Choose whom to label using the free columns.
+Oracle: {api}
 
 Background code: {bg}
 {library}
@@ -120,6 +148,13 @@ As the very last line of output, print the answer as one line of JSON in this fo
 Reply with only the complete contents of step{k}.{ext} in one {'lua' if lang == 'lua' else 'python'} code block."""
 
 class UsageLimit(Exception): pass
+class StopTime(Exception): pass
+
+STOP_AT = None   # a datetime; no new LLM call starts after it (--stop-at)
+
+def check_stop():
+  if STOP_AT and datetime.datetime.now() >= STOP_AT:
+    raise StopTime(f"reached --stop-at {STOP_AT:%Y-%m-%d %H:%M}")
 
 def ask_llm(text, model, lang):
   "One fresh, memoryless claude -p call. Returns (code, info dict)."
@@ -129,8 +164,9 @@ def ask_llm(text, model, lang):
          "--system-prompt", LUA_SYSTEM if lang == "lua" else PY_SYSTEM, "--model", model]
   with tempfile.TemporaryDirectory() as empty:
     t0 = time.time()
+    env = dict(os.environ, DISABLE_AUTOUPDATER="1")   # no self-update mid-experiment
     p = subprocess.run(cmd, input=text.encode("utf-8"), capture_output=True,
-                       cwd=empty, timeout=900)
+                       cwd=empty, timeout=900, env=env)
     secs = time.time() - t0
   raw = p.stdout.decode("utf-8", "replace")
   try:
@@ -160,11 +196,15 @@ def ask_llm(text, model, lang):
 def run_step(run_dir, k, lang):
   "Run the step. Returns (worked?, seconds, output text)."
   env = dict(os.environ)
+  ledger = run_dir / f"step{k}.labels"
+  ledger.unlink(missing_ok=True)
+  env["ORACLE_LEDGER"] = str(ledger)   # one shared ledger per step, even across processes
   if lang == "lua":
     cmd = [lua_exe(), f"step{k}.lua"]
-    env["LUA_PATH"] = f"{EZR.as_posix()}/?.lua;./?.lua;;"
+    env["LUA_PATH"] = f"{EZR.as_posix()}/?.lua;{ORACLE.as_posix()}/?.lua;./?.lua;;"
   else:
     cmd = [sys.executable, f"step{k}.py"]
+    env["PYTHONPATH"] = str(ORACLE) + os.pathsep + env.get("PYTHONPATH", "")
   t0 = time.time()
   try:
     p = subprocess.run(cmd, cwd=run_dir, capture_output=True, timeout=120, env=env)
@@ -228,7 +268,9 @@ def climb(t, r, order, model, steps, todo, who, use_git):
     ask = todo[STEPS[k - 1]["ask"]]
     print(f"{t} run {r} step {k} (ask {STEPS[k-1]['ask']}): {ask}", flush=True)
     text = prompt(t, k, ask, run_dir)
+    fails = 0
     while True:
+      check_stop()
       try:
         code, info = ask_llm(text, model, lang); break
       except UsageLimit as e:
@@ -238,20 +280,31 @@ def climb(t, r, order, model, steps, todo, who, use_git):
                  treatment=t, run=r, step=k, message=str(e)[:300]))
         time.sleep(600)
       except Exception as e:
-        print(f"  LLM call failed, skipping the rest of this run: {e}", flush=True)
-        return
+        # e.g. the claude program briefly missing while it auto-updates
+        fails += 1
+        log(ERRORS, ["when", "treatment", "run", "step", "message"],
+            dict(when=datetime.datetime.now().isoformat(timespec="seconds"),
+                 treatment=t, run=r, step=k, message=str(e)[:300]))
+        if fails > 5:
+          print(f"  LLM call failed {fails} times, skipping the rest of this run: {e}", flush=True)
+          return
+        print(f"  LLM call failed ({e}); retry {fails} of 5 in 2 min", flush=True)
+        time.sleep(120)
     f = run_dir / f"step{k}.{lang}"
     f.write_text(code, encoding="utf-8")
     ok, run_secs, out = run_step(run_dir, k, lang)
     n = loc(f, lang); total += n
+    lab = run_dir / f"step{k}.labels"
+    used = len(json.loads(lab.read_text())) if lab.exists() else 0
     row = dict(treatment=t, run=r, step=k, ask=STEPS[k - 1]["ask"], new_loc=n,
                total_loc=total, runs_ok=ok, json_ok=int(last_json(out) is not None),
                out_lines=len(out.strip().splitlines()), imports_earlier=imports_earlier(f, k),
+               labels_used=used, budget_hit=int("budget of" in out),
                run_secs=run_secs, round_order=order, who=who,
                finished_at=datetime.datetime.now().isoformat(timespec="seconds"), **info)
     log(run_file(t, r), FIELDS, row)
     print(f"  {n} new lines, runs: {'yes' if ok else 'NO'}, answer: "
-          f"{'yes' if row['json_ok'] else 'NO'}, {info['in_tokens']:,} tokens in, "
+          f"{'yes' if row['json_ok'] else 'NO'}, {used} labels, {info['in_tokens']:,} tokens in, "
           f"{info['llm_secs']}s", flush=True)
     if use_git:
       git("add", str(run_dir), str(run_file(t, r)))
@@ -302,25 +355,37 @@ def main():
   ap.add_argument("--steps", type=int, default=len(STEPS), help="climb steps 1..N")
   ap.add_argument("--model", default="sonnet")
   ap.add_argument("--no-git", action="store_true", help="skip commits and tags")
+  ap.add_argument("--stop-at", help="HH:MM: start no new LLM call after this time (next occurrence)")
   ap.add_argument("--scratch", help="test mode: write code and results under this folder, no git")
   ap.add_argument("--summary", action="store_true", help="just print the results table")
   a = ap.parse_args()
   if a.scratch:
-    global TREAT, RUNS, LIMITS
+    global TREAT, RUNS, LIMITS, ERRORS
     base = pathlib.Path(a.scratch).resolve()
     TREAT, RUNS, LIMITS = base / "treatments", base / "runs", base / "limits.csv"
+    ERRORS = base / "errors.csv"
     a.no_git = True
   if a.summary: return summary(all_rows())
   ts = a.treatments.split(",")
   for t in ts:
     if t not in T: sys.exit(f"unknown treatment {t}; choose from {', '.join(T)}")
+  if a.stop_at:
+    global STOP_AT
+    h, m = map(int, a.stop_at.split(":"))
+    now = datetime.datetime.now()
+    STOP_AT = now.replace(hour=h, minute=m, second=0, microsecond=0)
+    if STOP_AT <= now: STOP_AT += datetime.timedelta(days=1)
+    print(f"will start no new LLM call after {STOP_AT:%Y-%m-%d %H:%M}", flush=True)
   todo, who = asks(), git("config", "user.name").stdout.strip() or "unknown"
-  for r in rounds_arg(a.rounds):
-    order = ts[:]
-    random.Random(r).shuffle(order)
-    print(f"== round {r}: {' '.join(order)}", flush=True)
-    for i, t in enumerate(order, 1):
-      climb(t, r, i, a.model, a.steps, todo, who, not a.no_git)
+  try:
+    for r in rounds_arg(a.rounds):
+      order = ts[:]
+      random.Random(r).shuffle(order)
+      print(f"== round {r}: {' '.join(order)}", flush=True)
+      for i, t in enumerate(order, 1):
+        climb(t, r, i, a.model, a.steps, todo, who, not a.no_git)
+  except StopTime as e:
+    print(f"stopped: {e}. Rerun the same command to continue.", flush=True)
   summary(all_rows())
 
 if __name__ == "__main__":
