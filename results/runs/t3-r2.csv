@@ -2,3 +2,4 @@ treatment,run,step,ask,new_loc,total_loc,runs_ok,json_ok,out_lines,imports_earli
 t3,2,1,1,123,123,1,1,24,0,50,0,1664,3750,0.0392,28.4,86.6,claude-sonnet-5-5,1,Grant Lewison,2026-11-28T11:41:15
 t3,2,2,3,178,301,1,1,24,0,50,0,4199,5133,0.0681,35.4,32.5,claude-sonnet-5-5,1,Grant Lewison,2026-11-28T11:42:24
 t3,2,3,6,156,457,1,1,25,0,50,0,7966,3185,0.0637,22.6,8.0,claude-sonnet-5-5,1,Grant Lewison,2026-11-28T11:42:55
+t3,2,4,7,242,699,1,1,29,0,50,0,10877,6089,0.1044,40.4,67.6,claude-sonnet-5-5,1,Grant Lewison,2026-11-28T11:44:44

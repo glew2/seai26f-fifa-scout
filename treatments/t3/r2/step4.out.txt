@@ -1,0 +1,29 @@
+Pool players: 1000, labelled: 50 (oracle spent=50)
+Score = z(OVR) - z(Age): high rating AND young age.
+Pool scale: OVR mean 66.4 sd 6.2, Age mean 26.6 sd 3.1
+Flag line: top 10% of pool + reports seen so far (starting at score 1.37)
+
+Streaming reports (flagged ones shown):
+  row  pred OVR  pred Age   score    line
+   15      74.6      23.7    2.24    1.36  <- worth a closer look
+   16      66.0      20.7    1.82    1.37  <- worth a closer look
+   48      79.2      27.5    1.75    1.35  <- worth a closer look
+   56      73.4      23.4    2.16    1.36  <- worth a closer look
+   64      75.2      25.6    1.74    1.36  <- worth a closer look
+   75      72.2      17.7    3.77    1.36  <- worth a closer look
+   76      79.4      26.9    1.97    1.36  <- worth a closer look
+   87      73.7      25.5    1.51    1.36  <- worth a closer look
+  115      72.5      25.4    1.37    1.35  <- worth a closer look
+  117      69.6      22.2    1.93    1.36  <- worth a closer look
+  121      78.4      27.9    1.51    1.36  <- worth a closer look
+  122      62.6      19.2    1.74    1.36  <- worth a closer look
+  126      68.0      21.7    1.83    1.36  <- worth a closer look
+  135      79.7      26.5    2.18    1.36  <- worth a closer look
+  151      79.4      24.5    2.76    1.36  <- worth a closer look
+  155      80.0      28.4    1.60    1.36  <- worth a closer look
+  162      78.2      27.3    1.68    1.37  <- worth a closer look
+  166      75.0      24.5    2.05    1.37  <- worth a closer look
+
+Reports read: 200, flagged: 18 (9.0%)
+Each decision was made on arrival, using only scout1000.csv, our labels and earlier reports.
+{"flagged": [15, 16, 48, 56, 64, 75, 76, 87, 115, 117, 121, 122, 126, 135, 151, 155, 162, 166]}
