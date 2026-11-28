@@ -1,0 +1,9 @@
+Players: 1000, labelled: 50
+Skill moves   n   mean OVR
+          1   7     63.4
+          2  23     64.4
+          3  16     68.9
+          4   3     83.3
+          5   1     86.0
+Correlation(Skill moves, OVR) = +0.547, one-sided permutation p = 0.0004
+{"verdict": "yes"}
