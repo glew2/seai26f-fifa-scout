@@ -1,0 +1,22 @@
+loaded 1000 players, 42 free columns
+acquirer labelled 15 players (spent=15)
+labelled 10 top-proxy players (spent=25)
+round 1: 25 labelled; OVR model rmse 2.24 (l=10), Age model rmse 3.09 (l=10)
+round 2: 30 labelled; OVR model rmse 2.39 (l=10), Age model rmse 4.35 (l=100)
+round 3: 35 labelled; OVR model rmse 2.02 (l=10), Age model rmse 4.25 (l=100)
+round 4: 40 labelled; OVR model rmse 1.88 (l=10), Age model rmse 4.42 (l=100)
+round 5: 45 labelled; OVR model rmse 2.27 (l=10), Age model rmse 4.14 (l=100)
+labelled 50 players in total (spent=50 of 50)
+
+best trade-offs (Pareto front of labelled players; no one is both better and younger):
+   #    row   OVR   Age
+   1    417    89    32
+   2     96    88    26
+   3    231    85    24
+   4    724    85    24
+   5    698    74    20
+   6    602    63    19
+
+read it top to bottom: each step down trades some rating for a younger player.
+total labels spent: 50 of 50
+{"front": [417, 96, 231, 724, 698, 602]}
