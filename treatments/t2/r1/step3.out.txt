@@ -1,0 +1,11 @@
+Labelled 50 players (stratified by skill moves)
+skill moves   n  mean OVR
+          1  13     64.46
+          2  12     63.00
+          3  12     65.67
+          4  12     71.92
+          5   1     86.00
+Spearman rho(skill moves, OVR) on labelled sample: 0.419, one-sided permutation p = 0.0015
+Spearman rho(skill moves, quality proxy) on all 1000: 0.559
+Answer: yes - more skill moves go with higher ratings.
+{"verdict": "yes"}
