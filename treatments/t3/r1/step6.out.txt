@@ -1,0 +1,39 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Future star = age <= 23 and age-adjusted surprise z >= 1.34 (top 10% of young players)
+Future stars in the data: 36 of 1000
+
+5-fold check (rule found on 4/5 of players, scored on the unseen 1/5):
+fold  test F1  precision  recall  rule
+   0     0.67      71.4%   62.5%  Sprint Speed >= 68 AND Short Passing >= 70 AND Age- <= 23
+   1     0.71      83.3%   62.5%  PAC >= 65 AND Ball Control >= 72 AND Age- <= 23
+   2     0.67      75.0%   60.0%  Short Passing >= 72 AND Ball Control >= 68 AND Age- <= 23
+   3     0.67      60.0%   75.0%  PAC >= 67 AND Short Passing >= 71 AND Age- <= 23
+   4     0.44      66.7%   33.3%  Sprint Speed >= 69 AND Short Passing >= 70 AND Age- <= 23
+Pooled unseen-data F1: 0.65 (mean per fold 0.63)
+
+Final rule (all players): Age- <= 23 AND Ball Control >= 72 AND PAC >= 65
+  players matching: 34, of which future stars: 26
+  precision 76.5% (vs 3.6% for a random player), recall 72.2%, F1 0.74
+
+Each condition on its own:
+                   condition  players  stars  precision
+                  Age- <= 23      360     36      10.0%
+          Ball Control >= 72      175     26      14.9%
+                   PAC >= 65      654     35       5.4%
+
+Players the rule picks out (first 10 by row):
+  row  age  OVR      z  star?
+   14   23   78   2.08    yes
+   18   18   67   1.44    yes
+   41   22   73   1.45    yes
+   98   21   75   1.99    yes
+  144   20   73   1.89    yes
+  153   19   67   1.16     no
+  177   21   73   1.66    yes
+  191   23   72   1.09     no
+  267   21   67   0.68     no
+  293   18   69   1.77    yes
+
+Answer: a report is worth a closer look if Age- <= 23 AND Ball Control >= 72 AND PAC >= 65.
+
+{"rule": [["Age-", "<=", 23], ["Ball Control", ">=", 72], ["PAC", ">=", 65]]}
