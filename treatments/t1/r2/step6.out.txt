@@ -1,0 +1,30 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+Future star = age <= 23 and OVR z-score for age >= 1.0: 54 players (5.4%)
+Candidate conditions: 7 on age, 652 on other stats (OVR+ not used)
+
+5-fold cross-validation of the rule search:
+  fold 0: Age- <= 23 AND Sprint Speed >= 65 AND Ball Control >= 68 held-out precision=0.67 recall=0.75 F1=0.71
+  fold 1: Age- <= 23 AND Sprint Speed >= 65 AND Ball Control >= 68 held-out precision=0.91 recall=0.83 F1=0.87
+  fold 2: Age- <= 23 AND Sprint Speed >= 65 AND Ball Control >= 68 held-out precision=0.33 recall=0.50 F1=0.40
+  fold 3: Age- <= 23 AND Sprint Speed >= 65 AND Ball Control >= 68 held-out precision=0.76 recall=0.94 F1=0.84
+  fold 4: Age- <= 23 AND Agility >= 57 AND Ball Control >= 71     held-out precision=0.64 recall=0.64 F1=0.64
+  pooled held-out: precision=0.69 recall=0.78 F1=0.73
+
+Rule of thumb (found on all players):
+  A player is a likely future star if Age- <= 23 AND Sprint Speed >= 65 AND Ball Control >= 68
+  Matches 64 players: 45 real stars, 19 false alarms; misses 9 stars
+  precision=0.70 recall=0.83 F1=0.76 (base rate 0.05)
+
+Example matches (row, age, OVR, z, star?):
+   294   22   82  +2.92 yes
+   926   22   81  +2.76 yes
+   753   22   80  +2.59 yes
+   219   22   79  +2.43 yes
+   588   21   77  +2.31 yes
+   432   19   74  +2.31 yes
+   795   19   74  +2.31 yes
+   311   20   75  +2.22 yes
+   728   21   76  +2.15 yes
+    14   23   78  +2.08 yes
+(A rule of thumb, not a guarantee: use it to decide whom to watch more closely.)
+{"rule": [["Age-", "<=", 23], ["Sprint Speed", ">=", 65], ["Ball Control", ">=", 68]]}
