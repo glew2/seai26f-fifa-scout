@@ -1,0 +1,11 @@
+Labelled players: 50
+
+Best trade-offs (no other labelled player is both better and younger):
+  row   OVR+   Age-    d2h
+   96     88     26  0.350
+  354     76     23  0.205
+  743     74     20  0.179
+  602     63     19  0.549
+
+Front size: 4 of 50 labelled players
+{"front": [96, 354, 743, 602]}
