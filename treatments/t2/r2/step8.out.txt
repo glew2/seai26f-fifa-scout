@@ -1,0 +1,13 @@
+Players: 1000, labelled: 50, stats considered: 34
+ Row   OVR(pred)  Best stat             now  gain
+   8       60.4  Reactions              62  +1.36
+ 263       59.4  Reactions              55  +1.38
+ 311       72.9  Reactions              75  +1.46
+ 398       63.2  Reactions              61  +1.44
+ 433       63.8  Reactions              62  +1.33
+ 443       55.8  Reactions              45  +1.41
+ 466       67.5  Reactions              69  +1.42
+ 477       66.6  Reactions              65  +1.43
+ 501       58.6  Reactions              55  +1.37
+ 899       56.9  Reactions              41  +1.31
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
