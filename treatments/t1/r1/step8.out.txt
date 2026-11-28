@@ -1,0 +1,76 @@
+Labelled 50 players (5 goalkeepers)
+Outfield calibration: OVR = 4.09 + 0.937 * rating (LOO RMSE 1.05, n=45)
+Keeper calibration:   OVR = -0.86 + 1.031 * rating (LOO RMSE 0.70, n=5)
+
+Row 8: OVR 59, age 20, role W (rating 59.1, calibrated 59.5)
+  stat                 now  +OVR for +5
+  Dribbling             68         0.75
+  Ball Control          59         0.66
+  Finishing             56         0.47
+  -> work on Dribbling
+
+Row 263: OVR 60, age 19, role FB (rating 57.0, calibrated 57.5)
+  stat                 now  +OVR for +5
+  Sliding Tackle        54         0.69
+  Interceptions         58         0.59
+  Standing Tackle       60         0.54
+  -> work on Sliding Tackle
+
+Row 311: OVR 75, age 20, role ST (rating 75.5, calibrated 74.8)
+  stat                 now  +OVR for +5
+  Finishing             79         0.89
+  Positioning           76         0.64
+  Ball Control          75         0.49
+  -> work on Finishing
+
+Row 398: OVR 59, age 20, role CDM (rating 58.1, calibrated 58.6)
+  stat                 now  +OVR for +5
+  Def Awareness         52         0.65
+  Interceptions         55         0.65
+  Short Passing         61         0.65
+  -> work on Def Awareness
+
+Row 433: OVR 63, age 20, role CAM (rating 62.7, calibrated 62.9)
+  stat                 now  +OVR for +5
+  Short Passing         57         0.76
+  Ball Control          68         0.72
+  Vision                63         0.67
+  -> work on Short Passing
+
+Row 443: OVR 54, age 20, role CB (rating 54.4, calibrated 55.0)
+  stat                 now  +OVR for +5
+  Def Awareness         50         0.80
+  Standing Tackle       63         0.80
+  Interceptions         53         0.61
+  -> work on Def Awareness
+
+Row 466: OVR 68, age 20, role CM (rating 67.9, calibrated 67.7)
+  stat                 now  +OVR for +5
+  Short Passing         69         0.81
+  Ball Control          72         0.67
+  Long Passing          65         0.62
+  -> work on Short Passing
+
+Row 477: OVR 65, age 20, role CAM (rating 64.6, calibrated 64.6)
+  stat                 now  +OVR for +5
+  Short Passing         64         0.76
+  Ball Control          64         0.72
+  Vision                64         0.67
+  -> work on Short Passing
+
+Row 501: OVR 55, age 18, role CDM (rating 53.7, calibrated 54.4)
+  stat                 now  +OVR for +5
+  Short Passing         54         0.65
+  Interceptions         58         0.65
+  Def Awareness         58         0.65
+  -> work on Short Passing
+
+Row 899: OVR 58, age 20, role W (rating 57.5, calibrated 58.0)
+  stat                 now  +OVR for +5
+  Dribbling             64         0.75
+  Ball Control          63         0.66
+  Finishing             47         0.47
+  -> work on Dribbling
+
+Note: gains are estimates from the position formula, calibrated on the labelled players; they show where extra training points count most, not a guarantee.
+{"advice": {"8": "Dribbling", "263": "Sliding Tackle", "311": "Finishing", "398": "Def Awareness", "433": "Short Passing", "443": "Def Awareness", "466": "Short Passing", "477": "Short Passing", "501": "Short Passing", "899": "Dribbling"}}
