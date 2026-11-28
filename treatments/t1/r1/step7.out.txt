@@ -1,0 +1,26 @@
+Seed labelled: 20 players
+Total labelled: 50 players after 6 guided rounds
+OVR+: features=full, lambda=0.5, LOO RMSE=1.04
+Age-: features=full, lambda=50, LOO RMSE=2.98
+
+Best trade-offs between rating and youth (Pareto front, true labels):
+No one else in the labelled pool is both at least as good and at least as young.
+  row    OVR   Age  position
+  971   70.0  18.0  outfield
+  432   74.0  19.0  outfield
+  588   77.0  21.0  outfield
+  753   80.0  22.0  outfield
+  231   85.0  24.0  outfield
+   96   88.0  26.0  outfield
+  417   89.0  32.0  GK
+
+Runners-up (second layer):
+  388   61.0  18.0
+  992   65.0  20.0
+   98   75.0  21.0
+   14   78.0  23.0
+  990   80.0  24.0
+  131   88.0  27.0
+
+Read left to right: each step up in age on this list buys a higher rating. Older players not listed are beaten on both counts.
+{"front": [971, 432, 588, 753, 231, 96, 417]}
