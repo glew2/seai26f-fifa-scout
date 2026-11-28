@@ -1,0 +1,14 @@
+Labelled 50 players; low-rated = bottom third (OVR <= 60, n=16)
+                stat  low mean  rest mean  gap (sd)    rho
+           Reactions      50.2       67.4      1.88   0.87
+                 DRI      53.2       68.2      1.61   0.80
+                 PAS      48.2       63.2      1.55   0.81
+         GK Reflexes      64.5       67.9      1.25   0.48
+                 SHO      42.9       60.2      1.25   0.60
+           Composure      45.6       60.4      1.19   0.57
+          Shot Power      45.9       61.3      1.19   0.63
+           GK Diving      63.8       66.8      1.13   0.48
+      GK Positioning      62.5       65.4      1.04   0.48
+              Vision      43.2       57.2      1.02   0.46
+Low-rated players are held back most by: Reactions, DRI, PAS
+{"stats": ["Reactions", "DRI", "PAS"]}
