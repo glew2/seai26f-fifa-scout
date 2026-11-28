@@ -1,0 +1,31 @@
+Loaded 1000 players with OVR and age from ..\..\..\data\fifa1000.csv
+Young players (age <= 23): 360; future stars (true z >= 1.34): 36
+
+Method: ridge guesses OVR from stats only (cross-validated MAE 1.71 OVR points),
+        then picks the 10 young players with the highest predicted surprise.
+
+Our picks:
+  row  age  OVR  guess  pred z  true z  star?
+  926   22   81   79.8    2.56    2.76    yes
+   98   21   75   77.2    2.35    1.99    yes
+  219   22   79   78.3    2.31    2.43    yes
+  404   23   77   78.8    2.21    1.91    yes
+  753   22   80   76.6    2.04    2.59    yes
+  432   19   74   72.1    2.00    2.31    yes
+  311   20   75   73.1    1.92    2.22    yes
+   14   23   78   76.7    1.86    2.08    yes
+  294   22   82   75.5    1.86    2.92    yes
+  795   19   74   70.9    1.80    2.31    yes
+
+Random baselines (20000 random picks of 10):
+                 picks  mean true z  stars  mean OVR  mean age
+            our method         2.35     10      77.5      21.3
+  random young players        -0.04   1.00      62.3      20.9
+    random any players         0.00   0.37      66.4      25.6
+
+vs random young players: mean true z +2.35 vs -0.04 (p = 0.0000); stars 10 vs 1.00 expected (p = 0.0000)
+vs random any players: mean true z +2.35 vs +0.00 (p = 0.0000); stars 10 vs 0.37 expected (p = 0.0000)
+
+Answer: Yes. Judging only from their stats, our method's 10 picks are far better for their age than random young players (p = 0.0000) and include 10 future stars versus 1.0 for a random pick.
+
+{"verdict": "yes", "picks": [926, 98, 219, 404, 753, 432, 311, 14, 294, 795]}
