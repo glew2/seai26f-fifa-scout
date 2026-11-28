@@ -1,0 +1,20 @@
+Loaded 1000 players; 1000 have both OVR+ and Skill moves.
+
+OVR+ by number of skill moves:
+stars  count    mean  median
+    1    126   64.65    65.0
+    2    470   64.59    65.0
+    3    341   68.29    68.0
+    4     62   73.48    73.0
+    5      1   86.00    86.0
+Mean OVR rises in 3 of 4 steps between levels.
+
+Spearman rho (skill moves vs OVR): +0.305  95% CI [+0.246, +0.367]
+Permutation test (one-sided, 5000 shuffles): p = 0.0002
+Partial Spearman controlling for age: +0.322
+Detected 181 goalkeepers; their skill-move levels: [1, 2]
+Outfield only (819 players): rho = +0.302, p = 0.0004
+
+Answer:
+  Yes. Players with more skill moves tend to have higher OVR (rho +0.30, p 0.0002); the link holds after controlling for age and among outfield players. It is a tendency, not a rule.
+{"verdict": "yes"}
