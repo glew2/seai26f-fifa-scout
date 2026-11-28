@@ -1,0 +1,39 @@
+Reference: 1000 players, 44 columns from ..\..\..\data\fifa1000.csv
+Consistency models: each column predicted from the others (ridge, robust residual scale)
+Clean-data worst-cell surprise: median 2.55, p99.5 = 14.15  -> suspect threshold 14.15
+
+Checked 100 reports from ..\..\..\data\suspect_reports.csv
+ row    score worst cell              value  expected  notes
+  27  1591.00*Sprint Speed            690.0      68.7  HARD: Sprint Speed=690 (allowed 0..99)
+   7  1481.00*Composure               580.0      53.3  HARD: Composure=580 (allowed 0..99)
+  49  1059.00*DRI                     -59.0      59.1  HARD: DRI=-59 (allowed 0..99)
+   4  1054.00*Age-                    104.0      28.1  HARD: Age-=104 (allowed 14..50)
+   1  1010.00*Age-                      4.0      25.2  HARD: Age-=4 (allowed 14..50)
+  73  1002.00*GK Positioning           52.0      55.8  HARD: Skill moves=-1 (allowed 1..5)
+  61    33.36*Finishing                47.0       8.5  
+  86    13.77 SHO                      64.0      56.7  
+  83    13.38 PHY                      64.0      76.5  
+  76    12.60 PHY                      64.0      75.7  
+  94    12.35 OVR+                     99.0      72.8  
+  11    10.75 GK Kicking               68.0      62.6  
+  40     9.87 Positioning               4.0      48.9  
+  36     9.55 Crossing                  4.0      43.3  
+  74     9.11 OVR+                     99.0      79.6  
+  81     7.71 PHY                      58.0      65.2  
+  59     6.48 GK Reflexes              59.0      62.2  
+  75     5.34 GK Diving                58.0      60.7  
+   2     5.31 Sliding Tackle           40.0      55.2  
+  22     5.16 Jumping                  81.0      89.8  
+(* = above threshold; showing the 20 highest-scoring reports)
+
+7 reports exceed the threshold; reporting top 7.
+  row  27: impossible/missing value: Sprint Speed=690 (allowed 0..99)
+  row   7: impossible/missing value: Composure=580 (allowed 0..99)
+  row  49: impossible/missing value: DRI=-59 (allowed 0..99)
+  row   4: impossible/missing value: Age-=104 (allowed 14..50)
+  row   1: impossible/missing value: Age-=4 (allowed 14..50)
+  row  73: impossible/missing value: Skill moves=-1 (allowed 1..5)
+  row  61: Finishing = 47 but his other stats imply about 9 (33.4 typical errors off)
+(done in 15.1s)
+
+{"suspects": [27, 7, 49, 4, 1, 73, 61]}
