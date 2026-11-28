@@ -1,0 +1,12 @@
+Players: 1000; 'future star' = age <= 22 and OVR >= 1 std dev above the typical OVR for that age (43 players)
+
+Rule of thumb (all must hold):
+  Age- <= 22.5
+  Ball Control >= 67.5
+  Sprint Speed >= 64.5
+
+Players matching the rule: 50
+Precision (matches that are stars): 0.74
+Recall (stars caught by the rule):  0.86
+F1: 0.80
+{"rule": [["Age-", "<=", 22.5], ["Ball Control", ">=", 67.5], ["Sprint Speed", ">=", 64.5]]}
