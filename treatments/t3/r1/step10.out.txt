@@ -1,0 +1,36 @@
+Loaded 1000 players, 42 free columns.
+Budget split: 25 labels random arm, 25 labels method arm.
+Random arm labelled 25 players (spent=25).
+Method seed labels: 10
+Method round 1: kappa=1.20, method labels=15, spent=40
+Method round 2: kappa=0.90, method labels=20, spent=45
+Method round 3: kappa=0.60, method labels=25, spent=50
+
+Method's top 10 (true labels):
+rank   row    OVR   Age   util
+   1   294   82.0  22.0  1.699
+   2    96   88.0  26.0  1.625
+   3   393   86.0  27.0  1.504
+   4   453   83.0  26.0  1.478
+   5   363   78.0  24.0  1.456
+   6   784   84.0  27.0  1.445
+   7   843   85.0  28.0  1.412
+   8   796   87.0  30.0  1.346
+   9   322   81.0  28.0  1.294
+  10    81   81.0  28.0  1.294
+
+Comparison on one shared utility scale (true labels):
+  Method top 10 (25 labels)    mean OVR  83.5  mean Age  26.6  mean utility 1.455  in top 10%: 10/10
+  Random top 10 (25 labels)    mean OVR  69.3  mean Age  23.7  mean utility 1.219  in top 10%: 3/10
+  10 players named at random*  mean OVR  68.6  mean Age  27.0  mean utility 0.988  in top 10%: 3/25
+  * all 25 random players: what naming players blind gives on average
+
+Random strategy, bootstrapped: best-10-of-25 mean utility 1.211, 95% range [1.115, 1.299]
+Method: 1.455  ->  lift over random top 10 +0.236, over blind picks +0.467
+Share of random runs at least as good as the method: p = 0.0002
+
+Answer:
+  Yes. With the same number of labels, the scouting method finds clearly better young, high-rated players than random picking.
+Note: one run with 25 labels per arm; the bootstrap reuses the 25 random players, so it can understate how lucky a random draw might get.
+Labels used: 50 / 50
+{"verdict": "yes", "picks": [294, 96, 393, 453, 363, 784, 843, 796, 322, 81]}
