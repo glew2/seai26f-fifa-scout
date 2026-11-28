@@ -1,0 +1,8 @@
+Loaded 1000 players; 30 'future stars' (age <= 23, OVR surplus over age trend in top 10%).
+Rule of thumb (all must hold):
+  Dribbling >= 78
+  Age- <= 23
+  Vision >= 63
+Matches 12 players: precision 100%, recall 40%, F1 0.57.
+Matched rows (first 15): [98, 294, 314, 386, 404, 432, 698, 728, 743, 753, 838, 950]
+{"rule": [["Dribbling", ">=", 78], ["Age-", "<=", 23], ["Vision", ">=", 63]]}
