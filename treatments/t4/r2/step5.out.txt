@@ -1,0 +1,16 @@
+Low-rated = bottom 25% by OVR+ (266 players); their mean OVR is -8.5 vs. everyone (model R^2 = 0.91).
+Columns that cost low-rated players the most OVR points:
+rank column                 gap (SD)  weight OVR lost
+   1 Reactions                 -1.09    2.53    -2.76
+   2 DRI                       -0.78    1.83    -1.43
+   3 PAS                       -0.79    1.59    -1.26
+   4 Ball Control              -0.60    1.65    -0.99
+   5 Heading Accuracy          -0.50    1.41    -0.71
+   6 Composure                 -0.88    0.74    -0.65
+   7 PHY                       -0.80    0.80    -0.64
+   8 Short Passing             -0.66    0.92    -0.61
+   9 SHO                       -0.55    0.65    -0.36
+  10 Skill moves               -0.42    0.81    -0.35
+
+Low-rated players are low mainly because of weak Reactions, DRI, PAS.
+{"stats": ["Reactions", "DRI", "PAS"]}
