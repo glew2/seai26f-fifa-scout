@@ -1,0 +1,13 @@
+stat                 spread    cut   lowOVR   nLow  highOVR  nHigh
+Reactions              5.04     63    61.89    529    71.54    471
+Composure              5.48     62    63.02    615    71.88    385
+DRI                    5.55     68    63.82    723    73.25    277
+Ball Control           5.56     67    63.52    676    72.51    324
+PAS                    5.58     63    63.72    704    72.88    296
+Short Passing          5.62     71    64.58    832    75.61    168
+SHO                    5.91     67    64.72    821    74.31    179
+Dribbling              5.94     69    64.62    801    73.75    199
+Vision                 5.95     67    64.86    843    74.85    157
+Long Passing           5.96     65    64.58    792    73.50    208
+(sd of OVR+ overall = 6.98; lower spread = stat explains more)
+{"stats": ["Reactions", "Composure", "DRI"]}
