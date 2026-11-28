@@ -1,0 +1,28 @@
+Loaded 1000 players; labels bought: 50
+Flag rule: predicted distance-to-heaven <= 0.414 (best 10% of pool)
+  report  44: FLAG  OVR~ 79.0  Age~26.8  d2h 0.350
+  report  56: FLAG  OVR~ 68.7  Age~22.6  d2h 0.385
+  report  60: FLAG  OVR~ 80.5  Age~28.6  d2h 0.411
+  report  64: FLAG  OVR~ 74.6  Age~26.8  d2h 0.399
+  report  75: FLAG  OVR~ 72.5  Age~23.1  d2h 0.329
+  report  76: FLAG  OVR~ 77.6  Age~25.5  d2h 0.321
+  report  85: FLAG  OVR~ 70.9  Age~24.3  d2h 0.379
+  report  87: FLAG  OVR~ 74.9  Age~27.2  d2h 0.410
+  report  89: FLAG  OVR~ 75.2  Age~26.9  d2h 0.393
+  report  91: FLAG  OVR~ 67.3  Age~22.7  d2h 0.410
+  report  99: FLAG  OVR~ 72.5  Age~26.2  d2h 0.405
+  report 112: FLAG  OVR~ 74.9  Age~26.3  d2h 0.379
+  report 115: FLAG  OVR~ 73.9  Age~26.4  d2h 0.392
+  report 117: FLAG  OVR~ 68.2  Age~23.5  d2h 0.406
+  report 121: FLAG  OVR~ 79.2  Age~26.2  d2h 0.327
+  report 134: FLAG  OVR~ 73.1  Age~23.5  d2h 0.328
+  report 135: FLAG  OVR~ 80.7  Age~28.6  d2h 0.410
+  report 155: FLAG  OVR~ 80.6  Age~27.3  d2h 0.359
+  report 162: FLAG  OVR~ 77.6  Age~27.7  d2h 0.397
+  report 166: FLAG  OVR~ 72.4  Age~21.0  d2h 0.303
+  report 171: FLAG  OVR~ 68.6  Age~24.0  d2h 0.410
+  report 173: FLAG  OVR~ 74.0  Age~27.0  d2h 0.411
+  report 190: FLAG  OVR~ 75.0  Age~26.4  d2h 0.379
+  report 195: FLAG  OVR~ 70.3  Age~25.3  d2h 0.413
+Flagged 24 reports for a closer look.
+{"flagged": [44, 56, 60, 64, 75, 76, 85, 87, 89, 91, 99, 112, 115, 117, 121, 134, 135, 155, 162, 166, 171, 173, 190, 195]}
