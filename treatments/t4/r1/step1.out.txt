@@ -1,0 +1,15 @@
+Players: 1000; 'young' means age <= 22
+Score = how many std devs OVR beats the typical OVR for that age
+
+rank   row  age  OVR  score
+   1   294   22   82   2.92
+   2   926   22   81   2.76
+   3   753   22   80   2.59
+   4   219   22   79   2.43
+   5   588   21   77   2.32
+   6   432   19   74   2.31
+   7   795   19   74   2.31
+   8   311   20   75   2.22
+   9   728   21   76   2.15
+  10   128   17   69   2.06
+{"picks": [294, 926, 753, 219, 588, 432, 795, 311, 728, 128]}
