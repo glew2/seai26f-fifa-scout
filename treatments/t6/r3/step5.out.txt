@@ -1,0 +1,13 @@
+stat                        cut     sd  OVR<=cut   OVR>cut
+Reactions                    63   5.04     61.89     71.54
+Composure                    62   5.48     63.02     71.88
+DRI                          68   5.55     63.82     73.25
+Ball Control                 67   5.56     63.52     72.51
+PAS                          63   5.58     63.72     72.88
+Short Passing                71   5.62     64.58     75.61
+SHO                          67   5.91     64.72     74.31
+Dribbling                    69   5.94     64.62     73.75
+Vision                       67   5.95     64.86     74.85
+Long Passing                 65   5.96     64.58     73.50
+overall OVR+ sd 6.98 (lower sd after a cut = more blame)
+{"stats": ["Reactions", "Composure", "DRI"]}
