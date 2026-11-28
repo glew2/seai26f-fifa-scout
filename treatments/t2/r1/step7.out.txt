@@ -1,0 +1,10 @@
+Labelled 50 players; best OVR/age trade-offs (Pareto front, 7 players):
+  row    OVR   Age
+  417   89.0  32.0
+  393   86.0  27.0
+  363   78.0  24.0
+  826   76.0  23.0
+   13   67.0  22.0
+  844   65.0  19.0
+  890   55.0  17.0
+{"front": [417, 393, 363, 826, 13, 844, 890]}
