@@ -1,0 +1,20 @@
+Learned how each of 44 stats relates to the others from 1000 players.
+Checked 100 reports; flagged 10 (worst stat >= 4.5 SD off what the other stats imply).
+  row                 stat    value  expected   score
+   27         Sprint Speed    690.0      68.6   363.1
+   49                  DRI    -59.0      59.1   124.9
+    7            Composure    580.0      53.6    96.4
+    4                 Age-    104.0      28.1    23.0
+   61            Finishing     47.0       8.4    22.7
+   94                 OVR+     99.0      72.9    12.6
+   86                  SHO     64.0      56.2     9.9
+   74                 OVR+     99.0      79.7     9.3
+   40          Positioning      4.0      48.8     8.8
+   36             Crossing      4.0      43.2     8.6
+Most unusual reports overall (for reference):
+   27         Sprint Speed    690.0      68.6   363.1
+   49                  DRI    -59.0      59.1   124.9
+    7            Composure    580.0      53.6    96.4
+    4                 Age-    104.0      28.1    23.0
+   61            Finishing     47.0       8.4    22.7
+{"suspects": [27, 49, 7, 4, 61, 94, 86, 74, 40, 36]}
