@@ -1,0 +1,15 @@
+Loaded 1000 players; low-rated = bottom 250 by OVR (OVR <= 62).
+Low-rated players average -8.73 OVR vs all players (model explains -8.11).
+Stats that pull their rating down most (OVR points lost):
+                stat  all avg  low avg OVR effect
+           Reactions     62.4     52.0      -2.84
+                 DRI     63.5     55.9      -1.80
+                 PAS     58.6     50.5      -1.48
+        Ball Control     58.5     47.5      -1.13
+    Heading Accuracy     52.2     43.0      -0.83
+                 PHY     65.5     57.7      -0.66
+           Composure     58.0     46.6      -0.65
+       Short Passing     59.4     49.1      -0.60
+         Skill moves      2.3      2.0      -0.36
+       Def Awareness     47.0     38.0      -0.36
+{"stats": ["Reactions", "DRI", "PAS"]}
