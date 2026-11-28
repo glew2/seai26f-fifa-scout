@@ -1,0 +1,77 @@
+Loaded 1000 players, 42 free columns.
+Labelled 50 players (spent=50); OVR 51-79, mean 63.5
+Face stats from detailed stats: R^2 = 0.934
+
+Row 8 (outfield): true OVR 59, model OVR 59.1
+                  stat   now  gain (+5)
+               Jumping    53      +2.61
+             Reactions    62      +1.93
+            Shot Power    58      +0.70
+  -> work on: Jumping
+
+Row 263 (outfield): true OVR 60, model OVR 60.0
+                  stat   now  gain (+5)
+             Reactions    55      +1.30
+               Jumping    60      +1.16
+       Standing Tackle    60      +0.58
+  -> work on: Reactions
+
+Row 311 (outfield): true OVR 75, model OVR 74.8
+                  stat   now  gain (+5)
+               Jumping    85      +2.14
+             Reactions    75      +1.33
+            Shot Power    76      +0.54
+  -> work on: Jumping
+
+Row 398 (keeper): true OVR 59, model OVR 59.7
+                  stat   now  gain (+5)
+             Reactions    61      +1.13
+             GK Diving    66      +0.88
+           GK Reflexes    67      +0.78
+  -> work on: Reactions
+
+Row 433 (outfield): true OVR 63, model OVR 63.0
+                  stat   now  gain (+5)
+               Jumping    39      +3.22
+             Reactions    62      +2.28
+            Shot Power    59      +0.87
+  -> work on: Jumping
+
+Row 443 (keeper): true OVR 54, model OVR 53.5
+                  stat   now  gain (+5)
+             GK Diving    66      +0.95
+           GK Reflexes    67      +0.85
+             Reactions    45      +0.78
+  -> work on: GK Diving
+
+Row 466 (outfield): true OVR 68, model OVR 67.8
+                  stat   now  gain (+5)
+               Jumping    58      +2.65
+             Reactions    69      +2.02
+            Shot Power    65      +0.58
+  -> work on: Jumping
+
+Row 477 (outfield): true OVR 65, model OVR 64.7
+                  stat   now  gain (+5)
+               Jumping    71      +2.39
+             Reactions    65      +2.21
+          Ball Control    64      +0.73
+  -> work on: Jumping
+
+Row 501 (keeper): true OVR 55, model OVR 55.1
+                  stat   now  gain (+5)
+             Reactions    55      +1.31
+             GK Diving    66      +0.98
+           GK Reflexes    67      +0.87
+  -> work on: Reactions
+
+Row 899 (outfield): true OVR 58, model OVR 57.8
+                  stat   now  gain (+5)
+               Jumping    43      +3.09
+             Reactions    41      +1.63
+          Ball Control    63      +0.61
+  -> work on: Jumping
+
+Note: gains are model estimates from 50 labels; stats that move together share credit.
+Labels used: 50 / 50
+{"advice": {"8": "Jumping", "263": "Reactions", "311": "Jumping", "398": "Reactions", "433": "Jumping", "443": "GK Diving", "466": "Jumping", "477": "Jumping", "501": "Reactions", "899": "Jumping"}}
