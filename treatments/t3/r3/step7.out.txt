@@ -1,0 +1,23 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv (1000 with OVR+ and Age-)
+Goals: maximize OVR+, minimize Age-. Front = players nobody beats on both.
+
+Pareto front: 11 players (youngest first)
+  row  age  OVR  z(age)  beats  PAC  SHO  PAS  DRI  DEF  PHY
+  128   17   69   +2.06    694   75   62   67   72   48   63
+  971   18   70   +1.93    725   81   71   56   69   26   61
+  432   19   74   +2.31    847   86   66   69   78   41   58
+  795   19   74   +2.31    847   67   52   66   69   70   67
+  311   20   75   +2.22    827   71   74   54   70   25   73
+  588   21   77   +2.31    810   78   70   76   76   26   51
+  294   22   82   +2.92    770   80   77   82   84   53   56
+  231   24   85   +3.05    632   85   84   73   86   39   74
+  724   24   85   +3.05    632   73   69   79   78   82   82
+   96   26   88   +3.26    465   78   82   83   87   85   77
+  417   32   89   +3.09    125   86   85   89   91   47   86
+
+Reading the front: going down the list, each extra year of age buys a higher rating.
+Layer 2 (next-best trade-offs): 10 players, (age, OVR) points: (17,63), (18,69), (19,72), (20,74), (21,76), (22,81), (24,82), (26,84), (27,88)
+Layer 3 (next-best trade-offs): 11 players, (age, OVR) points: (17,58), (18,68), (20,73), (21,75), (22,80), (25,82), (26,83), (27,86), (29,87)
+(done in 0.3s)
+
+{"front": [128, 971, 432, 795, 311, 588, 294, 231, 724, 96, 417]}
