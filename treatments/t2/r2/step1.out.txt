@@ -1,0 +1,13 @@
+Unusually good young players (age <= 23), ranked by OVR surplus over same-age peers:
+rank   row  age  OVR  z-surplus
+   1   294   22   82       2.80
+   2   926   22   81       2.65
+   3   753   22   80       2.50
+   4   795   19   74       2.43
+   5   432   19   74       2.43
+   6   219   22   79       2.34
+   7   311   20   75       2.26
+   8   588   21   77       2.23
+   9   743   20   74       2.10
+  10   698   20   74       2.10
+{"picks": [294, 926, 753, 795, 432, 219, 311, 588, 743, 698]}
