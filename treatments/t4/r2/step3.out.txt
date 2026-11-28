@@ -1,0 +1,13 @@
+Mean OVR+ by number of skill moves:
+skill players mean OVR age-adj z
+    1     126     64.7     -0.39
+    2     470     64.6     -0.23
+    3     341     68.3      0.26
+    4      62     73.5      1.01
+    5       1     86.0      2.83
+
+Spearman rho (skill moves vs OVR+):          +0.305  (p = 0.0002)
+Spearman rho (skill moves vs age-adj. OVR+): +0.329  (p = 0.0002)
+
+Yes: players with more skill moves tend to have higher ratings (a real but not causal link; correlation is not causation).
+{"verdict": "yes"}
