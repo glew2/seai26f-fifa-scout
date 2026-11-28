@@ -1,0 +1,7 @@
+Loaded 1000 players; labels bought: 49
+Our picks vs random players:
+  method top 10  n=10  mean OVR  71.6  mean Age 22.9  mean d2h 0.283 (lower is better)
+  random         n=15  mean OVR  65.3  mean Age 23.5  mean d2h 0.446 (lower is better)
+Mann-Whitney U (picks closer to heaven than random): p = 0.0009
+Answer: Yes - our method finds better young players than random picking.
+{"verdict": "yes", "picks": [743, 246, 466, 645, 198, 521, 704, 16, 26, 160]}
