@@ -1,0 +1,32 @@
+Round 1: bought 5; OVR LOO RMSE 2.92 (lin), Age LOO RMSE 5.15 (lin)
+Round 2: bought 5; OVR LOO RMSE 2.10 (lin), Age LOO RMSE 4.71 (lin)
+Round 3: bought 5; OVR LOO RMSE 2.26 (mix), Age LOO RMSE 4.35 (lin)
+Round 4: bought 5; OVR LOO RMSE 2.04 (mix), Age LOO RMSE 4.21 (lin)
+Round 5: bought 5; OVR LOO RMSE 2.03 (mix), Age LOO RMSE 4.31 (lin)
+
+Labelled 50 players (budget 50): 25 at random, 25 chosen by the method.
+Score = z(OVR) - z(Age), z-scales from the random sample (population estimate).
+
+Method's 10 picks (true labels):
+  row    OVR   Age   score
+   96   88.0  26.0    3.51
+  231   85.0  24.0    3.47
+  724   85.0  24.0    3.47
+  294   82.0  22.0    3.43
+  131   88.0  27.0    3.31
+  393   86.0  27.0    3.02
+  315   84.0  26.0    2.93
+  453   83.0  26.0    2.78
+  755   87.0  29.0    2.77
+  784   84.0  27.0    2.73
+
+                        mean OVR  mean Age  mean score
+Method picks                85.2      25.8        3.14
+Random players              64.4      26.4        0.00
+Random 10-player squads: 95% of mean scores fall in -0.67 .. +0.71
+Share of random squads at least as good as the method: p = 0.0000
+Welch t-statistic (method vs random): +12.50
+10 of 10 picks are in the top 20% of the random sample (random expectation ~2).
+
+Answer: YES - the scouting method's picks are clearly better (higher rated and/or younger) than picking players at random.
+{"verdict": "yes", "picks": [96, 231, 724, 294, 131, 393, 315, 453, 755, 784]}
