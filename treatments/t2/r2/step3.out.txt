@@ -1,0 +1,14 @@
+Mean overall rating by skill-moves stars:
+stars  players  mean OVR  median
+    1      126      64.7    65.0
+    2      470      64.6    65.0
+    3      341      68.3    68.0
+    4       62      73.5    73.0
+    5        1      86.0    86.0
+
+Correlation skill moves vs OVR:                    r = 0.330
+Correlation skill moves vs OVR surplus (age-fair): r = 0.349
+
+Answer: Yes - players with more skill moves tend to have higher ratings.
+(Correlation, not cause: skill moves are one part of a player's overall quality.)
+{"verdict": "yes"}
