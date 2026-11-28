@@ -1,0 +1,21 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+
+OVR+ by number of skill moves:
+stars  count    mean  median     sd
+    1    126   64.65    65.0   7.35
+    2    470   64.59    65.0   6.50
+    3    341   68.29    68.0   5.99
+    4     62   73.48    73.0   7.26
+    5      1   86.00    86.0   0.00
+
+1-2 stars: n=596, mean OVR=64.60
+4-5 stars: n=63, mean OVR=73.68
+Gap (4-5 minus 1-2): +9.08 OVR points
+
+All players: Spearman rho=+0.305, permutation p=0.0005 (2000 shuffles, one-sided)
+Outfield only (dropped 118 likely keepers): rho=+0.365, p=0.0005
+Age-adjusted OVR: rho=+0.329, p=0.0005
+
+Answer: YES. Players with more skill moves tend to have higher overall ratings, and the trend is unlikely to be chance.
+(Correlation, not causation: better players may simply be given more skill moves.)
+{"verdict": "yes"}
