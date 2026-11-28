@@ -1,0 +1,20 @@
+reference players: 1000   reports checked: 100   columns: 44
+threshold: score > 4.00 (99th pct of clean reference players)
+
+ row   score   stat  rules  odd cell                value   expect  notes
+  27  216.48 116.48  100.0  Sprint Speed              690     69.1  Sprint Speed=690 impossible (0..99)
+   7  193.59  93.59  100.0  Composure                 580     51.9  Composure=580 impossible (0..99)
+  49  130.09  30.09  100.0  DRI                       -59     61.1  DRI=-59 impossible (0..99)
+   4  122.46  22.46  100.0  Age-                      104     25.7  Age-=104 impossible (14..50)
+   1  106.28   6.28  100.0  Age-                        4     24.2  Age-=4 impossible (14..50)
+  73  104.44   4.44  100.0  Skill moves                -1      1.0  Skill moves=-1 impossible (1..5)
+  94   46.68  12.35   34.3  OVR+                       99     69.4  OVR+=99 outside seen range 48..89
+  74   40.08   5.74   34.3  OVR+                       99     78.9  OVR+=99 outside seen range 48..89
+  61    9.75   9.75    0.0  Finishing                  47      7.3  
+  36    6.42   6.42    0.0  Crossing                    4     51.7  
+
+reports over threshold: 11 (showing up to 10, most suspicious first)
+Note: stat = worst cell's oddness (min of regression-residual z and
+      nearest-neighbour z); rules = penalty from hard checks;
+      expect = mean of that column among the most similar players.
+{"suspects": [27, 7, 49, 4, 1, 73, 94, 74, 61, 36]}
