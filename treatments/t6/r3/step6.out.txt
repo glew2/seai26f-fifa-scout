@@ -1,0 +1,8 @@
+rule (all must hold):
+  Dribbling >= 80
+  Age- <= 29
+  PAC >= 68
+                           n     OVR     Age     d2h
+all players             1000   66.43   25.61   0.551
+players matching rule     30   79.53   24.63   0.309
+{"rule": [["Dribbling", ">=", 80], ["Age-", "<=", 29], ["PAC", ">=", 68]]}
