@@ -1,0 +1,14 @@
+Most suspicious reports (worst column vs value expected from other stats):
+rank   row               column    value  expected   score
+   1    27         Sprint Speed    690.0      67.9   271.7
+   2    49                  DRI    -59.0      58.9   113.0
+   3     7            Composure    580.0      54.5    87.7
+   4     4                 Age-    104.0      27.8    22.0
+   5    61            Finishing     47.0       7.7    18.3
+   6    94                 OVR+     99.0      71.8    12.2
+   7    74                 OVR+     99.0      78.9     9.0
+   8    86                  SHO     64.0      55.5     8.8
+   9    40          Positioning      4.0      50.0     8.3
+  10    36             Crossing      4.0      43.2     7.9
+(score = distance from expected value, in typical model errors; real players rarely exceed ~4)
+{"suspects": [27, 49, 7, 4, 61, 94, 74, 86, 40, 36]}
