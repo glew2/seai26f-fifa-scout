@@ -1,0 +1,13 @@
+Loaded 1000 players; labels bought: 50
+Low-rated: OVR+ <= 64.0 (n=19), mean OVR 59.4 vs 67.1 overall
+Stats most to blame (OVR+ points lost, gap in SDs vs typical player):
+  Reactions             -2.54 pts   gap -1.07 SD
+  DRI                   -1.02 pts   gap -0.64 SD
+  PAS                   -0.75 pts   gap -0.71 SD
+  Jumping               -0.71 pts   gap -0.67 SD
+  PHY                   -0.52 pts   gap -0.77 SD
+  Composure             -0.43 pts   gap -0.73 SD
+  DEF                   -0.39 pts   gap -0.51 SD
+  SHO                   -0.32 pts   gap -0.40 SD
+Answer: low-rated players are held back mostly by weak Reactions, DRI, PAS.
+{"stats": ["Reactions", "DRI", "PAS"]}
