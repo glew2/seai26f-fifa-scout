@@ -1,0 +1,34 @@
+Labels spent: 50 (25 method, 25 random)
+
+Method picks:
+   row   OVR   Age   d2h
+   354    76    23  0.24
+    21    82    25  0.32
+    96    88    26  0.38
+   748    70    25  0.45
+   393    86    27  0.45
+   119    84    27  0.45
+   895    72    26  0.46
+   916    68    24  0.46
+   735    66    22  0.48
+   480    66    23  0.49
+mean OVR=75.80 mean Age=24.80
+
+Random picks:
+   row   OVR   Age   d2h
+   819    72    24  0.35
+   645    69    22  0.38
+   721    68    21  0.40
+   151    70    25  0.45
+    11    72    26  0.46
+   519    65    18  0.49
+   624    65    22  0.51
+   693    71    27  0.53
+   222    69    27  0.57
+   388    61    18  0.59
+mean OVR=68.20 mean Age=23.00
+
+median d2h: method=0.450 random=0.489
+cohen=0.69 cliffs=0.32 ks=0.89
+Statistically same? false. Method beats random? yes
+{"verdict": "yes", "picks": [354, 21, 96, 748, 393, 119, 895, 916, 735, 480]}
