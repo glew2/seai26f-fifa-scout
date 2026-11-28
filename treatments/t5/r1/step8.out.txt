@@ -1,0 +1,21 @@
+players: 1000   model features: 37   trainable stats: 34
+method: local ridge on 150 nearest players, 20 bootstrap fits; try +5 on one stat (max 99)
+global model, OVR gain per +5: Reactions +2.05, Jumping +1.78, GK Handling +1.22, GK Diving +0.50, Ball Control +0.48
+(one global answer for everyone; the local fits below are per player)
+
+  row  OVR  Age  work on              now   +OVR stable  runners-up
+    8   59   20  Reactions             62  +1.13   100%  Ball Control +0.68, Short Passing +0.51
+  263   60   19  Reactions             55  +0.89   100%  Standing Tackle +0.45, Interceptions +0.43
+  311   75   20  Reactions             75  +0.62    55%  Ball Control +0.56, Shot Power +0.55
+  398   59   20  Reactions             61  +0.80    75%  Short Passing +0.62, Ball Control +0.53
+  433   63   20  Ball Control          68  +0.74    80%  Reactions +0.61, Short Passing +0.50
+  443   54   20  Reactions             45  +0.83   100%  Heading Accuracy +0.49, Ball Control +0.40
+  466   68   20  Reactions             69  +0.81    45%  Short Passing +0.78, Ball Control +0.70
+  477   65   20  Reactions             65  +1.07   100%  Short Passing +0.63, Ball Control +0.61
+  501   55   18  Reactions             55  +0.89   100%  Standing Tackle +0.56, Interceptions +0.42
+  899   58   20  Reactions             41  +0.63    50%  Ball Control +0.58, Crossing +0.58
+
++OVR = predicted rating gain from +5 on that stat; stable = share of bootstrap fits agreeing.
+Note: this comes from comparing similar players, not from a
+controlled experiment. Treat it as a training priority, not a promise.
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Ball Control", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
