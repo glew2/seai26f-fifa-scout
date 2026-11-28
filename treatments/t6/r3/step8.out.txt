@@ -1,0 +1,15 @@
+Labels spent: 50
+38 columns where a higher stat goes with a higher OVR+
+
+ row  advice                 now   cut  gainOVR
+   8  Vision                  43    68    12.16
+ 263  Long Passing            38    68    12.33
+ 311  Sliding Tackle          21    67    11.00
+ 398  Volleys                 31    64    11.09
+ 433  Sliding Tackle          29    67    11.00
+ 443  Positioning             23    71    13.00
+ 466  Sliding Tackle          42    67    11.00
+ 477  Short Passing           64    73    12.16
+ 501  Vision                  32    68    12.16
+ 899  Reactions               41    60     9.55
+{"advice": {"8": "Vision", "263": "Long Passing", "311": "Sliding Tackle", "398": "Volleys", "433": "Sliding Tackle", "443": "Positioning", "466": "Sliding Tackle", "477": "Short Passing", "501": "Vision", "899": "Reactions"}}
