@@ -1,0 +1,18 @@
+Players: 1000   labels per scout: 50   trials: 20
+scout      rank meanWin  medWin     n
+ours          0    63.4    66.6    20
+random10      2     5.2     5.9    20
+random50      1    56.5    57.5    20
+Ours beats blind random? true   beats random with same labels? true
+   row   OVR  Age    d2h
+   354    76   23  0.204
+   721    68   21  0.306
+   190    72   25  0.345
+   267    67   21  0.346
+   719    69   24  0.351
+   748    70   25  0.377
+    96    88   26  0.379
+   916    68   24  0.381
+   735    66   22  0.400
+   578    66   22  0.400
+{"verdict": "yes", "picks": [354, 721, 190, 267, 719, 748, 96, 916, 735, 578]}
