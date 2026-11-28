@@ -1,0 +1,7 @@
+Labelled 50 players (25 by method, 25 at random)
+                 group   n mean OVR mean Age  OVR - Age
+          our 10 picks  10     84.1     25.3       58.8
+        random players  25     65.7     25.3       40.4
+Difference in mean OVR - Age: +18.40, one-sided permutation p = 0.0002
+Answer: yes - our method picks clearly better young players than random.
+{"verdict": "yes", "picks": [96, 724, 231, 294, 417, 98, 393, 315, 753, 755]}
