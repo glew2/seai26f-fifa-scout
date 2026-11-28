@@ -1,0 +1,29 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv (1000 usable)
+Goalkeepers detected: 7; outfield players: 993
+
+All players: average OVR by skill moves
+ skill     n  mean OVR  median     sd
+     1   126      64.7    65.0    7.3
+     2   470      64.6    65.0    6.5
+     3   341      68.3    68.0    6.0
+     4    62      73.5    73.0    7.2
+     5     1      86.0    86.0    0.0
+  Spearman rho (skill moves vs OVR) = +0.305, permutation p = 0.0005
+  Age-adjusted partial correlation    = +0.350, permutation p = 0.0005
+
+Outfield players only: average OVR by skill moves
+ skill     n  mean OVR  median     sd
+     1   119      64.8    65.0    7.3
+     2   470      64.6    65.0    6.5
+     3   341      68.3    68.0    6.0
+     4    62      73.5    73.0    7.2
+     5     1      86.0    86.0    0.0
+  Spearman rho (skill moves vs OVR) = +0.303, permutation p = 0.0005
+  Age-adjusted partial correlation    = +0.347, permutation p = 0.0005
+
+Conclusion:
+  Yes. Among outfield players, more skill moves go with a higher overall
+  rating (rho = +0.30), and the link holds after accounting for age.
+  Note: this is an association; skilful players tend to be better overall,
+  not proof that tricks themselves raise the rating.
+{"verdict": "yes"}
