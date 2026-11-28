@@ -1,0 +1,7 @@
+Loaded 1000 players; 27 are future stars (age <= 23, age-adjusted OVR z >= 1.5).
+Rule of thumb (all must hold):
+  Dribbling >= 78
+  Age- <= 23
+  Vision >= 63
+Rule picks 12 players, 12 of them real stars: precision 100%, recall 44%, F1 0.62.
+{"rule": [["Dribbling", ">=", 78], ["Age-", "<=", 23], ["Vision", ">=", 63]]}
