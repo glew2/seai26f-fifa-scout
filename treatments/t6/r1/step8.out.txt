@@ -1,0 +1,14 @@
+Labelled players: 50
+
+  row  OVR+   guess  work on               +pts newGuess    gain
+    8    59    61.2  Reactions               10    66.7   +5.43
+  263    60    59.7  Jumping                 10    63.6   +3.85
+  311    75    73.5  GK Diving               10    73.5   +0.00
+  398    59    62.2  Reactions               10    67.7   +5.43
+  433    63    64.3  Reactions               10    67.2   +2.83
+  443    54    53.8  Jumping                 10    60.7   +6.83
+  466    68    68.2  Ball Control            10    72.7   +4.50
+  477    65    63.1  Reactions               10    68.8   +5.75
+  501    55    53.7  Jumping                 10    61.4   +7.75
+  899    58    60.1  Weak foot                2    61.1   +1.00
+{"advice": {"8": "Reactions", "263": "Jumping", "311": "GK Diving", "398": "Reactions", "433": "Reactions", "443": "Jumping", "466": "Ball Control", "477": "Reactions", "501": "Jumping", "899": "Weak foot"}}
