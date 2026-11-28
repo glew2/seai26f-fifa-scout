@@ -1,0 +1,22 @@
+players: 1000   OVR mean 66.4 sd 7.0   Age mean 25.6 sd 4.6
+best trade-offs (Pareto front over OVR+ high, Age- low): 11 players
+
+   row   Age   OVR     d2h   wins
+   128    17    69   0.248   70.5
+   971    18    70   0.212   78.1
+   432    19    74   0.111   99.8
+   795    19    74   0.111   99.8
+   311    20    75   0.110  100.0
+   588    21    77   0.119   98.2
+   294    22    82   0.147   92.1
+   231    24    85   0.251   69.9
+   724    24    85   0.251   69.9
+    96    26    88   0.379   42.4
+   417    32    89   0.647  -14.9
+
+Read down the list: each older player is only there because he is
+rated higher than every younger player. No one off this list is both
+younger-or-same-age and higher-or-same-rated than someone on it.
+Note: d2h = distance to heaven (0 best); wins = % of gap from median
+      player to best player closed.
+{"front": [96, 128, 231, 294, 311, 417, 432, 588, 724, 795, 971]}
