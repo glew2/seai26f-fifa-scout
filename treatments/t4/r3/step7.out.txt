@@ -1,0 +1,18 @@
+Loaded 1000 players.
+Best trade-offs: no other player is both better-rated and as young (or younger).
+
+  Row  Age  OVR
+  128   17   69
+  971   18   70
+  432   19   74
+  795   19   74
+  311   20   75
+  588   21   77
+  294   22   82
+  231   24   85
+  724   24   85
+   96   26   88
+  417   32   89
+
+11 players on the trade-off front.
+{"front": [128, 971, 432, 795, 311, 588, 294, 231, 724, 96, 417]}
