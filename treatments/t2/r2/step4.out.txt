@@ -1,0 +1,5 @@
+Bar for a closer look: age <= 23 and z-surplus >= 2.10
+  row  age  OVR  z-surplus
+  135   22   80       2.44  <- worth a closer look
+Flagged 1 of 200 reports.
+{"flagged": [135]}
