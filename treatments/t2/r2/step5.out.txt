@@ -1,0 +1,14 @@
+Low-rated = OVR+ <= 62 (266 of 1000 players); they average -8.5 OVR points below everyone.
+Columns that pull them down most (model-based share of the gap):
+              column  their gap   OVR/pt   share
+           Reactions      -10.0    0.273   -2.73
+                 DRI       -7.2    0.237   -1.72
+                 PAS       -7.6    0.182   -1.39
+        Ball Control      -10.6    0.102   -1.08
+    Heading Accuracy       -9.2    0.090   -0.82
+                 PHY       -7.8    0.084   -0.65
+           Composure      -11.0    0.056   -0.62
+       Short Passing       -9.9    0.058   -0.57
+       Def Awareness       -8.9    0.040   -0.36
+         Skill moves       -0.3    1.073   -0.35
+{"stats": ["Reactions", "DRI", "PAS"]}
