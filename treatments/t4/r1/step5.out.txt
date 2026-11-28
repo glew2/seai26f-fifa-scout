@@ -1,0 +1,14 @@
+Labelled 50 players (budget 50). Low-rated = OVR+ <= 63 (13 players) vs rest (37 players, mean OVR 69.8 vs 57.9).
+                stat  low mean  rest mean  gap(sd)    rho   blame
+           Reactions      52.8       65.9     1.43   0.90    1.28
+                 DRI      55.4       67.2     1.28   0.79    1.01
+         GK Handling      61.6       66.1     1.84   0.50    0.91
+           GK Diving      63.5       67.6     1.57   0.55    0.86
+         GK Reflexes      64.1       68.4     1.56   0.54    0.85
+          GK Kicking      61.0       65.0     1.49   0.55    0.82
+                 PHY      57.8       69.4     1.18   0.69    0.82
+                 PAS      51.8       62.5     1.11   0.73    0.81
+      GK Positioning      62.3       66.2     1.38   0.55    0.76
+                 SHO      46.5       61.3     1.07   0.63    0.67
+Answer: low-rated players fall shortest on Reactions, DRI, GK Handling.
+{"stats": ["Reactions", "DRI", "GK Handling"]}
