@@ -1,0 +1,24 @@
+players: 1000   OVR mean 66.4 sd 7.0   Age mean 25.6 sd 4.6
+future star = best 10% by d2h (high OVR+, young Age-): d2h <= 0.328, 102 players
+searched 670 candidate conditions over 43 columns (OVR+ excluded)
+
+Rule of thumb (all must hold):
+  1. Age- <= 25
+  2. Reactions >= 67
+  3. Short Passing >= 67
+
+data          n flagged  stars precision   recall    base    lift
+train       666      52     42     80.8%    70.0%    9.0%    9.0x
+test        334      31     23     74.2%    54.8%   12.6%    5.9x
+all        1000      83     65     78.3%    63.7%   10.2%    7.7x
+
+Note: precision = % of flagged players who are stars; recall = % of stars
+      caught; base = star rate overall; lift = precision / base.
+
+Top flagged players (row, OVR, Age, star?):
+  row  795  OVR  74  Age  19  star
+  row  728  OVR  76  Age  21  star
+  row   98  OVR  75  Age  21  star
+  row  144  OVR  73  Age  20  star
+  row  838  OVR  73  Age  20  star
+{"rule": [["Age-", "<=", 25], ["Reactions", ">=", 67], ["Short Passing", ">=", 67]]}
