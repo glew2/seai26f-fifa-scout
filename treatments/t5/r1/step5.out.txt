@@ -1,0 +1,64 @@
+players: 1000   low-rated (OVR <= 62): 266   others: 734
+
+Stats where low-rated players fall short (gap in pooled sd):
+stat                      low   others     gap  cliffs  significant?
+Reactions                52.4     66.1    1.97    0.87  yes
+Composure                47.0     62.0    1.42    0.72  yes
+Jumping                  56.4     69.9    1.26    0.62  yes
+PHY                      57.8     68.4    1.24    0.63  yes
+PAS                      51.0     61.4    1.22    0.64  yes
+DRI                      56.3     66.1    1.20    0.67  yes
+Shot Power               48.7     61.4    1.08    0.58  yes
+Short Passing            49.5     63.0    0.98    0.62  yes
+Long Passing             44.5     57.6    0.96    0.54  yes
+Stamina                  52.6     66.9    0.92    0.56  yes
+Vision                   45.8     57.5    0.92    0.53  yes
+Ball Control             47.9     62.4    0.88    0.64  yes
+Long Shots               35.6     50.5    0.81    0.48  yes
+SHO                      46.8     57.2    0.80    0.47  yes
+GK Positioning           62.8     64.9    0.79    0.25  yes
+
+Tree on P(low-rated) (the d2h column = fraction low-rated; lower is better):
+    n   d2h     OVR+     Age-
+ 1000  0.27    66.43    25.61  
+  604  0.03    70.27    26.86  Reactions >  60
+  348  0.00     72.2    27.09  |  PAS >  61
+▲   3  0.00    74.33    31.67  |  |  PAC <= 44
+  345  0.00    72.19    27.05  |  |  PAC >  44
+▲   4  0.00    72.75    31.25  |  |  |  PAC <= 47
+▲ 341  0.00    72.18       27  |  |  |  PAC >  47
+  256  0.08    67.65    26.54  |  PAS <= 61
+  122  0.00    69.14    27.61  |  |  DEF >  61
+▲   4  0.00     70.5    32.75  |  |  |  PAC <= 35
+▲ 118  0.00    69.09    27.43  |  |  |  PAC >  35
+  134  0.15    66.29    25.57  |  |  DEF <= 61
+▲  73  0.00    68.71    26.79  |  |  |  SHO >  62
+   61  0.33    63.39     24.1  |  |  |  SHO <= 62
+  396  0.62    60.58    23.71  Reactions <= 60
+  157  0.32    63.86    25.27  |  Reactions >  56
+   35  0.00    66.34    26.46  |  |  SHO >  63
+▲   3  0.00    64.67       30  |  |  |  PAC <= 59
+▲  32  0.00     66.5    26.13  |  |  |  PAC >  59
+  122  0.41    63.15    24.93  |  |  SHO <= 63
+   70  0.21    64.16     25.2  |  |  |  Jumping >  64
+   52  0.67    61.79    24.58  |  |  |  Jumping <= 64
+  239  0.82    58.42    22.69  |  Reactions <= 56
+   48  0.40    62.83    23.65  |  |  Ball Control >  61
+   38  0.24    63.55    23.82  |  |  |  Jumping >  45
+▼  10  1.00     60.1       23  |  |  |  Jumping <= 45
+  191  0.93    57.31    22.45  |  |  Ball Control <= 61
+   80  0.83    59.54    23.86  |  |  |  PHY >  60
+▼ 111  1.00     55.7    21.42  |  |  |  PHY <= 60
+
+Top 3 blamed stats, gap within age bands (controls for age):
+stat                     0-21    22-25    26-29    30-99
+Reactions                1.79     1.81     1.47     2.07
+Composure                1.43     1.51     1.15     1.04
+Jumping                  0.94     1.32     0.73     0.95
+
+Answer: low-rated players (OVR <= 62) are held back most by Reactions, Composure, Jumping.
+  Reactions: low-rated avg 52.4 vs others 66.1 (1.97 sd lower)
+  Composure: low-rated avg 47.0 vs others 62.0 (1.42 sd lower)
+  Jumping: low-rated avg 56.4 vs others 69.9 (1.26 sd lower)
+Note: association, not cause; ratings are built partly from these stats.
+{"stats": ["Reactions", "Composure", "Jumping"]}
