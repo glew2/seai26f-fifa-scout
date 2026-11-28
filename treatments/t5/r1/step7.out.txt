@@ -1,0 +1,30 @@
+coverage phase: labelled 20 (spent 20 of 50)
+
+round 1:
+  OVR+  model ridge lam=3    LOO MAE 1.85 (n=20)
+  Age-  model ridge lam=1    LOO MAE 2.69 (n=20)
+  labelled 10 more (spent 30 of 50)
+
+round 2:
+  OVR+  model ridge lam=10   LOO MAE 2.23 (n=30)
+  Age-  model ridge lam=10   LOO MAE 2.90 (n=30)
+  labelled 10 more (spent 40 of 50)
+
+round 3:
+  OVR+  model ridge lam=10   LOO MAE 1.92 (n=40)
+  Age-  model ridge lam=3    LOO MAE 2.50 (n=40)
+  labelled 10 more (spent 50 of 50)
+
+Best trade-offs between quality and youth (50 labelled players, 6 on the front):
+youngest first; each step older buys a higher rating
+   row   OVR+   Age-
+   432     74     19
+    98     75     21
+   926     81     22
+    21     82     25
+    96     88     26
+   417     89     32
+
+all labelled: mean OVR 71.9, mean age 25.1
+labels spent 50 of 50
+{"front": [432, 98, 926, 21, 96, 417]}
