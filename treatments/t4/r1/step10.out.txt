@@ -1,0 +1,7 @@
+Labelled 50 players (budget 50): 40 for the method, 10 for a random baseline.
+   group  mean OVR  mean Age  mean score
+  method      79.7      24.4        1.64
+  random      66.8      25.8       -0.26
+Score difference = 1.90, one-sided permutation p = 0.0002
+Answer: yes - the method's picks are clearly better than random picks.
+{"verdict": "yes", "picks": [294, 231, 253, 393, 755, 14, 109, 843, 310, 246]}
