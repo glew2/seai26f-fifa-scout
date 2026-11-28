@@ -1,0 +1,31 @@
+labelled 50 players (spent 50 of 50)
+OVR+ range 51..89; 'low-rated' = OVR+ <= 64 (16 low, 34 rest)
+
+stats where low-rated players fall furthest behind (blame = mean of delta, rho):
+  stat                   blame   delta     rho  meanLow meanRest  differ?
+  Reactions               0.83    0.80    0.86     54.6     68.4  yes
+  Composure               0.70    0.65    0.75     46.7     62.0  yes
+  Long Passing            0.66    0.67    0.65     38.5     59.9  yes
+  PAS                     0.60    0.59    0.62     51.2     63.5  yes
+  Short Passing           0.59    0.58    0.60     46.9     63.9  yes
+  Aggression              0.57    0.63    0.50     40.3     60.6  yes
+  PHY                     0.56    0.57    0.56     56.8     69.3  yes
+  Jumping                 0.52    0.49    0.54     57.7     69.4  yes
+  Interceptions           0.51    0.55    0.47     31.4     52.4  yes
+  DRI                     0.50    0.48    0.53     58.9     66.4  yes
+  DEF                     0.49    0.51    0.48     40.1     56.7  yes
+  Ball Control            0.48    0.47    0.48     47.7     60.4  yes
+
+least to blame (low-rated players are not behind here):
+  Acceleration            0.17    0.19    0.15     56.9     61.2
+  Agility                 0.17    0.20    0.14     54.6     60.1
+  Balance                 0.17    0.19    0.14     58.1     61.2
+  Sprint Speed            0.17    0.17    0.16     57.3     61.7
+
+ezr best cuts on the labelled players (target OVR+):
+  split 1: Reactions <= 74 -> mean OVR 65.4 (n=41) | > 74 -> mean OVR 82.3 (n=9)
+  split 2 (weak side): Reactions <= 58 -> mean OVR 60.6 (n=15) | > 58 -> mean OVR 68.1 (n=26)
+
+Answer: low-rated players are low-rated mostly because of weak Reactions, Composure and Long Passing.
+labels spent 50 of 50
+{"stats": ["Reactions", "Composure", "Long Passing"]}
