@@ -1,0 +1,8 @@
+Loaded 1000 players; labels bought: 50
+Best trade-offs (no labelled player is both better-rated and younger):
+  (youngest first: each step up in age buys a higher rating)
+  row   23  OVR  59.0  Age 18.0
+  row  432  OVR  74.0  Age 19.0
+  row  588  OVR  77.0  Age 21.0
+3 players on the front, out of 50 labelled.
+{"front": [23, 432, 588]}
