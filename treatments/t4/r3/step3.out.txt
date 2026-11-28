@@ -1,0 +1,14 @@
+Loaded 1000 players.
+
+Skill moves  Players  Mean OVR  Median OVR
+          1      126      64.7        65.0
+          2      470      64.6        65.0
+          3      341      68.3        68.0
+          4       62      73.5        73.0
+          5        1      86.0        86.0
+
+Spearman correlation, skill moves vs OVR: rho = 0.305, p = 0.0005
+Same, with OVR adjusted for age:          rho = 0.329, p = 0.0005
+
+Answer: yes - players with more skill moves tend to have higher ratings (a moderate link).
+{"verdict": "yes"}
