@@ -1,0 +1,9 @@
+Labelled 50 players (budget 50).
+skill moves    n  mean OVR
+          1   15      68.1
+          2   19      63.5
+          3   14      67.9
+          4    2      77.5
+Spearman rho(skill moves, OVR) = 0.10  (95% CI -0.20..0.41), one-sided permutation p = 0.2449
+Answer: no - no reliable link between skill moves and ratings.
+{"verdict": "no"}
