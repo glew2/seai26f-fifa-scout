@@ -1,0 +1,21 @@
+Loaded 1000 players with 44 columns.
+Expected OVR(age) = -0.0633*age^2 + 4.014*age + 6.45
+Residual spread (robust sd): 5.26
+Young cutoff: age <= 23  (360 players)
+
+Top unusually good young players (best first):
+rank   row  age  OVR  expOVR  +over      z
+   1   294   22   82    64.1  +17.9   3.40
+   2   926   22   81    64.1  +16.9   3.21
+   3   753   22   80    64.1  +15.9   3.02
+   4   219   22   79    64.1  +14.9   2.83
+   5   588   21   77    62.8  +14.2   2.69
+   6   432   19   74    59.9  +14.1   2.69
+   7   795   19   74    59.9  +14.1   2.69
+   8   311   20   75    61.4  +13.6   2.58
+   9   728   21   76    62.8  +13.2   2.50
+  10    14   23   78    65.3  +12.7   2.41
+
+Pareto front (no one both better and younger), by age:
+  row 128 (age 17, OVR 69), row 971 (age 18, OVR 70), row 432 (age 19, OVR 74), row 311 (age 20, OVR 75), row 588 (age 21, OVR 77), row 294 (age 22, OVR 82), row 231 (age 24, OVR 85), row 96 (age 26, OVR 88), row 417 (age 32, OVR 89)
+{"picks": [294, 926, 753, 219, 588, 432, 795, 311, 728, 14]}
