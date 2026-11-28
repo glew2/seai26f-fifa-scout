@@ -20,8 +20,8 @@ no usage limit is hit.
 
 | Rounds | Who |
 |---|---|
-| 1 to 3 | Grant (running first) |
-| the rest, up to 10 | agreed with Grant before starting (for example a teammate takes 6 to 10) |
+| 1 to 3 | teammate 1, the repo owner (running first) |
+| the rest, up to 10 | teammate 2, or whoever has usage left, agreed with teammate 1 before starting (for example 6 to 10) |
 
 Only run your own rounds. Two people running the same round would create
 clashing files and tags. If you want to take over someone else's round, ask
@@ -47,7 +47,7 @@ exists, someone has started that run.
    - Mac/Linux: install Lua 5.1 so `lua5.1` or `lua` is on the PATH.
    - If the interpreter is somewhere else, set `LUA` to its full path.
    - Check it: `lua -v` (or the full path) should print `Lua 5.1...`.
-   - If you cannot get Lua 5.1 working, tell Grant and use the "No Lua"
+   - If you cannot get Lua 5.1 working, tell teammate 1 and use the "No Lua"
      command below. Do not swap in another Lua version.
 4. **Claude Code CLI**, logged in to your Claude Pro account (`claude` on the
    PATH; run `claude` once by hand if it has never been logged in).
@@ -68,13 +68,13 @@ python scripts/run_ladder.py --scratch ../scout-test --rounds 99 --treatments t2
 
 You should see two steps with `runs: yes, answer: yes` and about **1,500 to
 3,000 tokens in**, and **no line starting with `WARNING`**. If you see a
-WARNING, or tens of thousands of input tokens, stop and tell Grant before
+WARNING, or tens of thousands of input tokens, stop and tell teammate 1 before
 running real rounds. Then delete `../scout-test`.
 
 ## Run your rounds
 
 ```bash
-python scripts/run_ladder.py --rounds 6-10     # use the rounds agreed with Grant
+python scripts/run_ladder.py --rounds 6-10     # use the rounds agreed with teammate 1
 ```
 
 That is the whole job. The script:
@@ -94,7 +94,7 @@ exact same command again. Finished steps are skipped and it picks up where it
 left off. If a run's LLM call fails for a reason other than a usage limit, the
 script skips the rest of that run and moves on; rerunning the command retries it.
 
-**No Lua** (only if Grant agreed): run the four Python treatments, and Grant
+**No Lua** (only if teammate 1 agreed): run the four Python treatments, and teammate 1
 will run t5 and t6 for your rounds.
 ```bash
 python scripts/run_ladder.py --rounds 6-10 --treatments t1,t2,t3,t4
@@ -109,9 +109,9 @@ git push origin main --tags                # share your commits and tags
 ```
 
 Everyone's runs write to different files, so `git pull --rebase` should never
-conflict. If it does, stop and tell Grant rather than resolving it by hand.
+conflict. If it does, stop and tell teammate 1 rather than resolving it by hand.
 
-Then send Grant the `--summary` table and `results/limits.csv` (if it exists).
+Then send teammate 1 the `--summary` table and `results/limits.csv` (if it exists).
 
 ## Do not
 
