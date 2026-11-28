@@ -1,0 +1,14 @@
+Loaded 1000 pool players and 100 suspect reports; labels bought: 0
+Suspicion = worst standardized surprise in any one stat; flag if > 7.2 (pool's 99th percentile)
+Most suspicious reports:
+  report   1  score  423.8  PAS                  = 670 (pool range 27-89)
+  report  27  score  341.5  Sprint Speed         = 690 (pool range 15-95)
+  report   4  score  197.1  Sliding Tackle       = 760 (pool range 9-87)
+  report   7  score  121.4  Composure            = 580 (pool range 15-87)
+  report  94  score   75.6  PHY                  = -76 (pool range 35-87)
+  report  49  score   48.5  DRI                  = 5 (pool range 32-91)
+  report  74  score   24.0  Balance              = -82 (pool range 20-93)
+  report  61  score   20.9  Finishing            = 47 (pool range 4-90)
+  report  86  score    8.4  SHO                  = 64 (pool range 20-85)
+  report  40  score    8.2  Positioning          = 4 (pool range 4-89)
+{"suspects": [1, 27, 4, 7, 94, 49, 74, 61, 86, 40]}
