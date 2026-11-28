@@ -1,0 +1,25 @@
+Loaded 1000 players from ..\..\..\data\fifa1000.csv
+5-fold CV MAE of linear ridge by lambda: 0.1:1.703, 1:1.701, 3:1.697, 10:1.696, 30:1.707, 100:1.776
+Chosen lambda=10
+
+Low-rated = bottom 25% (OVR <= 62): 266 players; rest: 734 players
+Actual OVR gap (low minus rest): -11.55; explained by model: -10.63
+
+Stats most to blame (OVR points lost vs the rest):
+rank stat                   blame  weight  low avg  rest avg   corr   top3
+   1 Reactions               3.76    2.53     52.4      66.1   0.88  20/20
+   2 DRI                     1.92    1.81     56.3      66.1   0.67  20/20
+   3 PAS                     1.69    1.57     51.0      61.4   0.69  20/20
+   4 Ball Control            1.32    1.62     47.9      62.4   0.45   0/20
+   5 Heading Accuracy        0.95    1.38     43.0      55.5   0.37   0/20
+   6 Composure               0.89    0.74     47.0      62.0   0.69   0/20
+   7 PHY                     0.87    0.80     57.8      68.4   0.57   0/20
+   8 Short Passing           0.84    0.93     49.5      63.0   0.52   0/20
+   9 SHO                     0.50    0.67     46.8      57.2   0.46   0/20
+  10 Skill moves             0.47    0.81      2.0       2.5   0.33   0/20
+  11 Jumping                 0.42    0.38     56.4      69.9   0.58   0/20
+  12 PAC                     0.38    0.75     63.8      69.1   0.29   0/20
+
+Answer: low-rated players are held back most by Reactions, DRI, PAS.
+(blame = ridge weight x how far below the rest the low group sits; an association, not proof of cause.)
+{"stats": ["Reactions", "DRI", "PAS"]}
