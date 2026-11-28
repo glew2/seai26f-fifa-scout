@@ -1,0 +1,60 @@
+loaded 1000 players, 42 free columns
+labelled the 10 youngsters (spent=10)
+labelled neighbours too (spent=30)
+labelled 50 players in total (spent=50 of 50)
+
+per youngster: local model, then +5 points on each stat (cap 99):
+row    8  OVR 59  Age 20  (lambda 30, weighted LOO MAE 2.27, fit 60.4)
+     1. Reactions            now  62.0  predicted OVR gain +0.84
+     2. GK Reflexes          now  66.7  predicted OVR gain +0.56
+     3. GK Positioning       now  64.4  predicted OVR gain +0.50
+row  263  OVR 60  Age 19  (lambda 30, weighted LOO MAE 2.92, fit 60.3)
+     1. Reactions            now  55.0  predicted OVR gain +0.86
+     2. GK Reflexes          now  66.7  predicted OVR gain +0.71
+     3. GK Positioning       now  64.4  predicted OVR gain +0.64
+row  311  OVR 75  Age 20  (lambda 30, weighted LOO MAE 2.34, fit 71.9)
+     1. Reactions            now  75.0  predicted OVR gain +1.02
+     2. GK Reflexes          now  66.7  predicted OVR gain +0.73
+     3. GK Positioning       now  64.4  predicted OVR gain +0.64
+row  398  OVR 59  Age 20  (lambda 30, weighted LOO MAE 2.94, fit 63.7)
+     1. Reactions            now  61.0  predicted OVR gain +0.87
+     2. GK Reflexes          now  66.7  predicted OVR gain +0.55
+     3. GK Positioning       now  64.4  predicted OVR gain +0.47
+row  433  OVR 63  Age 20  (lambda 30, weighted LOO MAE 2.65, fit 61.0)
+     1. Reactions            now  62.0  predicted OVR gain +0.94
+     2. GK Reflexes          now  66.7  predicted OVR gain +0.72
+     3. GK Positioning       now  64.4  predicted OVR gain +0.63
+row  443  OVR 54  Age 20  (lambda 3, weighted LOO MAE 3.15, fit 54.4)
+     1. GK Diving            now  65.9  predicted OVR gain +2.06
+     2. GK Positioning       now  64.4  predicted OVR gain +1.85
+     3. Reactions            now  45.0  predicted OVR gain +1.25
+row  466  OVR 68  Age 20  (lambda 30, weighted LOO MAE 2.38, fit 67.1)
+     1. Reactions            now  69.0  predicted OVR gain +0.91
+     2. GK Reflexes          now  66.7  predicted OVR gain +0.54
+     3. GK Positioning       now  64.4  predicted OVR gain +0.50
+row  477  OVR 65  Age 20  (lambda 10, weighted LOO MAE 2.50, fit 66.3)
+     1. Reactions            now  65.0  predicted OVR gain +1.18
+     2. GK Reflexes          now  66.7  predicted OVR gain +0.68
+     3. GK Diving            now  65.9  predicted OVR gain +0.63
+row  501  OVR 55  Age 18  (lambda 30, weighted LOO MAE 3.24, fit 58.7)
+     1. Reactions            now  55.0  predicted OVR gain +0.88
+     2. GK Reflexes          now  66.7  predicted OVR gain +0.79
+     3. GK Positioning       now  64.4  predicted OVR gain +0.73
+row  899  OVR 58  Age 20  (lambda 30, weighted LOO MAE 2.47, fit 57.3)
+     1. Reactions            now  41.0  predicted OVR gain +0.85
+     2. GK Reflexes          now  66.7  predicted OVR gain +0.62
+     3. GK Positioning       now  64.4  predicted OVR gain +0.56
+
+answer: the one stat each youngster should work on
+  row    8 -> Reactions
+  row  263 -> Reactions
+  row  311 -> Reactions
+  row  398 -> Reactions
+  row  433 -> Reactions
+  row  443 -> GK Diving
+  row  466 -> Reactions
+  row  477 -> Reactions
+  row  501 -> Reactions
+  row  899 -> Reactions
+total labels spent: 50 of 50
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "GK Diving", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
