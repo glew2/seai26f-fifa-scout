@@ -1,0 +1,29 @@
+reference players: 1000   columns: 44   reports checked: 100
+cell score = miss / usual model error (reference 99th pct of row max: 7.36)
+a report is suspect when its worst cell scores above 7.36
+
+  row   score  worst column            value  expected  why
+   27  342.98  PAC                        69     391.1  inconsistent with other stats
+       324.41  DEF                        65     377.4  inconsistent with other stats (may be knock-on)
+    7  142.11  Composure                 580      53.6  outside 1..99
+        22.86  Vision                     62     172.4  inconsistent with other stats (may be knock-on)
+    4  116.60  Age-                      104      28.1  outside 15..50
+   49  112.70  DRI                       -59      59.1  outside 1..99
+       104.47  Dribbling                  59    -140.8  inconsistent with other stats (may be knock-on)
+    1  104.64  Age-                        4      25.2  outside 15..50
+   73  102.29  Skill moves                -1       0.8  outside 1..5
+   61   22.64  Finishing                  47       8.4  inconsistent with other stats
+        20.87  SHO                        61      77.5  inconsistent with other stats (may be knock-on)
+   94   12.61  OVR+                       99      72.9  beyond reference range 48..89
+   86    9.89  SHO                        64      56.2  inconsistent with other stats
+         8.59  Finishing                   5      19.7  inconsistent with other stats (may be knock-on)
+   74    9.32  OVR+                       99      79.7  beyond reference range 48..89
+
+Least suspicious reports, for contrast:
+    5    1.20  OVR+                
+   15    1.27  Volleys             
+   55    1.39  Reactions           
+
+suspects: 10 of 100 reports. Check the listed cell first; a typo in one
+stat can also make its neighbours look slightly off.
+{"suspects": [27, 7, 4, 49, 1, 73, 61, 94, 86, 74]}
