@@ -1,0 +1,15 @@
+Loaded 1000 base players; checking 100 new reports.
+Score = worst z-score (per-column vs base data, or OVR vs model; model residual sd 2.07). Flag if > 5.
+rank   row   score  reason
+   1     7    41.8  Composure = 580 (typical 58 +/- 12)  <- likely entry error
+   2    27    40.4  Sprint Speed = 690 (typical 64 +/- 16)  <- likely entry error
+   3     4    17.1  Age- = 104 (typical 26 +/- 5)  <- likely entry error
+   4    49    13.2  DRI = -59 (typical 64 +/- 9)  <- likely entry error
+   5    94    12.6  OVR 99 vs ~73 expected from stats  <- likely entry error
+   6    74     9.3  OVR 99 vs ~80 expected from stats  <- likely entry error
+   7    73     5.3  GK Diving = 52 (typical 66 +/- 3)  <- likely entry error
+   8     1     4.7  Age- = 4 (typical 26 +/- 5)
+   9    81     4.1  GK Kicking = 52 (typical 63 +/- 3)
+  10    59     3.6  GK Handling = 55 (typical 64 +/- 2)
+7 reports exceed the flag level.
+{"suspects": [7, 27, 4, 49, 94, 74, 73, 1, 81, 59]}
