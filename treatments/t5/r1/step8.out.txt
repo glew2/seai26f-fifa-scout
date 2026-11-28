@@ -1,0 +1,54 @@
+labelled 50 players (spent 50 of 50)
+
+ridge penalty by leave-one-out MAE (OVR+):
+  lam=1    MAE 1.86
+  lam=3    MAE 1.89
+  lam=10   MAE 2.01
+  lam=30   MAE 2.14
+  lam=100  MAE 2.38
+  baseline (mean) MAE 4.53; chosen lam=1
+
+advice per youngster (gain = predicted OVR rise from +10 points, capped at 99):
+row    8  OVR 59  age 20  keeper    model fit 59.1
+    1. GK Handling          now 63.91  gain +0.00
+    2. GK Kicking           now 63.02  gain +0.00
+    3. GK Positioning       now 64.39  gain +0.00
+row  263  OVR 60  age 19  keeper    model fit 59.8
+    1. GK Reflexes          now 66.75  gain +0.00
+    2. GK Positioning       now 64.39  gain +0.00
+    3. GK Handling          now 63.91  gain +0.00
+row  311  OVR 75  age 20  keeper    model fit 74.3
+    1. GK Handling          now 63.91  gain +0.00
+    2. GK Reflexes          now 66.75  gain +0.00
+    3. GK Positioning       now 64.39  gain -0.00
+row  398  OVR 59  age 20  keeper    model fit 60.6
+    1. GK Diving            now 65.88  gain +0.00
+    2. GK Reflexes          now 66.75  gain +0.00
+    3. GK Positioning       now 64.39  gain +0.00
+row  433  OVR 63  age 20  keeper    model fit 62.7
+    1. GK Reflexes          now 66.75  gain +0.00
+    2. GK Kicking           now 63.02  gain +0.00
+    3. GK Diving            now 65.88  gain +0.00
+row  443  OVR 54  age 20  keeper    model fit 52.8
+    1. GK Handling          now 63.91  gain +0.00
+    2. GK Diving            now 65.88  gain +0.00
+    3. GK Positioning       now 64.39  gain +0.00
+row  466  OVR 68  age 20  keeper    model fit 67.6
+    1. GK Diving            now 65.88  gain +0.00
+    2. GK Reflexes          now 66.75  gain +0.00
+    3. GK Handling          now 63.91  gain +0.00
+row  477  OVR 65  age 20  keeper    model fit 64.8
+    1. GK Positioning       now 64.39  gain +0.00
+    2. GK Kicking           now 63.02  gain -0.00
+    3. GK Diving            now 65.88  gain -0.00
+row  501  OVR 55  age 18  keeper    model fit 55.6
+    1. GK Diving            now 65.88  gain +0.00
+    2. GK Reflexes          now 66.75  gain +0.00
+    3. GK Handling          now 63.91  gain +0.00
+row  899  OVR 58  age 20  keeper    model fit 58.3
+    1. GK Positioning       now 64.39  gain +0.00
+    2. GK Handling          now 63.91  gain +0.00
+    3. GK Diving            now 65.88  gain +0.00
+
+labels spent 50 of 50
+{"advice": {"8": "GK Handling", "263": "GK Reflexes", "311": "GK Handling", "398": "GK Diving", "433": "GK Reflexes", "443": "GK Handling", "466": "GK Diving", "477": "GK Positioning", "501": "GK Diving", "899": "GK Positioning"}}
