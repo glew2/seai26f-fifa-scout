@@ -1,0 +1,19 @@
+Loaded 1000 known players from ..\..\..\data\fifa1000.csv
+Checking 100 reports from ..\..\..\data\suspect_reports.csv
+Consistency models: each of 44 columns predicted from the others (ridge, lambda=1)
+Suspicious if a hard error is found or the max |z| >= 23.44 (known players' 99.5% quantile = 23.44)
+
+rank  row    score  most likely wrong
+   1   73     HARD  Skill moves=-1 outside whole number 1-5
+   2   49     HARD  DRI=-59 outside 1-99
+   3    4     HARD  Age-=104 outside 14-45
+   4   27     HARD  Sprint Speed=690 outside 1-99
+   5    7     HARD  Composure=580 outside 1-99
+   6    1     HARD  Age-=4 outside 14-45
+   7   61     31.8  SHO=61 but the other stats suggest ~78 (z=-31.8)
+                   next: Finishing z=+30.1, GK Handling z=+27.1
+
+7 suspicious report(s) out of 100.
+Most consistent reports (lowest scores) for comparison: row 48 (1.6), row 15 (1.3), row 5 (1.2)
+(A flag means 'double-check this entry', not proof of an error.)
+{"suspects": [73, 49, 4, 27, 7, 1, 61]}
