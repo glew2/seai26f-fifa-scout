@@ -1,0 +1,34 @@
+Pool: 1000 players; suspect reports: 100; free columns: 42
+Bar (p99 of pool row scores): 1.81; pool rows above it: 10
+
+ row  score           worst stat   value expected  reason
+   1 112.47                  PAS   670.0     68.0  out of valid range  <- suspect
+  27  85.33         Sprint Speed   690.0     68.8  out of valid range  <- suspect
+   4  76.10       Sliding Tackle   760.0     75.6  out of valid range  <- suspect
+   7  58.10            Composure   580.0     53.9  out of valid range  <- suspect
+  74  18.20              Balance   -82.0     77.2  out of valid range  <- suspect
+  94  17.60                  PHY   -76.0     76.3  out of valid range  <- suspect
+  49  12.26                  DRI     5.0     59.1  breaks links to other stats  <- suspect
+  73  11.10     Heading Accuracy   -11.0     19.9  out of valid range  <- suspect
+  61   4.90            Finishing    47.0      8.5  breaks links to other stats  <- suspect
+  36   2.68             Crossing     4.0     43.7  breaks links to other stats  <- suspect
+  40   2.65          Positioning     4.0     48.6  breaks links to other stats  <- suspect
+  83   1.96      Standing Tackle    19.0      2.8  breaks links to other stats  <- suspect
+  86   1.93           Long Shots     5.0     28.0  breaks links to other stats  <- suspect
+  11   1.76        Short Passing    44.0     25.0  breaks links to other stats
+  76   1.57           Aggression    32.0      1.3  breaks links to other stats
+
+Suspect reports (most suspicious first): [1, 27, 4, 7, 74, 94, 49, 73, 61, 36]
+  row 1: PAS=670 (expected ~68); Crossing=60 (expected ~1520); Short Passing=74 (expected ~757)
+  row 27: Sprint Speed=690 (expected ~69); PAC=69 (expected ~396); DEF=65 (expected ~386)
+  row 4: Sliding Tackle=760 (expected ~76); DEF=77 (expected ~148); PAC=53 (expected ~120)
+  row 7: Composure=580 (expected ~54); Reactions=55 (expected ~134); Curve=44 (expected ~113)
+  row 74: Balance=-82 (expected ~77); DRI=79 (expected ~70); Dribbling=77 (expected ~91)
+  row 94: PHY=-76 (expected ~76); Stamina=89 (expected ~-219); Aggression=66 (expected ~-253)
+  row 49: DRI=5 (expected ~59); Dribbling=59 (expected ~-34); Ball Control=61 (expected ~-24)
+  row 73: Heading Accuracy=-11 (expected ~20); Jumping=45 (expected ~28); Strength=41 (expected ~63)
+  row 61: Finishing=47 (expected ~9); Shot Power=45 (expected ~-9); SHO=61 (expected ~78)
+  row 36: Crossing=4 (expected ~44); PAS=51 (expected ~44)
+Note: a high score means the stats disagree with each other the way a typo would; an unusual but real player can also score high.
+Labels used: 0 / 50
+{"suspects": [1, 27, 4, 7, 74, 94, 49, 73, 61, 36]}
