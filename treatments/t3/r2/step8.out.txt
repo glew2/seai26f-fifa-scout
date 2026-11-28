@@ -1,0 +1,77 @@
+Loaded 1000 players; model uses 37 detailed columns (summary scores PAC, SHO, PAS, DRI, DEF, PHY left out).
+Model check: 5-fold CV MAE = 1.17 OVR points.
+
+Expected OVR gain from +10 points of training in one stat (averaged over +1..+10 and 5 models):
+
+Row 8: age 20, OVR 59 (model 59.6)
+  1. Reactions            now  62.0  expected gain +2.91
+  2. Ball Control         now  59.0  expected gain +1.11
+  3. Crossing             now  56.0  expected gain +0.91
+  -> Work on Reactions.
+
+Row 263: age 19, OVR 60 (model 59.1)
+  1. Reactions            now  55.0  expected gain +2.16
+  2. Ball Control         now  58.0  expected gain +1.69
+  3. Sliding Tackle       now  54.0  expected gain +0.62
+  -> Work on Reactions.
+
+Row 311: age 20, OVR 75 (model 74.7)
+  1. Reactions            now  75.0  expected gain +3.09
+  2. Ball Control         now  75.0  expected gain +1.14
+  3. Short Passing        now  62.0  expected gain +0.20
+  -> Work on Reactions.
+
+Row 398: age 20, OVR 59 (model 60.1)
+  1. Reactions            now  61.0  expected gain +1.91
+  2. Ball Control         now  60.0  expected gain +1.25
+  3. Jumping              now  64.0  expected gain +0.66
+  -> Work on Reactions.
+
+Row 433: age 20, OVR 63 (model 63.2)
+  1. Reactions            now  62.0  expected gain +1.87
+  2. Ball Control         now  68.0  expected gain +0.97
+  3. Composure            now  58.0  expected gain +0.73
+  -> Work on Reactions.
+
+Row 443: age 20, OVR 54 (model 54.5), goalkeeper
+  1. GK Handling          now  63.9  expected gain +2.15
+  2. Reactions            now  45.0  expected gain +1.88
+  3. GK Positioning       now  64.4  expected gain +0.60
+  -> Work on GK Handling.
+
+Row 466: age 20, OVR 68 (model 67.9)
+  1. Reactions            now  69.0  expected gain +2.53
+  2. Ball Control         now  72.0  expected gain +1.47
+  3. Short Passing        now  69.0  expected gain +1.05
+  -> Work on Reactions.
+
+Row 477: age 20, OVR 65 (model 65.6)
+  1. Reactions            now  65.0  expected gain +2.63
+  2. Ball Control         now  64.0  expected gain +1.26
+  3. Crossing             now  60.0  expected gain +0.86
+  -> Work on Reactions.
+
+Row 501: age 18, OVR 55 (model 55.8), goalkeeper
+  1. Reactions            now  55.0  expected gain +3.24
+  2. GK Handling          now  63.9  expected gain +2.21
+  3. Standing Tackle      now  55.0  expected gain +0.85
+  -> Work on Reactions.
+
+Row 899: age 20, OVR 58 (model 58.0)
+  1. Ball Control         now  63.0  expected gain +0.56
+  2. Reactions            now  41.0  expected gain +0.53
+  3. Crossing             now  52.0  expected gain +0.51
+  -> Work on Ball Control.
+
+Answer: for each youngster, the single stat whose improvement the model expects to lift his OVR the most:
+  row 8: Reactions
+  row 263: Reactions
+  row 311: Reactions
+  row 398: Reactions
+  row 433: Reactions
+  row 443: GK Handling
+  row 466: Reactions
+  row 477: Reactions
+  row 501: Reactions
+  row 899: Ball Control
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "GK Handling", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Ball Control"}}
