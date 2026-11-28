@@ -1,0 +1,6 @@
+Labelled 50 players (budget 50). Star = top 10% predicted score.
+Rule: Dribbling >= 72 AND PAC >= 74 AND Dribbling >= 79
+Pool: rule matches 36 players; precision 0.97, recall 0.35, F1 0.51
+Labelled players matching rule: 2, mean OVR 77.5, mean Age 23.0
+Labelled players not matching: 48, mean OVR 66.2, mean Age 25.9
+{"rule": [["Dribbling", ">=", 72], ["PAC", ">=", 74], ["Dribbling", ">=", 79]]}
