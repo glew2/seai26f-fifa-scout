@@ -1,0 +1,13 @@
+Loaded 1000 players; labels bought: 49
+Best stat to train per youngster (predicted OVR+ gain from +0.5 SD in that stat):
+  row    8  OVR  59.0  Age 20.0  -> Reactions          (Reactions +3.99, Composure +0.42, Ball Control +0.33)
+  row  263  OVR  60.0  Age 19.0  -> Reactions          (Reactions +0.89, Composure +0.47, Penalties +0.40)
+  row  311  OVR  75.0  Age 20.0  -> Reactions          (Reactions +1.79, Ball Control +0.37, Composure +0.34)
+  row  398  OVR  59.0  Age 20.0  -> Reactions          (Reactions +3.79, Penalties +0.48, Composure +0.40)
+  row  433  OVR  63.0  Age 20.0  -> Reactions          (Reactions +2.79, Composure +0.37, Penalties +0.32)
+  row  443  OVR  54.0  Age 20.0  -> Reactions          (Reactions +1.06, Penalties +0.48, Composure +0.47)
+  row  466  OVR  68.0  Age 20.0  -> Reactions          (Reactions +1.46, Penalties +0.48, Ball Control +0.43)
+  row  477  OVR  65.0  Age 20.0  -> Reactions          (Reactions +1.65, Penalties +0.37, Composure +0.36)
+  row  501  OVR  55.0  Age 18.0  -> Reactions          (Reactions +1.16, Penalties +0.53, Composure +0.51)
+  row  899  OVR  58.0  Age 20.0  -> Reactions          (Reactions +0.55, Composure +0.39, Penalties +0.35)
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
