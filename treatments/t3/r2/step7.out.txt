@@ -1,0 +1,25 @@
+Loaded 1000 players; 1000 have both OVR+ and age.
+Age range 17-39, OVR range 48-89.
+
+Best trade-offs (no other player is both at least as good and at least as young),
+from youngest to oldest:
+  row  age  OVR  +OVR  +yrs  OVR/yr  note
+  128   17   69                      youngest
+  971   18   70    +1    +1    1.00  
+  432   19   74    +4    +1    4.00  
+  795   19   74                      
+  311   20   75    +1    +1    1.00  
+  588   21   77    +2    +1    2.00  
+  294   22   82    +5    +1    5.00  
+  231   24   85    +3    +2    1.50  
+  724   24   85                      
+   96   26   88    +3    +2    1.50  knee (most balanced)
+  417   32   89    +1    +6    0.17  best OVR
+
+Near misses (second layer, 10 players):
+  row 515 (age 17, OVR 63), row 293 (age 18, OVR 69), row 600 (age 19, OVR 72), row 698 (age 20, OVR 74), row 743 (age 20, OVR 74), row 728 (age 21, OVR 76), row 926 (age 22, OVR 81), row 919 (age 24, OVR 82), row 315 (age 26, OVR 84), row 131 (age 27, OVR 88)
+
+Answer:
+  11 players form the best trade-off list. Going from the youngest (age 17, OVR 69) to the best (age 32, OVR 89), each extra year buys more rating. Every other player is beaten by someone on this list.
+  The most balanced pick is row 96 (age 26, OVR 88).
+{"front": [128, 971, 432, 795, 311, 588, 294, 231, 724, 96, 417]}
