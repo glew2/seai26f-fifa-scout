@@ -1,0 +1,4 @@
+  File "C:\Users\glewi\development\CSC491\fifa-scout\treatments\t4\r2\step6.py", line 33
+    for t in np.unique(np.round(np.quantile(v, np.linspace(0.05, 0.95, 19))))):
+                                                                             ^
+SyntaxError: unmatched ')'
