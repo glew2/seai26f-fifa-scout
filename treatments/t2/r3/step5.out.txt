@@ -1,0 +1,15 @@
+Loaded 1000 players. Low-rated = bottom 25% (250 players, OVR <= 62).
+OVR points the low-rated would gain if one stat were typical (model-based):
+rank stat                    low mean  others  OVR gain
+   1 Reactions                   52.0    65.9     +3.78
+   2 DRI                         55.9    66.0     +2.39
+   3 PAS                         50.5    61.3     +1.95
+   4 Ball Control                47.5    62.2     +1.49
+   5 Heading Accuracy            43.0    55.3     +1.09
+   6 PHY                         57.7    68.2     +0.86
+   7 Composure                   46.6    61.9     +0.85
+   8 Short Passing               49.1    62.9     +0.78
+   9 Skill moves                  2.0     2.5     +0.47
+  10 Def Awareness               38.0    50.0     +0.47
+Answer: low-rated players are held back most by Reactions, DRI, PAS.
+{"stats": ["Reactions", "DRI", "PAS"]}
