@@ -1,0 +1,24 @@
+Players: 1000, free columns: 42, labelled: 50 (oracle spent=50, 7 active rounds)
+Goals: OVR (higher is better) and Age (younger is better).
+Labelled OVR range 50-89, Age range 17-33
+
+Best trade-offs (verified Pareto front, youngest first):
+No other labelled player is both at least as young and at least as good.
+  row   Age   OVR   note
+  128    17    69   youngest top pick
+  432    19    74   +5 OVR for +2 yr
+  588    21    77   +3 OVR for +2 yr
+  294    22    82   +5 OVR for +1 yr
+  231    24    85   +3 OVR for +2 yr
+   96    26    88   +3 OVR for +2 yr
+  417    32    89   +1 OVR for +6 yr
+
+Worth labelling next (predicted only, not on the list):
+  row  803: pred OVR 82.6, pred Age 27.2, chance to join the front 24%
+  row  919: pred OVR 82.6, pred Age 26.0, chance to join the front 22%
+  row  949: pred OVR 82.1, pred Age 26.8, chance to join the front 22%
+  row  386: pred OVR 74.6, pred Age 23.9, chance to join the front 21%
+  row  228: pred OVR 74.6, pred Age 24.7, chance to join the front 19%
+
+Note: the front uses verified labels only; with 50 labels some front players may still be undiscovered.
+{"front": [128, 432, 588, 294, 231, 96, 417]}
