@@ -1,0 +1,20 @@
+Labelled players: 50
+ Skill moves    n meanOVR     sd
+           1   13    65.8    7.9
+           2   12    61.6    6.1
+           3   12    71.8    5.3
+           4   12    74.8    5.9
+           5    1    86.0    0.0
+
+Ranks by median OVR+ (0 = best; ties share a rank):
+  sm=1   rank 3
+  sm=2   rank 4
+  sm=3   rank 2
+  sm=4   rank 1
+  sm=5   rank 0
+
+Low tricks (1-2): n=25 mean OVR 63.8
+High tricks (4-5): n=13 mean OVR 75.7
+cohen 1.69  cliffs 0.79  ks 1.79  -> statistically different
+Answer: yes, more skill moves go with higher ratings.
+{"verdict": "yes"}
