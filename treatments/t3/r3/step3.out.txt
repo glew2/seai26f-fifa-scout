@@ -1,0 +1,33 @@
+Loaded 1000 players with OVR+, Skill moves and Age- from ..\..\..\data\fifa1000.csv
+
+--- All players: 1000 players ---
+stars     n  mean OVR  median     sd
+    1   126     64.65    65.0   7.35
+    2   470     64.59    65.0   6.50
+    3   341     68.29    68.0   5.99
+    4    62     73.48    73.0   7.26
+    5     1     86.00    86.0   0.00
+Spearman rho = +0.305  (95% bootstrap CI +0.246 .. +0.367, permutation p = 0.0002)
+Raw slope: +2.95 OVR points per extra skill-move star
+Age-adjusted: partial r = +0.350 (permutation p = 0.0002), slope = +2.75 OVR per star
+
+Detected 125 likely goalkeepers (robustness check excludes them)
+--- Outfield players only: 875 players ---
+stars     n  mean OVR  median     sd
+    1     1     48.00    48.0   0.00
+    2   470     64.59    65.0   6.50
+    3   341     68.29    68.0   5.99
+    4    62     73.48    73.0   7.26
+    5     1     86.00    86.0   0.00
+Spearman rho = +0.349  (95% bootstrap CI +0.289 .. +0.406, permutation p = 0.0002)
+Raw slope: +4.22 OVR points per extra skill-move star
+Age-adjusted: partial r = +0.371 (permutation p = 0.0002), slope = +3.61 OVR per star
+
+Conclusion:
+  Raw link positive & significant: True
+  Still positive & significant after controlling for age: True
+  (Robustness, outfield only: positive & significant = True, rho = +0.349)
+  -> Yes: each extra skill-move star goes with about +2.8 OVR points, even at the same age.
+(done in 6.0s)
+
+{"verdict": "yes"}
