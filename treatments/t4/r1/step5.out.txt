@@ -1,0 +1,17 @@
+Players: 1000; 'low-rated' means OVR <= 62 (266 players)
+Gap = how many std devs the low-rated group trails everyone else
+
+                stat  low mean   others    gap
+           Reactions      52.4     66.1  -1.97
+           Composure      47.0     62.0  -1.43
+                 PAS      51.0     61.4  -1.27
+                 PHY      57.8     68.4  -1.25
+                 DRI      56.3     66.1  -1.24
+             Jumping      56.4     69.9  -1.24
+          Shot Power      48.7     61.4  -1.13
+       Short Passing      49.5     63.0  -0.97
+              Vision      45.8     57.5  -0.97
+        Long Passing      44.5     57.6  -0.97
+
+(These are associations: low-rated players are weakest here.)
+{"stats": ["Reactions", "Composure", "PAS"]}
