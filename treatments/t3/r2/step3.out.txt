@@ -1,0 +1,25 @@
+Players: 1000. Skill move levels in the data (free column):
+  1 star(s):  126 players
+  2 star(s):  470 players
+  3 star(s):  341 players
+  4 star(s):   62 players
+  5 star(s):    1 players
+
+Labelled 50 players (oracle spent=50), spread across levels, random within each level.
+
+stars labelled  mean OVR    sd  min  max
+    1       13      66.8   6.2   56   74
+    2       12      64.7   6.6   55   76
+    3       12      69.3   6.4   61   82
+    4       12      75.2   6.2   65   85
+    5        1      86.0   0.0   86   86
+
+Spearman rank correlation (skill moves vs OVR): +0.458
+  bootstrap 95% CI: [+0.203, +0.662]
+  one-sided permutation p-value (more stars -> higher OVR): 0.0008
+Population-weighted slope: +3.00 OVR points per extra star (95% CI [+0.96, +5.10])
+Mean OVR at 5 stars minus 1 star(s): +19.2
+
+Answer: Yes - players with more skill moves do tend to have higher overall ratings.
+Note: this is an association, not proof that tricks cause a higher rating.
+{"verdict": "yes"}
