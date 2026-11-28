@@ -1,0 +1,38 @@
+Loaded 1000 players, 43 candidate columns from ..\..\..\data\fifa1000.csv
+'Low-rated' = OVR <= 62 (bottom 25%) -> 266 players; rest mean OVR 69.5 vs low mean 58.0 (gap 11.5)
+  outfield    :  875 players,  216 low-rated
+  goalkeepers :  125 players,   50 low-rated
+  ridge model fit (outfield): CV R^2 = 0.891, CV MAE = 1.79
+  ridge model fit (goalkeepers): CV R^2 = 0.997, CV MAE = 0.34
+
+Stats ranked by blame (OVR points each stat costs a low-rated player, on average):
+rank stat                     blame  low mean  rest mean  effect d
+   1 Reactions                +3.40      52.4       66.1     -1.97
+   2 DRI                      +2.08      56.3       66.1     -1.24
+   3 PAS                      +1.62      51.0       61.4     -1.27
+   4 Ball Control             +1.09      47.9       62.4     -0.87
+   5 Stamina                  +1.04      52.6       66.9     -0.91
+   6 Strength                 +0.99      58.5       68.0     -0.78
+   7 Composure                +0.92      47.0       62.0     -1.43
+   8 SHO                      +0.66      46.8       57.2     -0.83
+   9 Heading Accuracy         +0.66      43.0       55.5     -0.73
+  10 Short Passing            +0.62      49.5       63.0     -0.97
+  11 PAC                      +0.54      63.8       69.1     -0.56
+  12 Jumping                  +0.33      56.4       69.9     -1.24
+     (Age- as control: +0.26 OVR points)
+Model-explained average gap: 10.80 OVR points; top 3 stats account for 7.09
+
+Bootstrap (200 resamples): share of resamples where a stat is in the top 3
+  Reactions               98.5%
+  DRI                     56.0%
+  PAS                     54.5%
+  SHO                     28.5%
+  Ball Control            23.0%
+  Strength                16.0%
+  Short Passing            7.5%
+  Stamina                  6.0%
+
+Answer: low-rated players are low-rated mainly because of weak Reactions, DRI, PAS.
+(done in 5.6s)
+
+{"stats": ["Reactions", "DRI", "PAS"]}
