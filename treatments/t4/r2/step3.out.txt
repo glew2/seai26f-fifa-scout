@@ -1,0 +1,11 @@
+Loaded 1000 players; skill-move levels [1, 2, 3, 4, 5].
+Labels bought: 41
+Skill moves -> mean OVR+ (n labelled, n in data):
+  1 stars: OVR  67.7  (n=10, of 126)
+  2 stars: OVR  63.1  (n=10, of 470)
+  3 stars: OVR  68.8  (n=10, of 341)
+  4 stars: OVR  72.4  (n=10, of 62)
+  5 stars: OVR  86.0  (n= 1, of 1)
+Spearman rho = 0.336, p = 0.0317
+Answer: Yes - more skill moves go with higher ratings.
+{"verdict": "yes"}
