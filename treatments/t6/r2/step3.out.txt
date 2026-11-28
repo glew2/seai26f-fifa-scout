@@ -1,0 +1,13 @@
+group     n  median   mean  rank
+skill1   13      70   67.2     2
+skill2   12      65   64.8     3
+skill3   12      67   68.1     2
+skill4   12      71     72     1
+skill5    1      86     86     0
+
+low skill (1-2): n=25 mean OVR 66.1
+high skill (3-5): n=25 mean OVR 70.7
+cohen 0.65  cliffs 0.31  statistically same? false
+(note: skill moves is linked to position; e.g. keepers mostly have 1)
+labels spent: 50
+{"verdict": "yes"}
