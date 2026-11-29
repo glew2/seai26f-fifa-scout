@@ -1,0 +1,23 @@
+loaded 1000 players, 42 free columns
+diverse phase labelled 25 players
+tuning models on the diverse sample:
+  OVR+  ridge lambda=3    LOO MAE=2.29
+  Age-  ridge lambda=30   LOO MAE=2.99
+  round 1: bought 5 (spent 30 / 50)
+  round 2: bought 5 (spent 35 / 50)
+  round 3: bought 5 (spent 40 / 50)
+  round 4: bought 5 (spent 45 / 50)
+  round 5: bought 5 (spent 50 / 50)
+
+Best trade-offs between rating and youth (50 labelled players checked)
+Nobody else we labelled is both better-rated AND at least as young:
+    row   Age   OVR   PAC   SHO   DRI
+    450    19    61    65    30    52
+    219    22    79    71    37    59
+     21    25    82    85    63    80
+     96    26    88    78    82    87
+(read top to bottom: each step older buys a higher rating)
+
+4 players on the front, 11 Pareto layers among labelled players
+labels spent: 50 / 50
+{"front": [450, 219, 21, 96]}
