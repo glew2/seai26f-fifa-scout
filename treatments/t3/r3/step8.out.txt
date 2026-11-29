@@ -1,0 +1,27 @@
+Loaded 1000 players; 34 trainable candidate stats.
+Labelled 50 players (oracle spent 50).
+
+Predicted OVR gain from +5 in each stat (top 3 per youngster):
+  row    8 (OVR 59, age 20): Ball Control (now 59) +1.44, Reactions (now 62) +0.68, Stamina (now 66) +0.66
+           -> work on Ball Control
+  row  263 (OVR 60, age 19): Ball Control (now 58) +0.82, Stamina (now 58) +0.71, Reactions (now 55) +0.57
+           -> work on Ball Control
+  row  311 (OVR 75, age 20): Ball Control (now 75) +1.03, Reactions (now 75) +0.74, Stamina (now 68) +0.50
+           -> work on Ball Control
+  row  398 (OVR 59, age 20): Ball Control (now 60) +0.87, Reactions (now 61) +0.85, Stamina (now 62) +0.59
+           -> work on Ball Control
+  row  433 (OVR 63, age 20): Ball Control (now 68) +1.26, Reactions (now 62) +1.01, Stamina (now 37) +0.45
+           -> work on Ball Control
+  row  443 (OVR 54, age 20): Ball Control (now 33) +0.82, Stamina (now 54) +0.70, Reactions (now 45) +0.42
+           -> work on Ball Control
+  row  466 (OVR 68, age 20): Ball Control (now 72) +1.26, Reactions (now 69) +0.83, Stamina (now 65) +0.60
+           -> work on Ball Control
+  row  477 (OVR 65, age 20): Ball Control (now 64) +0.99, Reactions (now 65) +0.86, Stamina (now 68) +0.60
+           -> work on Ball Control
+  row  501 (OVR 55, age 18): Ball Control (now 44) +0.81, Stamina (now 54) +0.73, Reactions (now 55) +0.45
+           -> work on Ball Control
+  row  899 (OVR 58, age 20): Ball Control (now 63) +1.25, Reactions (now 41) +0.91, Stamina (now 54) +0.56
+           -> work on Ball Control
+
+Labels used: 50 / 50
+{"advice": {"8": "Ball Control", "263": "Ball Control", "311": "Ball Control", "398": "Ball Control", "433": "Ball Control", "443": "Ball Control", "466": "Ball Control", "477": "Ball Control", "501": "Ball Control", "899": "Ball Control"}}
