@@ -1,0 +1,56 @@
+labels spent: 50
+low-rated: bottom third of labelled players, n=16, OVR+ <= 64
+the rest : n=34, OVR+ 64..89
+
+How far the low-rated players fall behind, per free column
+(cliffs: +1 = low players always below the rest; worst first)
+rank column                lowMed restMed  cliffs  cohen    rho  real gap?
+   1 Reactions               52.0    66.0    0.86   1.77   0.91  YES
+   2 Composure               48.0    62.0    0.79   1.36   0.78  YES
+   3 Jumping                 59.0    74.0    0.78   1.56   0.65  YES
+   4 PHY                     60.0    75.0    0.77   1.66   0.67  YES
+   5 PAS                     51.5    58.5    0.64   1.24   0.64  YES
+   6 Strength                61.5    76.5    0.62   1.02   0.52  YES
+   7 Shot Power              50.0    62.0    0.60   1.18   0.60  YES
+   8 DRI                     55.5    64.5    0.57   1.04   0.53  YES
+   9 Aggression              51.5    68.0    0.54   0.76   0.50  YES
+  10 Stamina                 58.0    71.0    0.53   0.57   0.43  YES
+  11 Short Passing           55.5    63.5    0.51   0.55   0.69  YES
+  12 Heading Accuracy        51.0    65.0    0.49   0.49   0.45  YES
+  13 Long Passing            49.5    58.0    0.47   0.61   0.61  YES
+  14 SHO                     47.5    57.5    0.41   0.86   0.36  YES
+  15 Ball Control            54.5    64.0    0.41   0.39   0.45  YES
+  16 DEF                     50.5    61.5    0.39   0.63   0.47  YES
+  17 Interceptions           48.0    60.0    0.36   0.48   0.41  YES
+  18 Vision                  49.0    54.5    0.33   0.53   0.45  YES
+  19 Positioning             48.0    57.0    0.33   0.38   0.30  YES
+  20 PAC                     64.0    69.0    0.32   0.53   0.27  YES
+  21 Dribbling               53.5    61.0    0.30   0.25   0.31  YES
+  22 Sliding Tackle          49.5    60.5    0.30   0.35   0.36  YES
+  23 Standing Tackle         51.5    61.5    0.30   0.36   0.38  YES
+  24 Def Awareness           48.0    61.5    0.29   0.39   0.38  YES
+  25 Crossing                44.0    53.5    0.27   0.38   0.27  YES
+  26 Sprint Speed            65.0    68.5    0.23   0.25   0.22  YES
+  27 Long Shots              44.0    49.5    0.18   0.24   0.20  no
+  28 Curve                   44.0    45.5    0.13   0.21   0.16  no
+  29 Free Kick Accuracy      38.0    40.5    0.13   0.20   0.03  no
+  30 Finishing               45.0    44.0    0.12   0.23   0.15  no
+  31 GK Handling             63.9    63.9    0.12   0.32   0.16  no
+  32 GK Positioning          64.4    64.4    0.12   0.27   0.15  no
+  33 Volleys                 41.5    39.5    0.09   0.19   0.14  no
+  34 Skill moves              2.0     2.0    0.09   0.10   0.10  no
+  35 Acceleration            61.5    66.0    0.08   0.10   0.04  no
+  36 Penalties               48.0    46.0    0.07   0.11   0.06  no
+  37 GK Kicking              63.0    63.0    0.06   0.26   0.22  no
+  38 GK Reflexes             66.7    66.7    0.00   0.23   0.20  no
+  39 GK Diving               65.9    65.9    0.00   0.17   0.20  no
+  40 Balance                 62.0    62.5   -0.01  -0.01  -0.02  no
+  41 Weak foot                3.0     3.0   -0.02  -0.02   0.08  no
+  42 Agility                 62.0    59.5   -0.05  -0.11  -0.00  no
+
+Answer: low-rated players are low-rated mostly because they are weak at:
+  1. Reactions       low players median 52 vs 66 for the rest (cliffs 0.86)
+  2. Composure       low players median 48 vs 62 for the rest (cliffs 0.79)
+  3. Jumping         low players median 59 vs 74 for the rest (cliffs 0.78)
+(Caveat: based on 50 labelled players; this is association, not cause.)
+{"stats": ["Reactions", "Composure", "Jumping"]}
