@@ -1,0 +1,19 @@
+loaded 1000 players, 42 free columns
+labels spent: 50 (35 by active learning, 15 random)
+stars  : best 12 labelled by d2h, mean OVR 71.0, mean Age 23.0
+others : 38 labelled, mean OVR 67.0, mean Age 25.7
+candidate conditions: 652
+
+Rule of thumb: a player is a likely future star if ALL of these hold:
+  Reactions            >= 65
+  Free Kick Accuracy   <= 42
+  PAC                  >= 60
+
+on the 50 labelled players: 6 stars caught, 0 false alarms, 6 stars missed
+  precision 1.00, recall 0.50, F0.5 0.83 (base rate of stars 0.24)
+  labelled players the rule flags : mean OVR 69.8, mean Age 23.2 (n=6)
+  labelled players it passes over : mean OVR 67.7, mean Age 25.3 (n=44)
+
+across all 1000 players the rule flags 116 (11.6%) for a closer look
+  first flagged rows: 7, 11, 12, 13, 26, 32, 36, 45, 51, 68, 71, 72, 84, 100, 121
+{"rule": [["Reactions", ">=", 65], ["Free Kick Accuracy", "<=", 42], ["PAC", ">=", 60]]}
