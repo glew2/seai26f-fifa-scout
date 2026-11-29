@@ -1,0 +1,14 @@
+Labelled 50 players. Low-rated: 16 players with OVR <= 63; compared with the other 34.
+                stat  shortfall (sd)  corr with OVR
+           Reactions            1.33           0.93
+                 DRI            1.18           0.71
+          GK Kicking            1.11           0.51
+         GK Reflexes            1.09           0.56
+                 PAS            1.09           0.72
+         GK Handling            1.05           0.56
+           GK Diving            1.02           0.56
+      GK Positioning            1.01           0.55
+           Composure            0.91           0.73
+                 PHY            0.71           0.51
+Low-rated players trail most in: Reactions, DRI, GK Kicking.
+{"stats": ["Reactions", "DRI", "GK Kicking"]}
