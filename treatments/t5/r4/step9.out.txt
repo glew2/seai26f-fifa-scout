@@ -1,0 +1,28 @@
+learning normal stat patterns from 1000 players, 42 free columns
+checking 100 suspect reports
+  goalkeeper model:  828 players
+  outfield  model:  172 players
+
+labels spent: 0 (none needed: errors show in the free columns)
+
+most unusual reports (score = robust z of the worst cell; >=50 = impossible value):
+   row    score  worst cell
+     1   1497.2  Crossing = 60, expected ~2476 (outfield pattern)   <- suspect
+     4   1260.0  Sliding Tackle = 760 is outside 0..99   <- suspect
+    27   1190.0  Sprint Speed = 690 is outside 0..99   <- suspect
+     7   1080.0  Composure = 580 is outside 0..99   <- suspect
+    74    582.0  Balance = -82 is outside 0..99   <- suspect
+    94    576.0  PHY = -76 is outside 0..99   <- suspect
+    73    511.0  Heading Accuracy = -11 is outside 0..99   <- suspect
+    49     99.3  Ball Control = 61, expected ~-38 (outfield pattern)   <- suspect
+    61     28.0  Finishing = 47, expected ~8 (goalkeeper pattern)   <- suspect
+    83     12.3  PHY = 64, expected ~76 (goalkeeper pattern)   <- suspect
+    76     11.5  PHY = 64, expected ~76 (goalkeeper pattern)   <- suspect
+    86     10.2  Finishing = 5, expected ~19 (goalkeeper pattern)   <- suspect
+    36      9.6  Crossing = 4, expected ~44 (goalkeeper pattern)   <- suspect
+    40      9.5  Positioning = 4, expected ~49 (goalkeeper pattern)   <- suspect
+    11      8.7  Short Passing = 44, expected ~25 (goalkeeper pattern)   <- suspect
+
+(median worst-cell score over all reports: 2.6; suspect cut-off: 6)
+flagged 10 report(s) as likely data entry errors
+{"suspects": [1, 4, 27, 7, 74, 94, 73, 49, 61, 83]}
