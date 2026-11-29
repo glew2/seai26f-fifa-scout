@@ -1,0 +1,28 @@
+Players in the pool by skill moves:
+  1 stars:  126 players (0 goalkeepers)
+  2 stars:  470 players (281 goalkeepers)
+  3 stars:  341 players (77 goalkeepers)
+  4 stars:   62 players (5 goalkeepers)
+  5 stars:    1 players (0 goalkeepers)
+
+Labelled 50 players (spent 50/50)
+
+OVR by skill moves (labelled sample):
+stars  pool labelled  mean OVR   min   max
+    1   126        9      62.6    56    70
+    2   470       18      63.8    50    81
+    3   341       15      69.6    62    83
+    4    62        7      74.0    58    85
+    5     1        1      86.0    86    86
+
+All labelled players (n=50):
+  pool-weighted slope: +4.32 OVR points per extra skill-move star
+  Spearman rho = +0.525, one-sided permutation p = 0.0002
+
+Outfield players only (n=34):
+  pool-weighted slope: +4.66 OVR points per extra skill-move star
+  Spearman rho = +0.713, one-sided permutation p = 0.0002
+
+Answer: YES - players with more skill moves tend to have higher overall ratings (positive, statistically significant trend).
+Outfield-only check agrees (rho +0.713, p 0.0002).
+{"verdict": "yes"}
