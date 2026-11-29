@@ -1,0 +1,7 @@
+Labelled 50 players; Pareto front has 4 players
+ Row   OVR   Age
+ 417    89    32
+ 131    88    27
+ 219    79    22
+ 311    75    20
+{"front": [417, 131, 219, 311]}
