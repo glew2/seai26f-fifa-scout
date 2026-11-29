@@ -1,0 +1,14 @@
+checked 100 reports against 1000 known players (labels spent: 0)
+
+  row    score  worst stat                value  why
+    1    63.10  PAS                         670  z=63.1
+    7    41.90  Composure                   580  resid=41.9 (peers ~56)
+   27    40.37  Sprint Speed                690  z=40.4
+    4    34.20  Sliding Tackle              760  z=34.2
+   94    14.80  PHY                         -76  resid=14.8 (peers ~69)
+   74    10.13  Balance                     -82  resid=10.1 (peers ~66)
+   49     6.29  DRI                           5  z=6.3
+   73     5.32  GK Diving                    52  z=5.3
+   81     4.07  GK Kicking                   52  z=4.1
+   59     3.58  GK Handling                  55  z=3.6
+{"suspects": [1, 7, 27, 4, 94, 74, 49, 73, 81, 59]}
