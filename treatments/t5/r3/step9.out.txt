@@ -1,0 +1,23 @@
+calibration on 200 normal scout1000 players: 99th pct score = 6.86
+
+checked 100 reports. Most suspicious:
+ row    score  worst column           value typical  notes
+   4     5.40  Acceleration              36      60  Sliding Tackle=760 off the 0..99 scale
+  73     3.50  GK Diving                 52    55.5  Heading Accuracy=-11 off the 0..99 scale
+   7     3.26  Vision                    62    47.5  Composure=580 off the 0..99 scale
+  27     2.70  Penalties                 42      58  Sprint Speed=690 off the 0..99 scale
+   1     2.02  DRI                       76    71.5  PAS=670 off the 0..99 scale
+  74     1.75  Shot Power                83    76.5  Balance=-82 off the 0..99 scale
+  94     1.59  Composure                 59    65.5  PHY=-76 off the 0..99 scale
+  49    25.18  DRI                        5      61  inconsistent with look-alikes
+  36     9.64  Crossing                   4      54  inconsistent with look-alikes
+  40     9.33  Positioning                4    45.5  inconsistent with look-alikes
+  61     8.88  Finishing                 47     7.5  inconsistent with look-alikes
+  91     8.26  PAC                       39    63.5  inconsistent with look-alikes
+  83     6.50  GK Kicking                55    61.5  
+  67     5.80  Dribbling                 34    55.5  
+  11     5.67  Short Passing             44      23  
+
+suspects (hard error, or score > 6.86): 10
+(score = biggest gap between a stat and what its 10 nearest look-alikes suggest, in units of normal gaps.)
+{"suspects": [4, 73, 7, 27, 1, 74, 94, 49, 36, 40]}
