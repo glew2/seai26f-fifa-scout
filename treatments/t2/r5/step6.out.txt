@@ -1,0 +1,9 @@
+Labelled 50 players. Stars (pool top 10% by predicted score): 100
+Rule of thumb - a player looks like a future star if ALL hold:
+  DRI >= 75
+  Long Passing >= 54
+  PAC >= 65
+Pool: rule flags 78 players, 63 of them stars (precision 81%, recall 63%, F1 0.71)
+Labelled players that match rule:   5, mean OVR 79.6, mean Age 24.8
+Labelled players that do not match:  45, mean OVR 65.4, mean Age 26.2
+{"rule": [["DRI", ">=", 75], ["Long Passing", ">=", 54], ["PAC", ">=", 65]]}
