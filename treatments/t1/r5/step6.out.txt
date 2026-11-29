@@ -1,0 +1,21 @@
+Seed round: labelled 26 pool players
+Active round: labelled 8 more (total 34)
+Active round: labelled 8 more (total 42)
+Active round: labelled 8 more (total 50)
+OVR model: lambda=3.0, LOO RMSE 1.73
+Age model: lambda=30.0, LOO RMSE 3.27
+Future stars (top 10% by score): 100 pool players, score >= 0.98
+  best with 1 condition(s): F0.5 = 0.762
+  best with 2 condition(s): F0.5 = 0.783
+  best with 3 condition(s): F0.5 = 0.794
+
+Rule of thumb for a future star (all must hold):
+  DRI >= 78
+  Long Passing >= 59
+  Vision >= 68
+Pool: flags 49 players, 47 are stars (precision 96%, recall 47%, base rate 10%)
+Labelled players matching the rule: 19; mean OVR 81.7, mean Age 25.5
+Labelled players not matching:      31; mean OVR 66.9, mean Age 24.4
+Labelled true stars caught by the rule: 18/23
+Labels used: 50/50
+{"rule": [["DRI", ">=", 78], ["Long Passing", ">=", 59], ["Vision", ">=", 68]]}
