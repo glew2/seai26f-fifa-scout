@@ -1,0 +1,17 @@
+Labelled 50 players: 25 by method, 25 at random
+Method picks:  mean score 1.495, mean OVR 82.3, mean age 24.8
+Random sample: mean OVR 65.6, mean age 25.0
+Random 10-pick score: mean 1.039, 95th percentile 1.129
+Method beats 100.0% of 5000 random 10-player picks
+Rank  Row   OVR   Age  Score
+   1   724    85    24  1.606
+   2    96    88    26  1.592
+   3   919    82    24  1.525
+   4   315    84    26  1.484
+   5    98    75    21  1.479
+   6    21    82    25  1.477
+   7   990    80    24  1.471
+   8   453    83    26  1.457
+   9   784    84    27  1.436
+  10   683    80    25  1.423
+{"verdict": "yes", "picks": [724, 96, 919, 315, 98, 21, 990, 453, 784, 683]}
