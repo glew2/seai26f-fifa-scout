@@ -1,0 +1,16 @@
+Loaded 1000 players, 42 free columns.
+Seed labels bought: 30
+Labels bought: 50 / 50
+Star = top 20% by z(OVR) - z(Age): 200 pool players (mean OVR 75.7, mean age 26.1)
+
+Rule of thumb: a player is a likely future star if ALL hold:
+  Composure >= 60
+  Long Passing >= 56
+  Reactions >= 68
+
+On the 1,000-player pool (model-based targets): matches 224, stars caught 158/200
+  precision 0.71 (base rate 0.20), recall 0.79, F1 0.75
+On the 50 truly labelled players: matches 29, precision 0.83, recall 0.83 (stars among them: 29)
+  Labelled matches: mean OVR 81.2, mean age 27.1
+  Labelled non-matches: mean OVR 63.6, mean age 25.8
+{"rule": [["Composure", ">=", 60], ["Long Passing", ">=", 56], ["Reactions", ">=", 68]]}
