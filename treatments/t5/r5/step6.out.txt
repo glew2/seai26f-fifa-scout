@@ -1,0 +1,30 @@
+loaded 1000 players, 42 free columns
+diverse phase labelled 30 players
+first-pass models:
+  OVR+  ridge lambda=10   LOO MAE=2.41
+  Age-  ridge lambda=10   LOO MAE=2.71
+labels spent: 50 / 50
+final models:
+  OVR+  ridge lambda=1    LOO MAE=1.78
+  Age-  ridge lambda=10   LOO MAE=2.96
+
+star = d2h <= 0.423  (150 of 1000 pool players, the best 15%)
+  depth 1: best F1 so far 0.552
+  depth 2: best F1 so far 0.603
+  depth 3: best F1 so far 0.621
+
+RULE OF THUMB: a future star if ALL of these hold:
+   Heading Accuracy     >= 67
+   Reactions            >= 65
+   Vision               <= 71
+
+on the 1,000-player pool (goals = model guesses, true where labelled):
+  rule picks 127 players; 86 are stars -> precision 68%, recall 57%, F1 0.62
+  base rate of stars: 15%
+
+check on the 50 truly labelled players:
+  rule matches 17; 13 of them are true stars (of 22 stars labelled)
+  matched:     mean OVR+ 77.4, mean Age- 26.4  (n=17)
+  not matched: mean OVR+ 67.2, mean Age- 26.1  (n=33)
+labels spent: 50 / 50
+{"rule": [["Heading Accuracy", ">=", 67], ["Reactions", ">=", 65], ["Vision", "<=", 71]]}
