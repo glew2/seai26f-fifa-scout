@@ -1,0 +1,14 @@
+labels spent: 0
+reports checked: 100; suspect if a cell is > 3 sd from its 10 nearest players
+  row  score  odd column          value
+    1  64.90  PAS                   670  SUSPECT
+    7  44.87  Composure             580  SUSPECT
+   27  42.82  Sprint Speed          690  SUSPECT
+    4  35.99  Sliding Tackle        760  SUSPECT
+   94  17.74  PHY                   -76  SUSPECT
+   74  13.30  Balance               -82  SUSPECT
+   49   8.69  DRI                     5  SUSPECT
+   36   5.12  Crossing                4  SUSPECT
+   73   4.32  Heading Accuracy      -11  SUSPECT
+   93   4.08  Shot Power             21  SUSPECT
+{"suspects": [1, 7, 27, 4, 94, 74, 49, 36, 73, 93]}
