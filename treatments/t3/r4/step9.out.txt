@@ -1,0 +1,23 @@
+Pool: 1000 players; suspect reports: 100; 42 free columns.
+Pool consistency scores: median 0.74, 99th pct 1.81; suspect threshold 1.81
+
+ row   score                column    value  expected  why
+   1  123.75                   PAS      670      67.9  out of range  <-- SUSPECT
+  27  101.34          Sprint Speed      690      68.6  out of range  <-- SUSPECT
+   4   69.83        Sliding Tackle      760      75.2  out of range  <-- SUSPECT
+   7   39.38             Composure      580      54.1  out of range  <-- SUSPECT
+  94   30.51                   PHY      -76      76.3  out of range  <-- SUSPECT
+  74   17.51               Balance      -82      77.1  out of range  <-- SUSPECT
+  49   15.16                   DRI        5      59.1  inconsistent with other stats  <-- SUSPECT
+  73   13.06      Heading Accuracy      -11      20.6  out of range  <-- SUSPECT
+  61    6.14             Finishing       47       8.3  inconsistent with other stats  <-- SUSPECT
+  36    2.96              Crossing        4      43.7  inconsistent with other stats  <-- SUSPECT
+  40    2.91           Positioning        4      48.5  inconsistent with other stats
+  86    2.55                   SHO       64      56.2  inconsistent with other stats
+  83    2.21          Sprint Speed       42      29.5  inconsistent with other stats
+  11    2.19         Short Passing       44      24.5  inconsistent with other stats
+  76    1.93            Aggression       32      -0.2  inconsistent with other stats
+
+Suspect reports found: 10
+Most suspicious: row 1, column 'PAS' (expected about 68).
+{"suspects": [1, 27, 4, 7, 94, 74, 49, 73, 61, 36]}
