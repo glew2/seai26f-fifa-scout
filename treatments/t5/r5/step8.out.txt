@@ -1,0 +1,21 @@
+loaded 1000 players; model uses 34 detailed attributes
+youngsters + look-alikes: 30 labels
+labels spent: 50 / 50
+ridge lambda=10  (LOO MAE of OVR+ = 2.80)
+
+for each youngster: predicted OVR+ gain from +5 points in a stat
+  row  OVR  Age  pos  best stat              gain  2nd                  gain  3rd                  gain   boot
+    8   59   20  out  Reactions             +1.03  Jumping             +0.49  Composure           +0.45    99%
+  263   60   19   GK  Reactions             +1.01  GK Reflexes         +0.72  GK Diving           +0.55    71%
+  311   75   20  out  Reactions             +1.17  Jumping             +0.56  Composure           +0.46   100%
+  398   59   20  out  Reactions             +0.94  Jumping             +0.44  Composure           +0.44   100%
+  433   63   20   GK  Reactions             +1.16  GK Reflexes         +0.79  GK Diving           +0.61    82%
+  443   54   20   GK  Reactions             +1.11  GK Reflexes         +0.92  GK Diving           +0.67    70%
+  466   68   20  out  Reactions             +1.10  Jumping             +0.50  Composure           +0.48   100%
+  477   65   20  out  Reactions             +1.06  Jumping             +0.49  Composure           +0.48   100%
+  501   55   18   GK  Reactions             +1.07  GK Reflexes         +0.85  GK Diving           +0.62    66%
+  899   58   20   GK  Reactions             +1.07  GK Reflexes         +0.74  GK Diving           +0.57    84%
+
+(gain = predicted OVR+ rise; boot = % of bootstrap refits that agree)
+labels spent: 50 / 50
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
