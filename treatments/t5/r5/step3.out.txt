@@ -1,0 +1,31 @@
+loaded 1000 players
+players per skill-moves level (free to read):
+  1 stars:  126 players   mean DRI 65.8
+  2 stars:  470 players   mean DRI 57.7
+  3 stars:  341 players   mean DRI 68.4
+  4 stars:   62 players   mean DRI 75.8
+  5 stars:    1 players   mean DRI 88.0
+
+labels spent: 50 / 50
+
+OVR+ by skill-moves level (labelled sample):
+  stars    n  median    mean   min   max
+      1   13    68.0    65.8    48    78
+      2   12    63.5    61.6    48    68
+      3   12    71.0    71.8    64    83
+      4   12    74.5    74.8    66    82
+      5    1    86.0    86.0    86    86
+
+Spearman rho(skill moves, OVR+) = 0.54   95% bootstrap CI [0.31, 0.73]
+
+ezr ranks (0 = best; same rank = statistically indistinguishable):
+  1 stars  rank 2
+  2 stars  rank 3
+  3 stars  rank 1
+  4 stars  rank 0
+
+low (1-2 stars): n=25 median 64.0 | high (4-5 stars): n=13 median 75.0
+  cohen d=1.69  cliffs=0.79  ks=1.79  -> a real difference
+
+Answer: YES - players with more skill moves have reliably higher ratings.
+{"verdict": "yes"}
