@@ -1,0 +1,13 @@
+Labelled 0 players (none needed). Most suspicious reports:
+ row   score             odd stat    value
+   1  487.65                  PAS    670.0
+  27  312.34         Sprint Speed    690.0
+   4  286.79       Sliding Tackle    760.0
+   7  185.64            Composure    580.0
+  94  171.54                  PHY    -76.0
+  74  121.22              Balance    -82.0
+  73  107.26     Heading Accuracy    -11.0
+  49   41.13                  DRI      5.0
+  61   15.20            Finishing     47.0
+  36    8.22             Crossing      4.0
+{"suspects": [1, 27, 4, 7, 94, 74, 73, 49, 61, 36]}
