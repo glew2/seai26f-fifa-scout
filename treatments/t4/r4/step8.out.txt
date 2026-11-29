@@ -1,0 +1,12 @@
+Labels used: 49
+  row    8  OVR  59.0  Age 20.0  -> work on Composure (44 now); +5 pts gains: Composure +1.35, Reactions +1.13, DRI +0.71
+  row  263  OVR  60.0  Age 19.0  -> work on Composure (48 now); +5 pts gains: Composure +1.31, Reactions +1.12, DRI +0.70
+  row  311  OVR  75.0  Age 20.0  -> work on Composure (56 now); +5 pts gains: Composure +1.15, Reactions +1.06, DRI +0.70
+  row  398  OVR  59.0  Age 20.0  -> work on Composure (55 now); +5 pts gains: Composure +1.49, Reactions +1.16, DRI +0.75
+  row  433  OVR  63.0  Age 20.0  -> work on Composure (58 now); +5 pts gains: Composure +1.16, Reactions +1.06, DRI +0.67
+  row  443  OVR  54.0  Age 20.0  -> work on Composure (44 now); +5 pts gains: Composure +0.96, Reactions +0.96, DRI +0.62
+  row  466  OVR  68.0  Age 20.0  -> work on Composure (63 now); +5 pts gains: Composure +1.36, Reactions +1.12, DRI +0.73
+  row  477  OVR  65.0  Age 20.0  -> work on Composure (66 now); +5 pts gains: Composure +1.37, Reactions +1.13, DRI +0.72
+  row  501  OVR  55.0  Age 18.0  -> work on Composure (53 now); +5 pts gains: Composure +1.13, Reactions +1.04, DRI +0.66
+  row  899  OVR  58.0  Age 20.0  -> work on Composure (59 now); +5 pts gains: Composure +1.31, Reactions +1.12, DRI +0.71
+{"advice": {"8": "Composure", "263": "Composure", "311": "Composure", "398": "Composure", "433": "Composure", "443": "Composure", "466": "Composure", "477": "Composure", "501": "Composure", "899": "Composure"}}
