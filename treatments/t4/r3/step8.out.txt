@@ -1,0 +1,13 @@
+Labelled 50 players to fit the rating model.
+  row        stat to train  pred. OVR+ gain
+    8          Skill moves             2.48
+  263          Skill moves             3.72
+  311          Skill moves             2.48
+  398          Skill moves             3.72
+  433          Skill moves             2.48
+  443          Skill moves             3.72
+  466          Skill moves             3.72
+  477          Skill moves             2.48
+  501          Skill moves             3.72
+  899            Reactions             2.07
+{"advice": {"8": "Skill moves", "263": "Skill moves", "311": "Skill moves", "398": "Skill moves", "433": "Skill moves", "443": "Skill moves", "466": "Skill moves", "477": "Skill moves", "501": "Skill moves", "899": "Reactions"}}
