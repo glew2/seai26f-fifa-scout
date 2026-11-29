@@ -1,0 +1,25 @@
+Loaded 1000 players, 42 free columns.
+Goalkeepers spotted from free columns: 228; outfield players: 772.
+Labelled 50 outfield players (spent=50), stratified by quality.
+OVR among labelled: min 51, median 66, max 79
+Low-rated group: OVR <= 65 (22 players); rest: 28 players.
+Ridge cross-check: lambda=10.0, LOO RMSE=3.42 OVR points.
+
+column                gap(sd)    rho   blame  ridge pts
+Reactions                1.28  +0.91    1.16       1.81
+Composure                1.19  +0.78    0.93       1.49
+Short Passing            1.16  +0.76    0.88       0.77
+Stamina                  1.16  +0.61    0.70       0.46
+Jumping                  1.12  +0.61    0.68       0.40
+Ball Control             0.90  +0.71    0.64       0.20
+PHY                      1.09  +0.59    0.64       0.54
+PAS                      1.02  +0.61    0.62       0.86
+Long Passing             1.08  +0.57    0.61      -0.24
+DRI                      0.80  +0.60    0.48       0.68
+Heading Accuracy         0.86  +0.56    0.48       0.62
+Dribbling                0.77  +0.57    0.44      -0.35
+
+Answer: low-rated outfield players mainly fall short on Reactions, Composure and Short Passing. These are the stats where weak players
+lag furthest behind the rest, and they rise most steadily with rating.
+Labels used: 50 / 50
+{"stats": ["Reactions", "Composure", "Short Passing"]}
