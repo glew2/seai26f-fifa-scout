@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "C:\Users\glewi\AppData\Roaming\Python\Python314\site-packages\sklearn\utils\_tags.py", line 281, in get_tags
+    tags = estimator.__sklearn_tags__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Blend' object has no attribute '__sklearn_tags__'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\glewi\development\CSC491\fifa-scout\treatments\t4\r5\step2.py", line 63, in <module>
+    guesses, mae, lab = guess_ovr()
+                        ~~~~~~~~~^^
+  File "C:\Users\glewi\development\CSC491\fifa-scout\treatments\t4\r5\step2.py", line 56, in guess_ovr
+    cv = cross_val_predict(Blend(), Xs[ids], y, cv=5)
+  File "C:\Users\glewi\AppData\Roaming\Python\Python314\site-packages\sklearn\utils\_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\glewi\AppData\Roaming\Python\Python314\site-packages\sklearn\model_selection\_validation.py", line 1217, in cross_val_predict
+    cv = check_cv(cv, y, classifier=is_classifier(estimator))
+                                    ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\glewi\AppData\Roaming\Python\Python314\site-packages\sklearn\base.py", line 1273, in is_classifier
+    return get_tags(estimator).estimator_type == "classifier"
+           ~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\glewi\AppData\Roaming\Python\Python314\site-packages\sklearn\utils\_tags.py", line 289, in get_tags
+    raise AttributeError(
+    ...<8 lines>...
+    )
+AttributeError: The following error was raised: 'Blend' object has no attribute '__sklearn_tags__'. It seems that there are no classes that implement `__sklearn_tags__` in the MRO and/or all classes in the MRO call `super().__sklearn_tags__()`. Make sure to inherit from `BaseEstimator` which implements `__sklearn_tags__` (or alternatively define `__sklearn_tags__` but we don't recommend this approach). Note that `BaseEstimator` needs to be on the right side of other Mixins in the inheritance order.
