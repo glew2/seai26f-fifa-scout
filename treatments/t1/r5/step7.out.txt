@@ -1,0 +1,20 @@
+Seed round: labelled 20 pool players
+Active round: labelled 6 more (total 26)
+Active round: labelled 6 more (total 32)
+Active round: labelled 6 more (total 38)
+Active round: labelled 6 more (total 44)
+Active round: labelled 6 more (total 50)
+Search models: OVR LOO RMSE 2.03 (lambda=3.0), Age LOO RMSE 3.46 (lambda=30.0)
+
+Best trade-offs between rating and youth (Pareto front, youngest first):
+  row   OVR   Age
+  943    61    18
+  433    63    20
+  162    71    21
+  231    85    24
+  393    86    27
+  755    87    29
+  417    89    32
+Each listed player: nobody labelled is both at least as good and at least as young (and strictly better on one).
+Front size: 7 of 50 labelled players. Labels used: 50/50
+{"front": [943, 433, 162, 231, 393, 755, 417]}
