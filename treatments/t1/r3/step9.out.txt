@@ -1,0 +1,27 @@
+Pool: 1000 players (192 goalkeepers, 808 outfield); one consistency model per group
+Cut-off: suspicion score >= 5.66 (pool 99th percentile, at least 5.0)
+
+Checked 100 reports; 12 score above the cut-off.
+rank  row type   score  reason
+   1    1  OUT  1649.8  PAS = 670 is outside 1..99
+                       Crossing = 60 but its other stats suggest ~2691 (z -1549.8)
+   2   27  OUT   928.2  Sprint Speed = 690 is outside 1..99
+                       Sprint Speed = 690 but its other stats suggest ~69 (z +828.2)
+   3   94  OUT   490.5  PHY = -76 is outside 1..99
+                       Stamina = 89 but its other stats suggest ~-462 (z +390.5)
+   4    4  OUT   357.1  Sliding Tackle = 760 is outside 1..99
+                       Sliding Tackle = 760 but its other stats suggest ~75 (z +257.1)
+   5    7  OUT   226.2  Composure = 580 is outside 1..99
+                       Composure = 580 but its other stats suggest ~55 (z +126.2)
+   6   49  OUT   177.1  DRI = 5 far outside pool range 32..91
+                       Dribbling = 59 but its other stats suggest ~-52 (z +147.1)
+   7   74  OUT   133.3  Balance = -82 is outside 1..99
+                       Balance = -82 but its other stats suggest ~80 (z -33.3)
+   8   73   GK   110.7  Heading Accuracy = -11 is outside 1..99
+                       Jumping = 45 but its other stats suggest ~31 (z +10.7)
+   9   36  OUT    22.8  Crossing = 4 but its other stats suggest ~43 (z -22.8)
+  10   61   GK    15.2  Finishing = 47 but its other stats suggest ~9 (z +15.2)
+
+A high score means the row contains a value its other stats cannot explain. Check these reports with the source before using them.
+Labels used: 0 (only free stats were needed)
+{"suspects": [1, 27, 94, 4, 7, 49, 74, 73, 36, 61]}
