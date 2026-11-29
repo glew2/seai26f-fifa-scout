@@ -1,0 +1,13 @@
+Labelled 50 players. Predicted OVR gain from +5 in one stat:
+  row  pred OVR       best stat   gain
+    8      61.7             DRI   1.96
+  263      60.4             DRI   1.96
+  311      69.3             DRI   2.85
+  398      64.0             DRI   1.96
+  433      57.1             DRI   1.96
+  443      52.8             DRI   1.96
+  466      66.6             DRI   2.85
+  477      66.6             DRI   2.85
+  501      56.0             DRI   1.96
+  899      58.4             DRI   1.96
+{"advice": {"8": "DRI", "263": "DRI", "311": "DRI", "398": "DRI", "433": "DRI", "443": "DRI", "466": "DRI", "477": "DRI", "501": "DRI", "899": "DRI"}}
