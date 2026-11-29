@@ -1,0 +1,29 @@
+Loaded 1000 players, 42 free columns.
+Random arm: 15 players labelled.
+Method seeds labelled: 10
+Method arm: 35 players labelled. Total labels: 50 / 50
+
+Method's top picks (verified labels):
+rank   row    OVR   Age   score
+   1   294   82.0  22.0    2.43
+   2    96   88.0  26.0    2.24
+   3   432   74.0  19.0    2.11
+   4   588   77.0  21.0    2.02
+   5   698   74.0  20.0    1.86
+   6   743   74.0  20.0    1.86
+   7   838   73.0  20.0    1.73
+   8   393   86.0  27.0    1.73
+   9   386   75.0  22.0    1.50
+  10   784   84.0  27.0    1.46
+
+                           group   n  mean OVR  mean Age  mean score
+                    method picks  10      78.7      22.4        1.90
+                  random players  15      67.4      24.0       -0.00
+
+Score gap (method - random): +1.90
+Permutation test p-value (one-sided): 0.0001
+Random teams of 10: 95th pct mean score 0.58; chance a random team does as well: 0.0001
+Tougher baseline (best 10 of 35 random labels): mean score ~1.53; chance it does as well: 0.1143
+
+Answer: yes - the scouting method finds clearly better, younger players than random picking.
+{"verdict": "yes", "picks": [294, 96, 432, 588, 698, 743, 838, 393, 386, 784]}
