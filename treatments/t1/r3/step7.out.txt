@@ -1,0 +1,35 @@
+Exploration labelled: 20 players
+  round 1: 719 players could still reach the front; labelled 6, total 26
+  round 2: 662 players could still reach the front; labelled 6, total 32
+  round 3: 513 players could still reach the front; labelled 6, total 38
+  round 4: 390 players could still reach the front; labelled 6, total 44
+  round 5: 296 players could still reach the front; labelled 6, total 50
+Labelled 50 pool players (budget 50)
+Final models:
+  OVR+: chosen position ratings, lambda=3.0, LOO RMSE=2.190
+  Age-: chosen all stats, lambda=30.0, LOO RMSE=3.714
+
+Best trade-offs between rating and age (youngest first).
+Each player: nobody labelled is both better and younger.
+  row    OVR   Age  note
+  511   63.0  19.0  youngest on the front
+  112   65.0  21.0  
+  738   71.0  22.0  
+  430   72.0  23.0  
+  191   72.0  23.0  
+  959   76.0  24.0  
+   21   82.0  25.0  
+   96   88.0  26.0  
+  417   89.0  32.0  highest rated on the front
+  511 -> 112: +2 years buys +2.0 OVR (1.0 OVR per year)
+  112 -> 738: +1 years buys +6.0 OVR (6.0 OVR per year)
+  738 -> 430: +1 years buys +1.0 OVR (1.0 OVR per year)
+  191 -> 959: +1 years buys +4.0 OVR (4.0 OVR per year)
+  959 -> 21: +1 years buys +6.0 OVR (6.0 OVR per year)
+  21 -> 96: +1 years buys +6.0 OVR (6.0 OVR per year)
+  96 -> 417: +6 years buys +1.0 OVR (0.2 OVR per year)
+
+9 players on the front out of 50 labelled.
+196 unlabelled players could still join it in an optimistic case (pred OVR + 2.2, pred Age - 3.7); the front is built from true labels only.
+Labels used: 50 / 50
+{"front": [511, 112, 738, 430, 191, 959, 21, 96, 417]}
