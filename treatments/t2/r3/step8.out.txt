@@ -1,0 +1,13 @@
+Labelled 50 players; gain = predicted OVR rise for +5 in one stat
+ Row  PredOVR  Best stat           Gain   Runner-up           Gain
+   8     63.1  Reactions            2.14   DRI                  1.02
+ 263     58.4  Reactions            2.14   DEF                  1.02
+ 311     74.7  Reactions            2.14   PAC                  1.02
+ 398     62.3  Reactions            2.14   DRI                  1.02
+ 433     63.9  Reactions            2.14   DRI                  1.02
+ 443     51.2  Reactions            2.14   DEF                  1.02
+ 466     69.8  Reactions            2.14   DRI                  1.02
+ 477     70.0  Reactions            2.14   DRI                  0.90
+ 501     56.3  Reactions            2.14   DEF                  1.02
+ 899     53.9  Reactions            2.14   DRI                  1.02
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
