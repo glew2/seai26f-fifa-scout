@@ -1,0 +1,21 @@
+loaded 1000 players, 42 free columns
+seed: 20 random players labelled
+round 1: OVR MAE 2.40 (lam 3), Age MAE 2.92 (lam 3), 411 candidates, bought 5, front now 5
+round 2: OVR MAE 2.08 (lam 3), Age MAE 2.95 (lam 10), 231 candidates, bought 5, front now 6
+round 3: OVR MAE 1.77 (lam 10), Age MAE 2.82 (lam 100), 172 candidates, bought 5, front now 6
+round 4: OVR MAE 1.82 (lam 3), Age MAE 2.50 (lam 100), 137 candidates, bought 5, front now 6
+round 5: OVR MAE 1.69 (lam 10), Age MAE 2.40 (lam 30), 57 candidates, bought 5, front now 7
+round 6: OVR MAE 1.69 (lam 10), Age MAE 2.36 (lam 30), 27 candidates, bought 5, front now 6
+total labels spent: 50
+
+Best trade-offs between rating and youth (Pareto front, youngest first):
+     row   Age   OVR   note
+     943    18    61   youngest choice
+     432    19    74   +13 OVR for +1 yrs
+     588    21    77   +3 OVR for +2 yrs
+     294    22    82   +5 OVR for +1 yrs
+      96    26    88   +6 OVR for +4 yrs
+     417    32    89   highest rated; +1 OVR for +6 yrs
+
+(every other labelled player is beaten on both counts by someone above; 6 of 50 labelled players are on the list)
+{"front": [943, 432, 588, 294, 96, 417]}
