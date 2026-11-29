@@ -1,0 +1,26 @@
+Loaded 1000 players with 42 free columns.
+Starting sample labelled: 20
+Labelled so far: 25
+Labelled so far: 30
+Labelled so far: 35
+Labelled so far: 40
+Labelled so far: 45
+Labelled so far: 50
+Labels used: 50 / 50
+Future stars: top 10% by goodness (>= 0.566), 100 players
+  Their mean OVR 75.7 (all 66.6), mean age 25.6 (all 26.0)
+Searching 1371 candidate conditions (beam width 15, up to 3).
+  best with 1 condition(s): F1 = 0.539
+  best with 2 condition(s): F1 = 0.659
+  best with 3 condition(s): F1 = 0.692
+
+Rule of thumb - a future star if ALL of these hold:
+  PAC >= 73
+  Finishing >= 66
+  Composure >= 64
+
+On all 1000 players (predicted stars): flags 82, precision 0.77, recall 0.63, F1 0.69
+  Base rate of stars: 0.10 -> lift 7.7x
+On the 50 labelled players (true values): flags 25, stars 24, precision 0.84, recall 0.88
+  Flagged labelled players: mean OVR 78.4, mean age 25.6 (all labelled: 74.2, 26.4)
+{"rule": [["PAC", ">=", 73], ["Finishing", ">=", 66], ["Composure", ">=", 64]]}
