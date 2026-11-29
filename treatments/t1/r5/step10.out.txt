@@ -1,0 +1,32 @@
+Random control: labelled 15 randomly chosen players
+Method seed round: labelled 15 players
+Method active round: labelled 5 more (total 35)
+Method active round: labelled 5 more (total 40)
+Method active round: labelled 5 more (total 45)
+Method active round: labelled 5 more (total 50)
+
+Method's picks (true labels):
+rank   row   OVR   Age   score
+   1   231    85    24    2.48
+   2   926    81    22    2.44
+   3    96    88    26    2.41
+   4   219    79    22    2.21
+   5   131    88    27    2.21
+   6   919    82    24    2.14
+   7   393    86    27    1.98
+   8   315    84    26    1.96
+   9    21    82    25    1.94
+  10   990    80    24    1.92
+
+group              n  mean OVR  mean Age  mean score
+method picks      10      83.5      24.7        2.17
+random players    15      65.1      25.1       -0.00
+
+Score gap (picks - random): +2.17 standard units
+One-sided permutation p = 0.00005
+Chance that 10 random players average as well as the picks (bootstrap): 0.00005
+Picks better than the best random player: 10/10
+
+Answer: YES - the scouting method's picks are clearly better and younger than random picks (significant at p < 0.05).
+Labels used: 50/50 (15 random control, 35 method)
+{"verdict": "yes", "picks": [231, 926, 96, 219, 131, 919, 393, 315, 21, 990]}
