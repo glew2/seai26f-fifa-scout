@@ -1,0 +1,16 @@
+Loaded 1000 players with 42 free columns.
+Labels used: 50 / 50
+Face stats explained by detailed stats: R^2 = 0.943
+
+Raising one stat by 5 points (cap 99):
+  row    8 (GK, true OVR 59, model 60.2): work on Reactions  [top 3: Reactions +1.52, GK Handling +1.29, GK Reflexes +1.05]
+  row  263 (GK, true OVR 60, model 58.7): work on GK Diving  [top 3: GK Diving +1.11, Reactions +0.56, GK Reflexes +0.28]
+  row  311 (GK, true OVR 75, model 73.7): work on GK Handling  [top 3: GK Handling +0.92, Reactions +0.82, GK Diving +0.80]
+  row  398 (GK, true OVR 59, model 60.2): work on Reactions  [top 3: Reactions +1.67, GK Diving +1.09, GK Positioning +0.83]
+  row  433 (GK, true OVR 63, model 62.9): work on Reactions  [top 3: Reactions +2.36, GK Handling +1.29, GK Reflexes +0.98]
+  row  443 (GK, true OVR 54, model 53.9): work on GK Diving  [top 3: GK Diving +1.19, Reactions +0.57, GK Positioning +0.56]
+  row  466 (GK, true OVR 68, model 67.7): work on Reactions  [top 3: Reactions +2.08, GK Handling +0.83, GK Reflexes +0.57]
+  row  477 (outfield, true OVR 65, model 66.2): work on Reactions  [top 3: Reactions +2.48, Jumping +2.37, Dribbling +0.89]
+  row  501 (GK, true OVR 55, model 55.5): work on GK Diving  [top 3: GK Diving +1.01, Reactions +0.95, GK Positioning +0.48]
+  row  899 (GK, true OVR 58, model 58.3): work on Reactions  [top 3: Reactions +1.08, GK Reflexes +0.92, GK Handling +0.68]
+{"advice": {"8": "Reactions", "263": "GK Diving", "311": "GK Handling", "398": "Reactions", "433": "Reactions", "443": "GK Diving", "466": "Reactions", "477": "Reactions", "501": "GK Diving", "899": "Reactions"}}
