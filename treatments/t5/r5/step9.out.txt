@@ -1,0 +1,25 @@
+loaded 1000 pool players and 100 suspect reports, 42 free columns
+models fitted: 618 outfielders, 382 keepers
+pool calibration: median worst-z 2.67, 99th pct 6.33 -> flag line 6.33
+
+most suspicious reports (score = robust z of worst column; >=100 = impossible value):
+  row    score  column                 value  note
+    4   761.00  Sliding Tackle           760  outside 1..99   <-- SUSPECT
+   27   691.00  Sprint Speed             690  outside 1..99   <-- SUSPECT
+    1   671.00  PAS                      670  outside 1..99   <-- SUSPECT
+    7   581.00  Composure                580  outside 1..99   <-- SUSPECT
+   94   199.33  Strength                  74  expected ~-138   <-- SUSPECT
+   74   183.00  Balance                  -82  outside 1..99   <-- SUSPECT
+   73   112.00  Heading Accuracy         -11  outside 1..99   <-- SUSPECT
+   49    39.22  DRI                        5  expected ~60   <-- SUSPECT
+   36    14.95  Crossing                   4  expected ~45   <-- SUSPECT
+   61    13.31  Finishing                 47  expected ~7   <-- SUSPECT
+   40    10.53  Positioning                4  expected ~49   <-- SUSPECT
+   67     7.74  Dribbling                 34  expected ~42   <-- SUSPECT
+   83     6.56  GK Kicking                55  expected ~62   <-- SUSPECT
+    9     6.28  Def Awareness             52  expected ~35
+   33     5.97  Def Awareness             41  expected ~25
+
+10 of 100 reports flagged as likely data entry errors
+labels spent: 0 / 50 (errors sit in free columns, so none needed)
+{"suspects": [4, 27, 1, 7, 94, 74, 73, 49, 36, 61]}
