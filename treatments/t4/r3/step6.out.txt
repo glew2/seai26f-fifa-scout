@@ -1,0 +1,8 @@
+Labelled 50 players; 10 future stars among them.
+Rule of thumb (all must hold):
+  Short Passing >= 73.5
+  Crossing <= 74.0
+  Heading Accuracy <= 79.0
+On labelled players: rule fires on 11, of which 9 are stars (precision 0.82, recall 0.90).
+On the whole pool: rule flags 80 of 1000 players.
+{"rule": [["Short Passing", ">=", 73.5], ["Crossing", "<=", 74.0], ["Heading Accuracy", "<=", 79.0]]}
