@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\glewi\development\CSC491\fifa-scout\treatments\t4\r4\step10.py", line 22, in <module>
+    y_m = np.array([[known[r]["OVR+"], known[r]["Age-"]] for r in picks])
+                     ~~~~~^^^
+KeyError: 294
