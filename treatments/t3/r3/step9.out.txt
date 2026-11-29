@@ -1,0 +1,34 @@
+Pool: 1000 players; suspect reports: 100; free columns: 42
+Suspicion threshold (99th pct of pool scores, at least 5): 13.37
+
+Most suspicious reports (row in suspect_reports.csv):
+ row   score               column    value  expected    pool range  2nd column
+   1   739.2                  PAS    670.0      68.0     27-89     GK Kicking (538.5) *
+  27   593.7         Sprint Speed    690.0      68.8     15-95     PAC (543.9) *
+   4   237.2       Sliding Tackle    760.0      75.6      9-87     Sprint Speed (111.9) *
+  94   163.6                  PHY    -76.0      76.3     35-87     Strength (89.4) *
+   7    97.1            Composure    580.0      53.9     15-87     Vision (26.7) *
+  49    92.8                  DRI      5.0      59.1     32-91     Dribbling (72.6) *
+  61    32.6            Finishing     47.0       8.5      4-90     SHO (32.3) *
+  74    23.9              Balance    -82.0      77.3     20-93     DRI (14.7) *
+  86    13.9                  SHO     64.0      56.7     20-85     Finishing (12.4) *
+  83    13.6                  PHY     64.0      76.7     35-87     Sprint Speed (12.6) *
+  76    12.7                  PHY     64.0      75.8     35-87     GK Positioning (8.5)
+  73    12.3             Strength     41.0      62.6     30-93     Jumping (10.2)
+  11    10.4           GK Kicking     68.0      62.8     45-89     PAS (10.0)
+  36     9.6             Crossing      4.0      43.7      9-86     PAS (8.1)
+  40     9.6          Positioning      4.0      48.6      4-89     SHO (4.5)
+
+10 report(s) flagged as likely data entry errors (*).
+  row 1: PAS = 670, but his other stats suggest about 68
+  row 27: Sprint Speed = 690, but his other stats suggest about 69
+  row 4: Sliding Tackle = 760, but his other stats suggest about 76
+  row 94: PHY = -76, but his other stats suggest about 76
+  row 7: Composure = 580, but his other stats suggest about 54
+  row 49: DRI = 5, but his other stats suggest about 59
+  row 61: Finishing = 47, but his other stats suggest about 9
+  row 74: Balance = -82, but his other stats suggest about 77
+  row 86: SHO = 64, but his other stats suggest about 57
+  row 83: PHY = 64, but his other stats suggest about 77
+Labels used: 0 (the check only needs the free columns)
+{"suspects": [1, 27, 4, 94, 7, 49, 61, 74, 86, 83]}
