@@ -1,0 +1,86 @@
+labels on the youngsters: 10
+labels after look-alikes: 35
+labels spent: 50
+
+leave-one-out MAE of OVR+ by ridge lambda:
+  lambda=1    MAE=3.24
+  lambda=3    MAE=2.96
+  lambda=10   MAE=2.92
+  lambda=30   MAE=3.07
+  lambda=100  MAE=3.30
+chosen lambda=10
+
+expected OVR+ gain from +5 points in one stat (capped at 99):
+
+row 8  (OVR 59, age 20)
+  stat                   now   gain  votes
+  GK Diving            65.88   0.90    67%
+  GK Handling          63.91   0.86     0%
+  GK Positioning       64.39   0.84     0%
+  -> work on: GK Diving
+
+row 263  (OVR 60, age 19)
+  stat                   now   gain  votes
+  GK Diving            65.88   0.93    67%
+  GK Handling          63.91   0.88     0%
+  GK Positioning       64.39   0.86     0%
+  -> work on: GK Diving
+
+row 311  (OVR 75, age 20)
+  stat                   now   gain  votes
+  GK Diving            65.88   1.01    73%
+  GK Handling          63.91   0.96     0%
+  GK Positioning       64.39   0.94     0%
+  -> work on: GK Diving
+
+row 398  (OVR 59, age 20)
+  stat                   now   gain  votes
+  GK Diving            65.88   0.96    70%
+  GK Handling          63.91   0.91     0%
+  GK Positioning       64.39   0.89     0%
+  -> work on: GK Diving
+
+row 433  (OVR 63, age 20)
+  stat                   now   gain  votes
+  GK Diving            65.88   0.96    70%
+  GK Handling          63.91   0.92     0%
+  GK Positioning       64.39   0.90     0%
+  -> work on: GK Diving
+
+row 443  (OVR 54, age 20)
+  stat                   now   gain  votes
+  GK Diving            65.88   0.93    63%
+  GK Handling          63.91   0.89     0%
+  GK Positioning       64.39   0.87     0%
+  -> work on: GK Diving
+
+row 466  (OVR 68, age 20)
+  stat                   now   gain  votes
+  GK Diving            65.88   0.90    67%
+  GK Handling          63.91   0.86     0%
+  GK Positioning       64.39   0.84     0%
+  -> work on: GK Diving
+
+row 477  (OVR 65, age 20)
+  stat                   now   gain  votes
+  GK Diving            65.88   0.82    60%
+  GK Handling          63.91   0.78     0%
+  GK Positioning       64.39   0.76     0%
+  -> work on: GK Diving
+
+row 501  (OVR 55, age 18)
+  stat                   now   gain  votes
+  GK Diving            65.88   0.93    67%
+  GK Handling          63.91   0.89     0%
+  GK Positioning       64.39   0.86     0%
+  -> work on: GK Diving
+
+row 899  (OVR 58, age 20)
+  stat                   now   gain  votes
+  GK Diving            65.88   0.95    70%
+  GK Handling          63.91   0.91     0%
+  GK Positioning       64.39   0.88     0%
+  -> work on: GK Diving
+
+(Caveat: slopes learned from 50 labelled players, weighted toward look-alikes; association, not a training guarantee.)
+{"advice": {"8": "GK Diving", "263": "GK Diving", "311": "GK Diving", "398": "GK Diving", "433": "GK Diving", "443": "GK Diving", "466": "GK Diving", "477": "GK Diving", "501": "GK Diving", "899": "GK Diving"}}
