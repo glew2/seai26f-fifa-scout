@@ -1,0 +1,27 @@
+Loaded 1000 players, 42 free columns.
+Labelled 50 players (spent=50).
+Final models:
+  OVR+: lambda=3.0, LOO RMSE=1.41
+  Age-: lambda=30.0, LOO RMSE=3.96
+Future star (pool, predicted): composite >= 1.52 and pred OVR >= 65.6 -> 96 players.
+Searching rules over 1371 candidate conditions...
+Best F1 with 1 / 2 / 3 conditions: 0.710 / 0.747 / 0.751
+
+Rule of thumb - a future star if ALL hold:
+  DRI >= 75
+  Shot Power >= 61
+On the pool (vs predicted stars): flags 86 players, precision 0.79, recall 0.71, F1 0.75
+On 50 labelled players (true OVR/Age): 27 true stars, rule flags 26, 22 correct (precision 0.85, recall 0.81).
+  row   OVR   Age  star
+   14    78    23   yes
+   21    82    25   yes
+   96    88    26   yes
+  109    80    25   yes
+  167    78    34    no
+  231    85    24   yes
+  242    74    26   yes
+  294    82    22   yes
+  345    77    25   yes
+  363    78    24   yes
+Labels used: 50 / 50
+{"rule": [["DRI", ">=", 75], ["Shot Power", ">=", 61]]}
