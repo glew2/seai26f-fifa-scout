@@ -1,0 +1,13 @@
+labels spent: 50
+skill   n   mean OVR+
+    1  10      65.00
+    2  16      63.06
+    3  13      71.92
+    4  10      74.90
+    5   1      86.00
+correlation(skill moves, OVR+): 0.600
+low-skill  (< 2.52): n=26 mean OVR+ 63.81
+high-skill (> 2.52): n=24 mean OVR+ 73.75
+cohen d 1.570  cliffs delta 0.774  significantly different: true
+Answer: yes, more skill moves go with higher ratings.
+{"verdict": "yes"}
