@@ -1,0 +1,14 @@
+Labels used: 0; checked 100 reports against 1000 pool players
+Most suspicious reports (worst stat, value, expected-vs-actual surprise in residual SDs):
+  report   1  PAS                  =   670.0  (pool range 27-89)  surprise  483.9
+  report  27  Sprint Speed         =   690.0  (pool range 15-95)  surprise  379.7
+  report   4  Sliding Tackle       =   760.0  (pool range 9-87)  surprise  229.5
+  report   7  Composure            =   580.0  (pool range 15-87)  surprise  125.8
+  report  94  PHY                  =   -76.0  (pool range 35-87)  surprise   87.0
+  report  49  DRI                  =     5.0  (pool range 32-91)  surprise   51.3
+  report  74  Balance              =   -82.0  (pool range 20-93)  surprise   28.2
+  report  61  Finishing            =    47.0  (pool range 4-90)  surprise   20.9
+  report  73  Heading Accuracy     =   -11.0  (pool range 8-89)  surprise    9.1
+  report  86  SHO                  =    64.0  (pool range 20-85)  surprise    8.4
+Typical surprise across all reports: median 2.0
+{"suspects": [1, 27, 4, 7, 94, 49, 74, 61, 73, 86]}
