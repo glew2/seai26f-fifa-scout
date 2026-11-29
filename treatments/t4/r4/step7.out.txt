@@ -1,0 +1,7 @@
+Labels used: 50; 4 of 50 labelled players are on the best trade-off list
+Best trade-offs, youngest first (no one else is both better and younger):
+  row  465  Age 19.0  OVR  55.0
+  row  294  Age 22.0  OVR  82.0
+  row  231  Age 24.0  OVR  85.0
+  row   96  Age 26.0  OVR  88.0
+{"front": [465, 294, 231, 96]}
