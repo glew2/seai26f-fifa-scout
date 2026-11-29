@@ -1,0 +1,20 @@
+Seed labelled: 20 players
+Model round done: 30 players labelled
+Model round done: 40 players labelled
+Model round done: 50 players labelled
+
+Unusually good young players (best first):
+rank   row    OVR   Age front  score
+   1   926   81.0  22.0     0   2.13
+   2    96   88.0  26.0     0   2.10
+   3   432   74.0  19.0     0   1.93
+   4    21   82.0  25.0     0   1.56
+   5   417   89.0  32.0     0   0.83
+   6   990   80.0  24.0     1   1.54
+   7   949   82.0  28.0     1   0.87
+   8   264   71.0  23.0     1   0.62
+   9   645   69.0  22.0     1   0.59
+  10   449   85.0  32.0     1   0.32
+
+Labels used: 50 / 50
+{"picks": [926, 96, 432, 21, 417, 990, 949, 264, 645, 449]}
