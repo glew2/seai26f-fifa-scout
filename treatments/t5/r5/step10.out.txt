@@ -1,0 +1,45 @@
+loaded 1000 players, 42 free columns
+random scout labelled 10 players
+method diverse phase: 20 players (oracle spent 30)
+  round 1: OVR MAE 3.02 (lam 10), Age MAE 2.95 (lam 10); spent 35 / 50
+  round 2: OVR MAE 2.57 (lam 10), Age MAE 3.38 (lam 10); spent 40 / 50
+  round 3: OVR MAE 2.42 (lam 10), Age MAE 3.43 (lam 30); spent 45 / 50
+  round 4: OVR MAE 2.34 (lam 10), Age MAE 3.17 (lam 30); spent 50 / 50
+
+OUR method's 10 picks (verified by oracle):
+    row   OVR   Age    d2h
+    231    85    24  0.235
+    219    79    22  0.238
+    919    82    24  0.259
+    763    78    23  0.277
+    959    76    24  0.329
+    531    72    21  0.335
+    393    86    27  0.340
+      9    77    25  0.343
+    784    84    27  0.348
+    872    72    23  0.367
+
+RANDOM scout's 10 picks:
+    row   OVR   Age    d2h
+     16    68    22  0.418
+    761    77    28  0.434
+    748    70    25  0.439
+     89    66    21  0.442
+    480    66    23  0.467
+    636    79    30  0.484
+    602    63    19  0.485
+    188    60    23  0.571
+    656    68    30  0.593
+    978    52    18  0.688
+
+comparison (true goals):
+              med d2h   mean OVR   mean Age
+  ours          0.332       79.1       24.0
+  random        0.475       66.9       23.9
+  our picks beat random picks in 100% of head-to-head pairs
+  cohen d=2.75  cliffs=1.00  ks=2.24  -> a real difference
+  permutation test: mean d2h gap 0.195, one-sided p = 0.0005
+
+Answer: YES - our method's picks are reliably younger/better than random picks.
+labels spent: 50 / 50 (10 random, 40 by our method)
+{"verdict": "yes", "picks": [231, 219, 919, 763, 959, 531, 393, 9, 784, 872]}
