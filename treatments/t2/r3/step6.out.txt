@@ -1,0 +1,8 @@
+Labelled 50 players; stars = top 10 by OVR+youth score
+Rule (all must hold):
+  Acceleration >= 69
+  PHY <= 61
+  Balance <= 81
+On labelled set: flags 9, true stars 8/10, F1 0.84
+Flags 128 of 1000 players overall
+{"rule": [["Acceleration", ">=", 69], ["PHY", "<=", 61], ["Balance", "<=", 81]]}
