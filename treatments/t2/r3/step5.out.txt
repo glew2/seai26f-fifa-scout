@@ -1,0 +1,18 @@
+Labelled 50 players; low-rated = bottom 17 (OVR <= 64)
+Stat                  LowMean  RestMean  Gap(sd)  r(OVR)
+Reactions                53.8      67.6     1.50    0.92
+GK Diving                63.8      67.1     1.28    0.58
+PHY                      56.2      68.3     1.24    0.55
+GK Handling              62.0      65.0     1.22    0.58
+Jumping                  54.5      69.2     1.20    0.51
+GK Reflexes              65.1      68.2     1.15    0.56
+Composure                50.2      62.3     0.97    0.68
+GK Positioning           63.1      65.8     0.96    0.55
+GK Kicking               61.7      64.0     0.87    0.54
+DEF                      37.7      52.2     0.86    0.53
+Strength                 55.5      66.6     0.86    0.32
+PAS                      54.4      62.5     0.84    0.75
+Heading Accuracy         38.4      52.8     0.79    0.33
+Short Passing            50.3      61.4     0.74    0.51
+Def Awareness            30.9      46.2     0.72    0.43
+{"stats": ["Reactions", "GK Diving", "PHY"]}
