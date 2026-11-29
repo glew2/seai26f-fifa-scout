@@ -1,0 +1,37 @@
+stage A: 30 labels spread over the quality proxy
+surrogate models, round 1:
+  OVR+  ridge: lambda=1  LOO MAE=1.09
+  Age-  ridge: lambda=100  LOO MAE=2.79
+  labels spent now 40 (predicted front first)
+surrogate models, round 2:
+  OVR+  ridge: lambda=1  LOO MAE=1.20
+  Age-  ridge: lambda=30  LOO MAE=2.63
+  labels spent now 50 (predicted front first)
+
+Best trade-offs among 50 labelled players (Pareto front, n=5):
+no one else is both higher rated AND younger than these players
+   #    row   OVR   Age
+   1    417    89    32
+   2     96    88    26
+   3    294    82    22
+   4    743    74    20
+   5    668    68    18
+
+OVR (89 top .. 49 bottom) vs Age (18 left .. 35 right); * = front
+  |                  *             *       
+  |                            o           
+  |         *           o          o       
+  |                                        
+  |              o o    o o      o         
+  |     *                                 o
+  |       o        o o  o o          o     
+  |*      o o o    o      o    o o         
+  |       o   o    o                    o  
+  |  o      o                              
+  |o o    o                                
+  |     o     o    o                       
+  |  o    o                                
+  |     o   o                              
+  +----------------------------------------
+(Caveat: front found from 50 labelled players, chosen to probe likely trade-offs.)
+{"front": [417, 96, 294, 743, 668]}
