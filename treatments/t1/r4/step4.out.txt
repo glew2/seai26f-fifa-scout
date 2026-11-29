@@ -1,0 +1,43 @@
+Loaded 1000 scout players; 24 features.
+Phase 1: labelled 30 spread-out players.
+Phase 2: labelled 50 players in total (spent=50).
+Final models:
+  OVR+: lambda=3.0, LOO RMSE=1.41
+  Age-: lambda=30.0, LOO RMSE=3.96
+Rule: flag if composite >= 1.52 and pred OVR >= 65.6, or pred OVR >= 80.5.
+
+ row  predOVR  predAge  score  decision
+  15     75.9     22.8   4.00  FLAG (good & young)
+  16     66.7     23.2   1.67  FLAG (good & young)
+  19     68.6     23.6   1.91  FLAG (good & young)
+  44     78.9     27.5   2.51  FLAG (good & young)
+  46     81.0     29.0   2.29  FLAG (good & young)
+  56     73.5     23.8   2.98  FLAG (good & young)
+  60     81.5     30.0   1.98  FLAG (good & young)
+  75     73.7     25.3   2.32  FLAG (good & young)
+  76     80.1     28.3   2.45  FLAG (good & young)
+  85     74.2     26.2   2.00  FLAG (good & young)
+  87     73.8     26.9   1.58  FLAG (good & young)
+ 108     69.2     24.4   1.68  FLAG (good & young)
+ 112     75.9     27.6   1.78  FLAG (good & young)
+ 117     69.5     23.9   1.96  FLAG (good & young)
+ 121     79.5     27.8   2.55  FLAG (good & young)
+ 127     79.6     28.6   2.19  FLAG (good & young)
+ 134     73.5     26.4   1.76  FLAG (good & young)
+ 135     80.3     29.9   1.75  FLAG (good & young)
+ 145     77.6     28.6   1.70  FLAG (good & young)
+ 151     79.1     28.8   1.96  FLAG (good & young)
+ 154     74.4     27.4   1.53  FLAG (good & young)
+ 155     79.6     29.9   1.61  FLAG (good & young)
+ 156     73.3     26.7   1.58  FLAG (good & young)
+ 157     76.7     28.2   1.71  FLAG (good & young)
+ 162     79.0     28.2   2.24  FLAG (good & young)
+ 166     75.7     24.2   3.30  FLAG (good & young)
+ 173     74.6     26.2   2.13  FLAG (good & young)
+ 186     68.0     24.1   1.54  FLAG (good & young)
+ 190     76.7     28.2   1.69  FLAG (good & young)
+
+Processed 200 reports one at a time; flagged 29.
+Model errors (LOO RMSE): OVR 1.41, Age 3.96.
+Labels used: 50 / 50
+{"flagged": [15, 16, 19, 44, 46, 56, 60, 75, 76, 85, 87, 108, 112, 117, 121, 127, 134, 135, 145, 151, 154, 155, 156, 157, 162, 166, 173, 186, 190]}
