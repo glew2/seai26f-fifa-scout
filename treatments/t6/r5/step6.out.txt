@@ -1,0 +1,10 @@
+labels spent: 50
+Rule of thumb (all must hold):
+  Reactions >= 66
+  Skill moves <= 2
+  Finishing >= 48
+group           n   mean OVR+  mean Age-  mean d2h
+rule holds      3      71.67      22.00     0.250
+rule fails     47      67.04      25.96     0.580
+players in scout1000 matching the rule: 54 of 1000
+{"rule": [["Reactions", ">=", 66], ["Skill moves", "<=", 2], ["Finishing", ">=", 48]]}
