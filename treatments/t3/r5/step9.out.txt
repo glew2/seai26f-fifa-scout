@@ -1,0 +1,24 @@
+Loaded 1000 scout players and 100 suspect reports, 42 free columns.
+No labels are needed for this question (0 / 50 used).
+
+Most suspicious reports (hard-error points + largest |z|):
+rank  row   score  max|z|  worst cell / reasons
+   1   27   513.8   493.8  Sprint Speed=690 (z +493.8) | Sprint Speed=690 (outside 0-99)
+   2    1   473.7   453.7  PAS=670 (z +453.7) | PAS=670 (outside 0-99)
+   3    4   257.8   237.8  Sliding Tackle=760 (z +237.8) | Sliding Tackle=760 (outside 0-99)
+   4   94   150.3   130.3  PHY=-76 (z -130.3) | PHY=-76 (outside 0-99)
+   5    7   116.6    96.6  Composure=580 (z +96.6) | Composure=580 (outside 0-99)
+   6   49    55.6    50.6  DRI=5 (z -50.6) | DRI=5 (far outside scout range 32-91)
+   7   74    41.1    21.1  Balance=-82 (z -21.1) | Balance=-82 (outside 0-99)
+   8   73    26.2     6.2  Heading Accuracy=-11 (z -6.2) | Heading Accuracy=-11 (outside 0-99)
+   9   61    14.0    14.0  Finishing=47 (z +14.0)
+  10   40     9.5     9.5  Positioning=4 (z -9.5)
+  11   36     8.5     8.5  Crossing=4 (z -8.5)
+  12   83     7.8     7.8  Sprint Speed=42 (z +7.8)
+  13    2     5.3     5.3  Sliding Tackle=40 (z -5.3)
+  14   11     4.2     4.2  Reactions=47 (z -4.2)
+  15   76     4.1     4.1  Def Awareness=21 (z +4.1)
+
+Typical report max|z| (median): 2.2; cut-off 6.0
+Flagged 10 report(s) as likely data entry errors.
+{"suspects": [27, 1, 4, 94, 7, 49, 74, 73, 61, 40]}
