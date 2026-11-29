@@ -1,0 +1,34 @@
+loaded 1000 players, 42 free columns, 2 goals
+acquire phase labelled 38 players (oracle spent 38)
+
+Tree learned from labelled players (d2h: 0 = best):
+    n   d2h     OVR+     Age-
+   38  0.56    68.03     25.5  
+   14  0.48    75.43    26.57  Reactions >  65
+    9  0.41       74    24.56  |  Volleys <= 69
+▲   5  0.37     77.8     24.4  |  |  Sprint Speed >  75
+    4  0.44    69.25    24.75  |  |  Sprint Speed <= 75
+    5  0.61       78     30.2  |  Volleys >  69
+   24  0.61    63.71    24.87  Reactions <= 65
+   21  0.59    63.38     24.1  |  Free Kick Accuracy <= 56
+    5  0.46     66.2     22.2  |  |  Finishing >  60
+   16  0.63     62.5    24.69  |  |  Finishing <= 60
+    3  0.51       65       23  |  |  |  SHO <= 44
+   13  0.66    61.92    25.08  |  |  |  SHO >  44
+▼   3  0.75       66    30.33  |  Free Kick Accuracy >  56
+
+total labels bought: 50 / 50
+
+Top 10 young high-rated players (verified by oracle):
+rank    row   OVR   Age    d2h   PAC   SHO   DRI
+   1     98    75    21  0.184    88    69    81
+   2    354    76    23  0.227    73    75    69
+   3    162    71    21  0.307    82    65    72
+   4     21    82    25  0.326    85    63    80
+   5     15    77    25  0.343    90    70    80
+   6     84    70    21  0.344    82    45    65
+   7     96    88    26  0.403    78    82    87
+   8     26    69    23  0.413    83    40    66
+   9      1    77    26  0.418    82    72    81
+  10    856    68    23  0.448    74    34    65
+{"picks": [98, 354, 162, 21, 15, 84, 96, 26, 1, 856]}
