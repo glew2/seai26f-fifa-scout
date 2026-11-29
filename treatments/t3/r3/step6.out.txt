@@ -1,0 +1,16 @@
+Loaded 1000 players, 42 free columns.
+Diverse sample labelled: 20
+Labelled 50 players (oracle spent 50).
+Stars = top 10% of the (estimated/true) score: 100 players.
+Searching 1371 candidate conditions, up to 3 per rule.
+
+Rule of thumb - a player is a future star if ALL of these hold:
+  Sprint Speed >= 76
+  Reactions >= 68
+  Stamina >= 66
+
+On the pool: flags 72 players; precision 0.86, recall 0.62, F1 0.72 (base rate 0.10).
+On labelled players (true values): flagged 19, of which 17 are true stars; rule catches 17 of 27 labelled stars.
+  Flagged labelled players: mean OVR 81.6, mean age 26.4; others: mean OVR 72.2, mean age 28.5
+Labels used: 50 / 50
+{"rule": [["Sprint Speed", ">=", 76], ["Reactions", ">=", 68], ["Stamina", ">=", 66]]}
