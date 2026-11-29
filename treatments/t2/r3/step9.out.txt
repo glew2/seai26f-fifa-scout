@@ -1,0 +1,19 @@
+Scout1000: 211 outfield, 789 keepers; 2 model set(s), 42 stats each
+Rank  Row   Surprise(sd)  Most suspicious stat
+   1     4         761.0  Sliding Tackle=760 out of range
+   2    27         691.0  Sprint Speed=690 out of range
+   3     1         671.0  PAS=670 out of range
+   4     7         581.0  Composure=580 out of range
+   5    74         183.0  Balance=-82 out of range
+   6    94         177.0  PHY=-76 out of range
+   7    73         112.0  Heading Accuracy=-11 out of range
+   8    49          92.7  DRI=5 (expected 59)
+   9    61          32.9  Finishing=47 (expected 8)
+  10    83          14.8  GK Diving=68 (expected 64)
+  11    86          14.1  GK Handling=64 (expected 69)
+  12    76          13.9  GK Positioning=64 (expected 60)
+  13    11          10.4  GK Kicking=68 (expected 62)
+  14    59          10.2  GK Reflexes=59 (expected 62)
+  15    81           9.9  GK Positioning=58 (expected 55)
+22 reports exceed 4.0 sd
+{"suspects": [4, 27, 1, 7, 74, 94, 73, 49, 61, 83]}
