@@ -1,0 +1,13 @@
+Labelled 0 players (no labels needed: errors are spotted from the free stats).
+Most suspicious reports (row | surprise in SDs | stat | reported value | pool mean):
+  row   1 |  478.7 | PAS                  |   670.0 |   58.6
+  row  27 |  377.7 | Sprint Speed         |   690.0 |   64.0
+  row   4 |  208.7 | Sliding Tackle       |   760.0 |   47.0
+  row   7 |   92.8 | Composure            |   580.0 |   58.0
+  row  94 |   85.1 | PHY                  |   -76.0 |   65.5
+  row  49 |   56.9 | DRI                  |     5.0 |   63.5
+  row  61 |   23.4 | Finishing            |    47.0 |   46.4
+  row  74 |   23.1 | Balance              |   -82.0 |   63.4
+  row  86 |    9.4 | SHO                  |    64.0 |   54.5
+  row  40 |    8.8 | Positioning          |     4.0 |   50.7
+{"suspects": [1, 27, 4, 7, 94, 49, 61, 74, 86, 40]}
