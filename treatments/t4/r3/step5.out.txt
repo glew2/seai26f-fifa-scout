@@ -1,0 +1,14 @@
+Labelled 50 players; 13 low-rated ones (OVR+ <= 63.0).
+              column  OVR+ effect
+           Reactions        -3.19
+                 PAS        -1.62
+                 DRI        -1.17
+       Short Passing        -1.04
+          Aggression        -1.04
+          Shot Power        -0.91
+         Skill moves        -0.90
+               Curve        -0.88
+                 PHY        -0.80
+           Composure        -0.69
+Low-rated players are held back mostly by: Reactions, PAS, DRI
+{"stats": ["Reactions", "PAS", "DRI"]}
