@@ -1,0 +1,25 @@
+Loaded 1000 players; skill-move levels present: [1, 2, 3, 4, 5]
+  1 star(s): 126 players
+  2 star(s): 470 players
+  3 star(s): 341 players
+  4 star(s): 62 players
+  5 star(s): 1 players
+Labels planned per level: {1: 13, 2: 12, 3: 12, 4: 12, 5: 1}
+Labels bought: 50 / 50
+
+Mean OVR by skill moves (labelled sample):
+stars   n  mean OVR     sd
+    1  13      65.8    6.7
+    2  12      67.1    5.6
+    3  12      67.6    5.2
+    4  12      74.5    7.5
+    5   1      86.0    0.0
+
+Spearman correlation (skill moves vs OVR): 0.421
+Permutation p-value (one-sided, positive): 0.0018
+Bootstrap 95% CI for correlation: [0.146, 0.650]
+Linear slope: +3.03 OVR per extra skill-move star
+Mean OVR gap, 4-5 stars minus 1-2 stars: +9.0
+
+Answer: yes - players with more skill moves have clearly higher ratings.
+{"verdict": "yes"}
