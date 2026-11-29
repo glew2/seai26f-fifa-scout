@@ -1,0 +1,58 @@
+loaded 1000 scout players, 42 free columns
+labels spent: 50
+labelled: OVR mean 68.2 sd 9.5 | Age mean 28.3 sd 5.2
+OVR model: ridge lambda=10, leave-one-out MAE 2.15
+Age model: ridge lambda=3, leave-one-out MAE 3.23
+initial flag threshold (best 20% of scout pool): d2h <= 0.388
+
+streaming reports (flagged ones shown):
+    row   OVR~   Age~   d2h~    cut
+      6   69.5   24.2  0.383  0.388  <- worth a closer look
+     15   70.7   24.8  0.377  0.388  <- worth a closer look
+     18   74.0   25.6  0.349  0.388  <- worth a closer look
+     22   68.3   22.9  0.383  0.388  <- worth a closer look
+     26   70.5   25.0  0.382  0.388  <- worth a closer look
+     30   70.3   23.1  0.353  0.388  <- worth a closer look
+     32   72.7   26.0  0.374  0.387  <- worth a closer look
+     36   72.5   26.1  0.381  0.387  <- worth a closer look
+     46   81.4   24.0  0.220  0.388  <- worth a closer look
+     51   73.4   22.5  0.296  0.388  <- worth a closer look
+     54   74.2   26.7  0.373  0.388  <- worth a closer look
+     56   74.2   24.2  0.313  0.387  <- worth a closer look
+     57   70.3   23.7  0.363  0.387  <- worth a closer look
+     62   70.3   25.1  0.387  0.387  <- worth a closer look
+     64   76.2   27.9  0.383  0.387  <- worth a closer look
+     65   75.7   24.0  0.290  0.387  <- worth a closer look
+     72   73.4   25.9  0.364  0.387  <- worth a closer look
+     76   80.4   24.4  0.243  0.387  <- worth a closer look
+     81   72.2   26.1  0.383  0.387  <- worth a closer look
+     85   72.0   26.1  0.385  0.387  <- worth a closer look
+    108   70.4   22.1  0.339  0.388  <- worth a closer look
+    110   73.4   25.9  0.362  0.388  <- worth a closer look
+    112   76.3   24.7  0.297  0.387  <- worth a closer look
+    113   69.3   23.2  0.372  0.387  <- worth a closer look
+    115   74.1   23.0  0.294  0.387  <- worth a closer look
+    117   71.9   24.0  0.344  0.387  <- worth a closer look
+    119   73.8   23.5  0.307  0.387  <- worth a closer look
+    128   68.2   22.7  0.381  0.387  <- worth a closer look
+    134   76.5   27.3  0.362  0.387  <- worth a closer look
+    140   72.5   23.4  0.325  0.387  <- worth a closer look
+    141   67.2   21.7  0.387  0.387  <- worth a closer look
+    142   74.4   26.2  0.357  0.387  <- worth a closer look
+    145   79.5   27.5  0.342  0.387  <- worth a closer look
+    151   77.3   25.1  0.297  0.387  <- worth a closer look
+    153   73.9   25.9  0.355  0.387  <- worth a closer look
+    154   76.7   23.1  0.256  0.387  <- worth a closer look
+    156   75.7   23.7  0.283  0.387  <- worth a closer look
+    157   75.5   25.6  0.330  0.387  <- worth a closer look
+    166   74.3   25.2  0.335  0.387  <- worth a closer look
+    167   72.1   25.9  0.380  0.387  <- worth a closer look
+    173   76.3   27.4  0.370  0.387  <- worth a closer look
+    175   71.0   24.8  0.371  0.387  <- worth a closer look
+    182   70.0   24.0  0.371  0.387  <- worth a closer look
+    186   69.5   20.2  0.339  0.387  <- worth a closer look
+    191   70.9   24.2  0.364  0.387  <- worth a closer look
+    195   73.5   25.6  0.355  0.387  <- worth a closer look
+
+read 200 reports, flagged 46 (23%)
+{"flagged": [6, 15, 18, 22, 26, 30, 32, 36, 46, 51, 54, 56, 57, 62, 64, 65, 72, 76, 81, 85, 108, 110, 112, 113, 115, 117, 119, 128, 134, 140, 141, 142, 145, 151, 153, 154, 156, 157, 166, 167, 173, 175, 182, 186, 191, 195]}
