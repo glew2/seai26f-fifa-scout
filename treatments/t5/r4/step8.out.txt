@@ -1,0 +1,52 @@
+loaded 1000 players
+trainable stats: 34
+labels spent: 50 (10 youngsters + neighbours)
+  ridge lambda=1    leave-one-out OVR MAE 2.11
+  ridge lambda=3    leave-one-out OVR MAE 2.08
+  ridge lambda=10   leave-one-out OVR MAE 2.06
+  ridge lambda=30   leave-one-out OVR MAE 2.12
+  ridge lambda=100  leave-one-out OVR MAE 2.43
+chosen lambda: 10
+
+advice per youngster (gain = predicted OVR points from up to +5 in that stat):
+  row    8 (OVR 59, Age 20, goalkeeper):
+      1. Reactions            now  62  gain +0.58
+      2. Jumping              now  53  gain +0.28
+      3. Ball Control         now  59  gain +0.23
+  row  263 (OVR 60, Age 19, goalkeeper):
+      1. Reactions            now  55  gain +0.41
+      2. Jumping              now  60  gain +0.31
+      3. Shot Power           now  44  gain +0.22
+  row  311 (OVR 75, Age 20, goalkeeper):
+      1. Reactions            now  75  gain +0.59
+      2. Jumping              now  85  gain +0.34
+      3. Shot Power           now  76  gain +0.26
+  row  398 (OVR 59, Age 20, goalkeeper):
+      1. Reactions            now  61  gain +0.53
+      2. Jumping              now  64  gain +0.30
+      3. Shot Power           now  53  gain +0.24
+  row  433 (OVR 63, Age 20, goalkeeper):
+      1. Reactions            now  62  gain +0.63
+      2. Jumping              now  39  gain +0.29
+      3. Shot Power           now  59  gain +0.24
+  row  443 (OVR 54, Age 20, goalkeeper):
+      1. Reactions            now  45  gain +0.44
+      2. Jumping              now  59  gain +0.36
+      3. Shot Power           now  39  gain +0.26
+  row  466 (OVR 68, Age 20, goalkeeper):
+      1. Reactions            now  69  gain +0.61
+      2. Jumping              now  58  gain +0.28
+      3. Shot Power           now  65  gain +0.28
+  row  477 (OVR 65, Age 20, goalkeeper):
+      1. Reactions            now  65  gain +0.60
+      2. Jumping              now  71  gain +0.30
+      3. Shot Power           now  59  gain +0.28
+  row  501 (OVR 55, Age 18, goalkeeper):
+      1. Reactions            now  55  gain +0.40
+      2. Jumping              now  56  gain +0.32
+      3. Shot Power           now  40  gain +0.24
+  row  899 (OVR 58, Age 20, goalkeeper):
+      1. Reactions            now  41  gain +0.60
+      2. Jumping              now  43  gain +0.28
+      3. Ball Control         now  63  gain +0.23
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
