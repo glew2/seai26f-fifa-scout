@@ -1,0 +1,35 @@
+Free look (no labels): players and mean face stats per skill-moves level
+ stars      n    DRI    SHO    PAS
+     1    126   65.8   63.5   62.5
+     2    470   57.7   45.1   53.2
+     3    341   68.4   61.4   62.8
+     4     62   75.8   68.4   69.0
+     5      1   88.0   75.0   82.0
+
+labels spent: 50
+
+OVR+ of labelled players per skill-moves level
+ stars    n  median    mean   min   max
+     1   13    68.0    65.8    48    78
+     2   12    63.5    61.6    48    68
+     3   12    71.0    71.8    64    83
+     4   12    74.5    74.8    66    82
+     5    1    86.0    86.0    86    86
+
+Spearman rho(skill moves, OVR+) = 0.540   bootstrap 95% CI [0.297, 0.725]
+bootstrap: rho > 0 in 100.0% of 1000 resamples
+
+1-2 stars  n=25 median OVR= 64.0 mean= 63.8
+4-5 stars  n=13 median OVR= 75.0 mean= 75.7
+cohen d=1.69  cliffs delta=0.79  ezr.same=false
+
+ezr ranks of OVR+ by level (0 = best; ties share a rank):
+  stars1  rank 3  median  68.0
+  stars2  rank 4  median  63.5
+  stars3  rank 2  median  71.0
+  stars4  rank 1  median  74.5
+  stars5  rank 0  median  86.0
+
+Answer: YES - players with more skill moves have clearly higher OVR+ ratings.
+(Caveat: this is association, not cause; e.g. goalkeepers and defenders tend to have few skill moves.)
+{"verdict": "yes"}
