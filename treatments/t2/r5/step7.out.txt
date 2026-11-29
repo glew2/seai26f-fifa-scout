@@ -1,0 +1,9 @@
+Labelled 50 players. Best trade-offs (no one is both better and younger):
+  row   OVR   Age
+  417    89    32
+   96    88    26
+  231    85    24
+  724    85    24
+  294    82    22
+   98    75    21
+{"front": [417, 96, 231, 724, 294, 98]}
