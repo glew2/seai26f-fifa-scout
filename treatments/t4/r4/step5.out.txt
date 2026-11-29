@@ -1,0 +1,14 @@
+Labels used: 50; low-rated = OVR+ <= 63.2 (13 of 50 labelled players, mean OVR 57.9 vs 66.7 overall)
+Stats most to blame (corr with OVR+, low-rated shortfall in SDs, blame):
+  Reactions            r=+0.93  gap=-1.09  blame=+1.014
+  GK Handling          r=+0.62  gap=-1.35  blame=+0.843
+  DRI                  r=+0.78  gap=-0.95  blame=+0.744
+  GK Reflexes          r=+0.63  gap=-1.17  blame=+0.735
+  GK Diving            r=+0.62  gap=-1.16  blame=+0.721
+  GK Kicking           r=+0.63  gap=-1.05  blame=+0.656
+  GK Positioning       r=+0.61  gap=-1.07  blame=+0.655
+  PAS                  r=+0.79  gap=-0.81  blame=+0.642
+  PHY                  r=+0.70  gap=-0.89  blame=+0.623
+  SHO                  r=+0.60  gap=-0.79  blame=+0.475
+Answer: low-rated players are mainly held back by weak Reactions, GK Handling, DRI.
+{"stats": ["Reactions", "GK Handling", "DRI"]}
