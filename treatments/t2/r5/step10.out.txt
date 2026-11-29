@@ -1,0 +1,7 @@
+Labelled 50 players (35 for the method, 15 random).
+           group  mean OVR  mean Age   score
+   method top 10      83.9      25.1    1.16
+  random players      66.0      24.7   -0.88
+Random squads of 10 matching the method's score: 0.0% of 2000
+Our method beats random picking.
+{"verdict": "yes", "picks": [96, 231, 294, 417, 98, 131, 315, 919, 753, 393]}
