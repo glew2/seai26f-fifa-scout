@@ -1,0 +1,20 @@
+labels spent: 50
+
+ skill    pop      n   median     mean
+     1    126     13       68    65.85
+     2    470     12       64    61.58
+     3    341     12       72    71.75
+     4     62     12       75    74.83
+     5      1      1       86    86.00
+
+rank tiers (0 = highest OVR):
+  sm=1	3
+  sm=2	4
+  sm=3	2
+  sm=4	1
+  sm=5	0
+
+few skill moves:  n=25 mean OVR 63.80
+many skill moves: n=13 mean OVR 75.69
+cohen 1.69  cliffs 0.79  ks 1.79  -> statistically different
+{"verdict": "yes"}
