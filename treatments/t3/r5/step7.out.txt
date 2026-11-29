@@ -1,0 +1,22 @@
+Loaded 1000 players with 42 free columns.
+Starting sample labelled: 20
+Labelled so far: 25
+Labelled so far: 30
+Labelled so far: 35
+Labelled so far: 40
+Labelled so far: 45
+Labelled so far: 50
+Labels used: 50 / 50
+
+Labelled players: OVR 56-89, age 18-36
+Best trade-offs between rating and youth (no one is both better and younger):
+  #   row    OVR   Age
+  1   417   89.0  32.0
+  2    96   88.0  26.0
+  3   231   85.0  24.0
+  4   219   79.0  22.0
+  5   884   73.0  21.0
+  6   193   63.0  20.0
+  7    37   56.0  18.0
+Read the list top to bottom: each step down trades some rating for a younger player.
+{"front": [417, 96, 231, 219, 884, 193, 37]}
