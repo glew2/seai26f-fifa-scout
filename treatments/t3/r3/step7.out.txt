@@ -1,0 +1,25 @@
+Loaded 1000 players, 42 free columns (48 with extras).
+Diverse sample labelled: 16
+Round 1: +4 (total 20, oracle spent 20, 652 candidates could extend the front)
+Round 2: +4 (total 24, oracle spent 24, 414 candidates could extend the front)
+Round 3: +4 (total 28, oracle spent 28, 299 candidates could extend the front)
+Round 4: +4 (total 32, oracle spent 32, 392 candidates could extend the front)
+Round 5: +4 (total 36, oracle spent 36, 247 candidates could extend the front)
+Round 6: +4 (total 40, oracle spent 40, 64 candidates could extend the front)
+Round 7: +4 (total 44, oracle spent 44, 4 candidates could extend the front)
+Round 8: +4 (total 48, oracle spent 48, 0 candidates could extend the front)
+Round 9: +2 (total 50, oracle spent 50, 0 candidates could extend the front)
+
+Best trade-offs between rating and youth (true labelled values).
+No other labelled player is both better-rated and younger than these:
+  row    OVR   Age
+  668   68.0  18.0
+   98   75.0  21.0
+  926   81.0  22.0
+  231   85.0  24.0
+   96   88.0  26.0
+  417   89.0  32.0
+
+Front size: 6 of 50 labelled players. Moving along the list, each extra year of age buys a higher rating.
+Labels used: 50 / 50
+{"front": [668, 98, 926, 231, 96, 417]}
