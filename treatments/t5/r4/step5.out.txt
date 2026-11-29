@@ -1,0 +1,42 @@
+loaded 1000 players, 42 free columns
+labels spent: 50 (10 players per proxy stratum)
+low-rated group: 16 players, OVR 49..63 (mean 57.7)
+rest:            34 players, OVR 63..85 (mean 69.2)
+
+where low-rated players fall behind (worst first):
+  stat                     low    rest      d    rho  top3%  test
+  Reactions               53.4    66.0   1.64   0.89    94%  different
+  Jumping                 56.4    69.4   1.28   0.69    50%  different
+  PAS                     51.7    61.8   1.17   0.67    37%  different
+  PHY                     57.7    67.9   1.13   0.64    34%  different
+  DRI                     57.4    66.1   1.13   0.62    35%  different
+  Composure               50.4    61.6   0.97   0.61    18%  different
+  DEF                     42.9    56.8   0.91   0.51     7%  different
+  Short Passing           52.1    63.2   0.88   0.56    10%  different
+  Shot Power              52.8    61.4   0.85   0.48     4%  different
+  Long Passing            48.1    58.5   0.80   0.46     2%  different
+  Strength                58.6    67.9   0.78   0.51     2%  different
+  GK Diving               64.6    66.4   0.74   0.37     1%  different
+
+regression tree on OVR (second column = mean OVR in that branch):
+    n   d2h     OVR+     Age-
+   50 65.54    65.54     25.6  
+   31 61.55    61.55    24.39  Reactions <= 64
+▲   5 52.60     52.6     21.2  |  Reactions <= 52
+   26 63.27    63.27       25  |  Reactions >  52
+   11 60.45    60.45    24.45  |  |  Jumping <= 63
+    7 58.57    58.57    24.14  |  |  |  PAS <= 57
+    4 63.75    63.75       25  |  |  |  PAS >  57
+   15 65.33    65.33     25.4  |  |  Jumping >  63
+    7 63.71    63.71       25  |  |  |  Free Kick Accuracy <= 40
+    8 66.75    66.75    25.75  |  |  |  Free Kick Accuracy >  40
+   19 72.05    72.05    27.58  Reactions >  64
+   14 69.79    69.79    27.86  |  Composure <= 73
+    5 67.60     67.6     24.6  |  |  Balance >  67
+    9 71.00       71    29.67  |  |  Balance <= 67
+    5 70.20     70.2     31.4  |  |  |  Composure <= 62
+    4 72.00       72     27.5  |  |  |  Composure >  62
+▼   5 78.40     78.4     26.8  |  Composure >  73
+
+Answer: low-rated players are low-rated mostly because of weak Reactions, Jumping, PAS.
+{"stats": ["Reactions", "Jumping", "PAS"]}
