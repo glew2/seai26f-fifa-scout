@@ -1,0 +1,32 @@
+Exploration labelled: 30 players
+Labelled 50 pool players (budget 50)
+Model selection:
+  OVR+: chosen all stats, lambda=10.0, LOO RMSE=2.317
+  Age-: chosen all stats, lambda=100.0, LOO RMSE=4.181
+Star tag: score >= 0.93 (top 10%) and OVR >= 67.1; 100 stars among 1000 pool players
+  best 1-condition rule F1 = 0.738
+  best 2-condition rule F1 = 0.775
+  best 3-condition rule F1 = 0.785
+
+Rule of thumb - a report looks like a future star if ALL hold:
+  PAS >= 69
+  Ball Control >= 75
+  Jumping >= 56
+
+Pool: rule picks 86 players, 73 of them stars (precision 85%, recall 73%, F1 0.78); base rate 10%
+Labelled players (true OVR/Age): rule picks 11, 9 true stars; 9 of 15 labelled stars caught
+  row    OVR   Age  star
+  231   85.0  24.0  yes
+  919   82.0  24.0  yes
+  432   74.0  19.0  yes
+  393   86.0  27.0  yes
+   21   82.0  25.0  yes
+  990   80.0  24.0  yes
+  784   84.0  27.0  yes
+  755   87.0  29.0  yes
+  363   78.0  24.0  yes
+  510   82.0  32.0  no
+  572   77.0  31.0  no
+(Star tags for unlabelled players come from models, so treat the rule as a screening aid, not a guarantee.)
+Labels used: 50 / 50
+{"rule": [["PAS", ">=", 69], ["Ball Control", ">=", 75], ["Jumping", ">=", 56]]}
