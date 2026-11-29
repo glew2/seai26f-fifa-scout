@@ -1,0 +1,214 @@
+loaded 1000 pool players; diverse phase labelled 35
+first-pass models:
+  OVR+  ridge lambda=3    LOO MAE=1.83
+  Age-  ridge lambda=300  LOO MAE=3.75
+labels spent: 50 / 50
+final models:
+  OVR+  ridge lambda=3    LOO MAE=1.49
+  Age-  ridge lambda=300  LOO MAE=3.29
+flag rule: predicted d2h <= 0.392 (pool's best 20%)
+
+stream decisions (row: pred OVR, pred Age, d2h -> decision):
+     0: OVR~ 60.7 Age~ 25.4 d2h 0.552 -> pass
+     1: OVR~ 68.2 Age~ 25.9 d2h 0.435 -> pass
+     2: OVR~ 57.9 Age~ 26.0 d2h 0.608 -> pass
+     3: OVR~ 48.3 Age~ 25.2 d2h 0.736 -> pass
+     4: OVR~ 61.7 Age~ 25.9 d2h 0.542 -> pass
+     5: OVR~ 65.4 Age~ 25.7 d2h 0.475 -> pass
+     6: OVR~ 68.5 Age~ 25.7 d2h 0.427 -> pass
+     7: OVR~ 66.0 Age~ 25.8 d2h 0.469 -> pass
+     8: OVR~ 50.6 Age~ 25.3 d2h 0.726 -> pass
+     9: OVR~ 63.2 Age~ 26.2 d2h 0.521 -> pass
+    10: OVR~ 60.7 Age~ 24.7 d2h 0.541 -> pass
+    11: OVR~ 63.2 Age~ 26.2 d2h 0.522 -> pass
+    12: OVR~ 58.1 Age~ 25.0 d2h 0.590 -> pass
+    13: OVR~ 66.8 Age~ 25.9 d2h 0.457 -> pass
+    14: OVR~ 63.0 Age~ 25.2 d2h 0.508 -> pass
+    15: OVR~ 72.9 Age~ 25.9 d2h 0.365 -> LOOK CLOSER
+    16: OVR~ 68.5 Age~ 25.7 d2h 0.427 -> pass
+    17: OVR~ 63.9 Age~ 25.9 d2h 0.505 -> pass
+    18: OVR~ 69.0 Age~ 26.2 d2h 0.429 -> pass
+    19: OVR~ 72.7 Age~ 25.6 d2h 0.361 -> LOOK CLOSER
+    20: OVR~ 64.6 Age~ 25.7 d2h 0.489 -> pass
+    21: OVR~ 67.0 Age~ 25.9 d2h 0.455 -> pass
+    22: OVR~ 65.9 Age~ 25.7 d2h 0.467 -> pass
+    23: OVR~ 62.1 Age~ 25.4 d2h 0.526 -> pass
+    24: OVR~ 68.1 Age~ 26.2 d2h 0.444 -> pass
+    25: OVR~ 65.6 Age~ 26.5 d2h 0.488 -> pass
+    26: OVR~ 67.9 Age~ 26.0 d2h 0.442 -> pass
+    27: OVR~ 61.1 Age~ 25.7 d2h 0.549 -> pass
+    28: OVR~ 66.6 Age~ 26.0 d2h 0.462 -> pass
+    29: OVR~ 63.4 Age~ 25.6 d2h 0.508 -> pass
+    30: OVR~ 68.3 Age~ 25.9 d2h 0.434 -> pass
+    31: OVR~ 60.1 Age~ 24.7 d2h 0.552 -> pass
+    32: OVR~ 66.9 Age~ 26.1 d2h 0.459 -> pass
+    33: OVR~ 71.6 Age~ 26.4 d2h 0.396 -> pass
+    34: OVR~ 57.2 Age~ 25.2 d2h 0.608 -> pass
+    35: OVR~ 64.5 Age~ 25.9 d2h 0.495 -> pass
+    36: OVR~ 70.1 Age~ 26.1 d2h 0.409 -> pass
+    37: OVR~ 64.7 Age~ 26.4 d2h 0.501 -> pass
+    38: OVR~ 67.8 Age~ 26.4 d2h 0.452 -> pass
+    39: OVR~ 59.3 Age~ 25.8 d2h 0.581 -> pass
+    40: OVR~ 77.7 Age~ 27.4 d2h 0.349 -> LOOK CLOSER
+    41: OVR~ 61.2 Age~ 25.5 d2h 0.542 -> pass
+    42: OVR~ 54.3 Age~ 22.9 d2h 0.639 -> pass
+    43: OVR~ 50.2 Age~ 22.2 d2h 0.709 -> pass
+    44: OVR~ 78.9 Age~ 26.4 d2h 0.303 -> LOOK CLOSER
+    45: OVR~ 71.7 Age~ 26.0 d2h 0.384 -> LOOK CLOSER
+    46: OVR~ 80.5 Age~ 26.5 d2h 0.292 -> LOOK CLOSER
+    47: OVR~ 68.3 Age~ 27.1 d2h 0.460 -> pass
+    48: OVR~ 78.0 Age~ 27.1 d2h 0.336 -> LOOK CLOSER
+    49: OVR~ 72.6 Age~ 26.3 d2h 0.379 -> LOOK CLOSER
+    50: OVR~ 65.0 Age~ 25.7 d2h 0.483 -> pass
+    51: OVR~ 71.0 Age~ 26.0 d2h 0.394 -> pass
+    52: OVR~ 71.5 Age~ 26.4 d2h 0.396 -> pass
+    53: OVR~ 53.1 Age~ 25.3 d2h 0.681 -> pass
+    54: OVR~ 71.7 Age~ 26.1 d2h 0.388 -> LOOK CLOSER
+    55: OVR~ 56.2 Age~ 25.2 d2h 0.625 -> pass
+    56: OVR~ 71.6 Age~ 25.7 d2h 0.379 -> LOOK CLOSER
+    57: OVR~ 68.1 Age~ 26.2 d2h 0.443 -> pass
+    58: OVR~ 63.0 Age~ 25.6 d2h 0.514 -> pass
+    59: OVR~ 62.1 Age~ 26.3 d2h 0.541 -> pass
+    60: OVR~ 80.9 Age~ 28.6 d2h 0.363 -> LOOK CLOSER
+    61: OVR~ 73.6 Age~ 26.7 d2h 0.376 -> LOOK CLOSER
+    62: OVR~ 66.7 Age~ 25.7 d2h 0.455 -> pass
+    63: OVR~ 64.0 Age~ 25.9 d2h 0.502 -> pass
+    64: OVR~ 74.7 Age~ 26.3 d2h 0.351 -> LOOK CLOSER
+    65: OVR~ 73.2 Age~ 26.4 d2h 0.373 -> LOOK CLOSER
+    66: OVR~ 65.1 Age~ 26.1 d2h 0.489 -> pass
+    67: OVR~ 65.4 Age~ 25.8 d2h 0.480 -> pass
+    68: OVR~ 79.5 Age~ 28.1 d2h 0.354 -> LOOK CLOSER
+    69: OVR~ 68.0 Age~ 25.9 d2h 0.437 -> pass
+    70: OVR~ 70.0 Age~ 26.2 d2h 0.415 -> pass
+    71: OVR~ 62.2 Age~ 25.9 d2h 0.533 -> pass
+    72: OVR~ 68.7 Age~ 26.0 d2h 0.430 -> pass
+    73: OVR~ 64.0 Age~ 25.4 d2h 0.495 -> pass
+    74: OVR~ 48.8 Age~ 25.2 d2h 0.736 -> pass
+    75: OVR~ 71.9 Age~ 26.3 d2h 0.390 -> LOOK CLOSER
+    76: OVR~ 81.4 Age~ 26.3 d2h 0.274 -> LOOK CLOSER
+    77: OVR~ 72.0 Age~ 25.8 d2h 0.376 -> LOOK CLOSER
+    78: OVR~ 68.9 Age~ 25.9 d2h 0.425 -> pass
+    79: OVR~ 67.7 Age~ 26.3 d2h 0.452 -> pass
+    80: OVR~ 65.3 Age~ 25.7 d2h 0.478 -> pass
+    81: OVR~ 69.8 Age~ 26.2 d2h 0.417 -> pass
+    82: OVR~ 69.7 Age~ 26.9 d2h 0.435 -> pass
+    83: OVR~ 72.9 Age~ 26.7 d2h 0.386 -> LOOK CLOSER
+    84: OVR~ 62.1 Age~ 26.3 d2h 0.541 -> pass
+    85: OVR~ 73.5 Age~ 25.7 d2h 0.351 -> LOOK CLOSER
+    86: OVR~ 73.7 Age~ 26.5 d2h 0.369 -> LOOK CLOSER
+    87: OVR~ 73.4 Age~ 26.6 d2h 0.376 -> LOOK CLOSER
+    88: OVR~ 64.5 Age~ 25.1 d2h 0.481 -> pass
+    89: OVR~ 76.2 Age~ 26.4 d2h 0.334 -> LOOK CLOSER
+    90: OVR~ 72.0 Age~ 26.5 d2h 0.392 -> LOOK CLOSER
+    91: OVR~ 70.2 Age~ 26.1 d2h 0.410 -> pass
+    92: OVR~ 65.6 Age~ 26.7 d2h 0.492 -> pass
+    93: OVR~ 65.4 Age~ 25.9 d2h 0.480 -> pass
+    94: OVR~ 65.9 Age~ 26.4 d2h 0.483 -> pass
+    95: OVR~ 62.9 Age~ 25.6 d2h 0.517 -> pass
+    96: OVR~ 68.8 Age~ 25.6 d2h 0.419 -> pass
+    97: OVR~ 62.2 Age~ 25.6 d2h 0.528 -> pass
+    98: OVR~ 65.8 Age~ 25.5 d2h 0.467 -> pass
+    99: OVR~ 72.1 Age~ 26.1 d2h 0.380 -> LOOK CLOSER
+   100: OVR~ 58.8 Age~ 25.3 d2h 0.582 -> pass
+   101: OVR~ 55.8 Age~ 23.8 d2h 0.618 -> pass
+   102: OVR~ 65.4 Age~ 25.9 d2h 0.480 -> pass
+   103: OVR~ 45.3 Age~ 24.8 d2h 0.732 -> pass
+   104: OVR~ 63.5 Age~ 25.5 d2h 0.504 -> pass
+   105: OVR~ 66.2 Age~ 25.9 d2h 0.467 -> pass
+   106: OVR~ 57.2 Age~ 25.0 d2h 0.606 -> pass
+   107: OVR~ 54.8 Age~ 24.9 d2h 0.648 -> pass
+   108: OVR~ 70.9 Age~ 25.8 d2h 0.391 -> LOOK CLOSER
+   109: OVR~ 81.5 Age~ 28.2 d2h 0.343 -> LOOK CLOSER
+   110: OVR~ 68.5 Age~ 26.3 d2h 0.440 -> pass
+   111: OVR~ 52.7 Age~ 25.5 d2h 0.691 -> pass
+   112: OVR~ 74.8 Age~ 26.0 d2h 0.341 -> LOOK CLOSER
+   113: OVR~ 67.1 Age~ 25.7 d2h 0.449 -> pass
+   114: OVR~ 69.6 Age~ 26.1 d2h 0.417 -> pass
+   115: OVR~ 74.8 Age~ 26.1 d2h 0.342 -> LOOK CLOSER
+   116: OVR~ 59.7 Age~ 25.3 d2h 0.566 -> pass
+   117: OVR~ 71.0 Age~ 26.1 d2h 0.396 -> pass
+   118: OVR~ 53.1 Age~ 25.3 d2h 0.683 -> pass
+   119: OVR~ 71.5 Age~ 26.1 d2h 0.390 -> LOOK CLOSER
+   120: OVR~ 69.9 Age~ 25.5 d2h 0.400 -> pass
+   121: OVR~ 80.1 Age~ 26.5 d2h 0.294 -> LOOK CLOSER
+   122: OVR~ 66.3 Age~ 25.2 d2h 0.452 -> pass
+   123: OVR~ 66.9 Age~ 25.7 d2h 0.453 -> pass
+   124: OVR~ 59.1 Age~ 25.4 d2h 0.579 -> pass
+   125: OVR~ 65.2 Age~ 25.8 d2h 0.481 -> pass
+   126: OVR~ 64.4 Age~ 26.2 d2h 0.502 -> pass
+   127: OVR~ 80.1 Age~ 28.7 d2h 0.373 -> LOOK CLOSER
+   128: OVR~ 65.2 Age~ 25.7 d2h 0.481 -> pass
+   129: OVR~ 63.4 Age~ 25.8 d2h 0.512 -> pass
+   130: OVR~ 58.3 Age~ 25.7 d2h 0.597 -> pass
+   131: OVR~ 68.5 Age~ 26.4 d2h 0.442 -> pass
+   132: OVR~ 61.9 Age~ 25.5 d2h 0.531 -> pass
+   133: OVR~ 70.6 Age~ 26.0 d2h 0.400 -> pass
+   134: OVR~ 74.2 Age~ 25.9 d2h 0.345 -> LOOK CLOSER
+   135: OVR~ 80.7 Age~ 28.4 d2h 0.358 -> LOOK CLOSER
+   136: OVR~ 74.2 Age~ 26.4 d2h 0.359 -> LOOK CLOSER
+   137: OVR~ 71.0 Age~ 26.7 d2h 0.411 -> pass
+   138: OVR~ 54.8 Age~ 25.3 d2h 0.652 -> pass
+   139: OVR~ 78.0 Age~ 27.2 d2h 0.339 -> LOOK CLOSER
+   140: OVR~ 70.0 Age~ 26.2 d2h 0.413 -> pass
+   141: OVR~ 66.5 Age~ 25.6 d2h 0.458 -> pass
+   142: OVR~ 71.1 Age~ 26.1 d2h 0.397 -> pass
+   143: OVR~ 52.7 Age~ 25.3 d2h 0.690 -> pass
+   144: OVR~ 60.9 Age~ 25.6 d2h 0.551 -> pass
+   145: OVR~ 76.7 Age~ 26.4 d2h 0.327 -> LOOK CLOSER
+   146: OVR~ 59.9 Age~ 25.2 d2h 0.562 -> pass
+   147: OVR~ 64.2 Age~ 25.7 d2h 0.495 -> pass
+   148: OVR~ 58.1 Age~ 25.8 d2h 0.602 -> pass
+   149: OVR~ 62.2 Age~ 25.8 d2h 0.533 -> pass
+   150: OVR~ 56.7 Age~ 25.1 d2h 0.616 -> pass
+   151: OVR~ 77.8 Age~ 26.9 d2h 0.329 -> LOOK CLOSER
+   152: OVR~ 57.7 Age~ 25.5 d2h 0.603 -> pass
+   153: OVR~ 71.8 Age~ 26.3 d2h 0.390 -> LOOK CLOSER
+   154: OVR~ 74.3 Age~ 26.1 d2h 0.351 -> LOOK CLOSER
+   155: OVR~ 80.8 Age~ 27.0 d2h 0.305 -> LOOK CLOSER
+   156: OVR~ 72.9 Age~ 26.1 d2h 0.370 -> LOOK CLOSER
+   157: OVR~ 75.0 Age~ 26.2 d2h 0.343 -> LOOK CLOSER
+   158: OVR~ 56.6 Age~ 25.4 d2h 0.622 -> pass
+   159: OVR~ 65.1 Age~ 25.8 d2h 0.483 -> pass
+   160: OVR~ 61.4 Age~ 25.4 d2h 0.537 -> pass
+   161: OVR~ 61.4 Age~ 25.8 d2h 0.545 -> pass
+   162: OVR~ 78.2 Age~ 26.9 d2h 0.326 -> LOOK CLOSER
+   163: OVR~ 62.9 Age~ 25.8 d2h 0.519 -> pass
+   164: OVR~ 55.7 Age~ 25.6 d2h 0.639 -> pass
+   165: OVR~ 61.7 Age~ 25.5 d2h 0.535 -> pass
+   166: OVR~ 73.6 Age~ 25.8 d2h 0.352 -> LOOK CLOSER
+   167: OVR~ 67.4 Age~ 26.2 d2h 0.453 -> pass
+   168: OVR~ 60.0 Age~ 25.5 d2h 0.563 -> pass
+   169: OVR~ 65.2 Age~ 25.5 d2h 0.477 -> pass
+   170: OVR~ 59.2 Age~ 25.3 d2h 0.576 -> pass
+   171: OVR~ 72.1 Age~ 25.8 d2h 0.373 -> LOOK CLOSER
+   172: OVR~ 63.4 Age~ 25.7 d2h 0.509 -> pass
+   173: OVR~ 73.2 Age~ 26.3 d2h 0.370 -> LOOK CLOSER
+   174: OVR~ 68.1 Age~ 25.8 d2h 0.436 -> pass
+   175: OVR~ 69.4 Age~ 26.0 d2h 0.419 -> pass
+   176: OVR~ 58.8 Age~ 25.4 d2h 0.582 -> pass
+   177: OVR~ 63.8 Age~ 25.7 d2h 0.502 -> pass
+   178: OVR~ 62.0 Age~ 25.3 d2h 0.526 -> pass
+   179: OVR~ 51.3 Age~ 22.7 d2h 0.692 -> pass
+   180: OVR~ 65.4 Age~ 25.5 d2h 0.474 -> pass
+   181: OVR~ 71.5 Age~ 26.3 d2h 0.396 -> pass
+   182: OVR~ 69.1 Age~ 26.3 d2h 0.429 -> pass
+   183: OVR~ 63.9 Age~ 25.3 d2h 0.495 -> pass
+   184: OVR~ 67.2 Age~ 25.7 d2h 0.448 -> pass
+   185: OVR~ 65.9 Age~ 26.2 d2h 0.479 -> pass
+   186: OVR~ 70.6 Age~ 25.9 d2h 0.397 -> pass
+   187: OVR~ 53.5 Age~ 23.0 d2h 0.653 -> pass
+   188: OVR~ 56.1 Age~ 25.5 d2h 0.631 -> pass
+   189: OVR~ 52.7 Age~ 25.3 d2h 0.690 -> pass
+   190: OVR~ 73.9 Age~ 26.2 d2h 0.357 -> LOOK CLOSER
+   191: OVR~ 67.3 Age~ 25.9 d2h 0.450 -> pass
+   192: OVR~ 56.1 Age~ 25.1 d2h 0.627 -> pass
+   193: OVR~ 63.9 Age~ 25.9 d2h 0.505 -> pass
+   194: OVR~ 65.1 Age~ 25.2 d2h 0.472 -> pass
+   195: OVR~ 70.1 Age~ 25.7 d2h 0.402 -> pass
+   196: OVR~ 59.2 Age~ 23.9 d2h 0.557 -> pass
+   197: OVR~ 72.3 Age~ 26.6 d2h 0.392 -> LOOK CLOSER
+   198: OVR~ 64.8 Age~ 25.7 d2h 0.486 -> pass
+   199: OVR~ 64.5 Age~ 25.5 d2h 0.488 -> pass
+
+200 reports read, 49 flagged for a closer look; labels spent 50 / 50
+{"flagged": [15, 19, 40, 44, 45, 46, 48, 49, 54, 56, 60, 61, 64, 65, 68, 75, 76, 77, 83, 85, 86, 87, 89, 90, 99, 108, 109, 112, 115, 119, 121, 127, 134, 135, 136, 139, 145, 151, 153, 154, 155, 156, 157, 162, 166, 171, 173, 190, 197]}
