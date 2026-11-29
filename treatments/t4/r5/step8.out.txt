@@ -1,0 +1,43 @@
+Labelled 50 players (the 10 youngsters plus a diverse sample).
+Each stat is raised by 1 pool standard deviation(s), capped at the pool maximum.
+row    8  OVR  59.0  Age 20.0  (model OVR  59.8)
+    Reactions             62.0 ->  71.2   predicted OVR +3.14
+    DRI                   64.0 ->  73.3   predicted OVR +1.68
+    Composure             44.0 ->  56.5   predicted OVR +1.53
+row  263  OVR  60.0  Age 19.0  (model OVR  59.2)
+    Reactions             55.0 ->  64.2   predicted OVR +1.88
+    Composure             48.0 ->  60.5   predicted OVR +1.26
+    PHY                   57.0 ->  66.8   predicted OVR +0.92
+row  311  OVR  75.0  Age 20.0  (model OVR  73.5)
+    Reactions             75.0 ->  84.2   predicted OVR +1.55
+    DRI                   70.0 ->  79.3   predicted OVR +1.31
+    PHY                   73.0 ->  82.8   predicted OVR +1.06
+row  398  OVR  59.0  Age 20.0  (model OVR  60.6)
+    Reactions             61.0 ->  70.2   predicted OVR +3.24
+    Composure             55.0 ->  67.5   predicted OVR +1.95
+    DRI                   61.0 ->  70.3   predicted OVR +1.45
+row  433  OVR  63.0  Age 20.0  (model OVR  62.3)
+    Reactions             62.0 ->  71.2   predicted OVR +2.44
+    Composure             58.0 ->  70.5   predicted OVR +1.62
+    DRI                   67.0 ->  76.3   predicted OVR +1.39
+row  443  OVR  54.0  Age 20.0  (model OVR  53.3)
+    Reactions             45.0 ->  54.2   predicted OVR +1.74
+    Composure             44.0 ->  56.5   predicted OVR +1.53
+    PHY                   57.0 ->  66.8   predicted OVR +1.39
+row  466  OVR  68.0  Age 20.0  (model OVR  67.6)
+    Reactions             69.0 ->  78.2   predicted OVR +2.40
+    DRI                   71.0 ->  80.3   predicted OVR +1.64
+    Composure             63.0 ->  75.5   predicted OVR +1.44
+row  477  OVR  65.0  Age 20.0  (model OVR  66.1)
+    Reactions             65.0 ->  74.2   predicted OVR +2.44
+    Composure             66.0 ->  78.5   predicted OVR +1.58
+    DRI                   67.0 ->  76.3   predicted OVR +1.42
+row  501  OVR  55.0  Age 18.0  (model OVR  56.4)
+    Reactions             55.0 ->  64.2   predicted OVR +2.91
+    Composure             53.0 ->  65.5   predicted OVR +1.78
+    PHY                   56.0 ->  65.8   predicted OVR +1.01
+row  899  OVR  58.0  Age 20.0  (model OVR  57.9)
+    Composure             59.0 ->  71.5   predicted OVR +1.82
+    DRI                   64.0 ->  73.3   predicted OVR +1.58
+    Reactions             41.0 ->  50.2   predicted OVR +1.36
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Composure"}}
