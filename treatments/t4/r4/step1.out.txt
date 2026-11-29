@@ -1,0 +1,14 @@
+Loaded 1000 players, 42 free features; goals: ['OVR+', 'Age-']
+Labels used: 50
+Top 10 unusually good young players (row, OVR+, Age-, score):
+  row  294  OVR  82.0  Age 22.0  score +2.14
+  row  231  OVR  85.0  Age 24.0  score +2.02
+  row   96  OVR  88.0  Age 26.0  score +1.90
+  row  753  OVR  80.0  Age 22.0  score +1.88
+  row  919  OVR  82.0  Age 24.0  score +1.63
+  row  393  OVR  86.0  Age 27.0  score +1.38
+  row  990  OVR  80.0  Age 24.0  score +1.37
+  row  404  OVR  77.0  Age 23.0  score +1.23
+  row  784  OVR  84.0  Age 27.0  score +1.12
+  row  109  OVR  80.0  Age 25.0  score +1.11
+{"picks": [294, 231, 96, 753, 919, 393, 990, 404, 784, 109]}
