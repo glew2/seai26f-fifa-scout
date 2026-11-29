@@ -1,0 +1,20 @@
+Loaded 1000 players, 42 free columns.
+Labels after youngsters + neighbours: 40
+Labels bought: 50 / 50
+Labelled OVR range 51.0..75.0 (mean 62.5)
+Ridge alpha (CV): 3.86
+
+ row   OVR  top stats to train (expected OVR gain for +5)
+   8  59.0  (GK) GK Handling +0.19, GK Diving +0.16, GK Kicking +0.15
+ 263  60.0  (GK) GK Handling +0.22, GK Kicking +0.17, GK Diving +0.17
+ 311  75.0  Reactions +0.72, DRI +0.51, PHY +0.37
+ 398  59.0  (GK) GK Handling +0.22, GK Diving +0.18, GK Kicking +0.17
+ 433  63.0  Reactions +0.71, DRI +0.53, PAS +0.33
+ 443  54.0  (GK) GK Handling +0.21, GK Kicking +0.17, GK Diving +0.15
+ 466  68.0  Reactions +0.77, DRI +0.55, PHY +0.38
+ 477  65.0  Reactions +0.76, DRI +0.55, PHY +0.39
+ 501  55.0  (GK) GK Handling +0.23, GK Kicking +0.18, GK Diving +0.17
+ 899  58.0  Reactions +0.70, DRI +0.52, PHY +0.34
+
+Advice: each youngster should work on the first stat listed above.
+{"advice": {"8": "GK Handling", "263": "GK Handling", "311": "Reactions", "398": "GK Handling", "433": "Reactions", "443": "GK Handling", "466": "Reactions", "477": "Reactions", "501": "GK Handling", "899": "Reactions"}}
