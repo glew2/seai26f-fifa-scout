@@ -1,0 +1,2 @@
+treatment,run,step,ask,new_loc,total_loc,runs_ok,json_ok,out_lines,imports_earlier,labels_used,budget_hit,in_tokens,out_tokens,cost_usd,llm_secs,run_secs,model,round_order,who,finished_at
+t2,3,1,1,68,68,1,1,13,0,50,0,1705,1639,0.0232,12.8,0.7,claude-sonnet-5-5,2,Grant Lewison,2026-11-29T00:42:23
