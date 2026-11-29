@@ -1,0 +1,8 @@
+Labelled 50 players
+Skill moves  Count  Mean OVR
+          1     10      66.5
+          2     17      66.5
+          3     22      67.5
+          4      1      82.0
+Correlation (skill moves vs OVR): 0.134
+{"verdict": "yes"}
