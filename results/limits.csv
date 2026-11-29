@@ -19,3 +19,15 @@ when,treatment,run,step,message
 2026-11-28T14:49:50,t2,2,8,You've hit your 5-hour limit · resets 3:10pm (America/New_York) api_error
 2026-11-28T14:59:52,t2,2,8,You've hit your 5-hour limit · resets 3:10pm (America/New_York) api_error
 2026-11-28T15:09:55,t2,2,8,You've hit your 5-hour limit · resets 3:10pm (America/New_York) api_error
+2026-11-29T02:01:36,t1,5,3,You've hit your 5-hour limit · resets 5:40am (America/New_York) api_error
+2026-11-29T02:11:38,t1,5,3,You've hit your 5-hour limit · resets 5:40am (America/New_York) api_error
+2026-11-29T02:21:40,t1,5,3,You've hit your 5-hour limit · resets 5:40am (America/New_York) api_error
+2026-11-29T02:31:41,t1,5,3,You've hit your 5-hour limit · resets 5:40am (America/New_York) api_error
+2026-11-29T02:41:43,t1,5,3,You've hit your 5-hour limit · resets 5:40am (America/New_York) api_error
+2026-11-29T02:51:45,t1,5,3,You've hit your 5-hour limit · resets 5:40am (America/New_York) api_error
+2026-11-29T03:01:47,t1,5,3,You've hit your 5-hour limit · resets 5:40am (America/New_York) api_error
+2026-11-29T03:11:48,t1,5,3,You've hit your 5-hour limit · resets 5:40am (America/New_York) api_error
+2026-11-29T03:21:50,t1,5,3,You've hit your 5-hour limit · resets 5:40am (America/New_York) api_error
+2026-11-29T03:31:51,t1,5,3,You've hit your 5-hour limit · resets 5:40am (America/New_York) api_error
+2026-11-29T03:41:53,t1,5,3,You've hit your 5-hour limit · resets 5:40am (America/New_York) api_error
+2026-11-29T03:51:55,t1,5,3,You've hit your 5-hour limit · resets 5:40am (America/New_York) api_error
