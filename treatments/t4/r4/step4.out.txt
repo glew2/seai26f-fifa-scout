@@ -1,0 +1,23 @@
+Labels used: 50; flag threshold (pool top 10%) = -0.23
+  report  44: predicted score +0.17 -> FLAG, worth a closer look
+  report  45: predicted score -0.10 -> FLAG, worth a closer look
+  report  46: predicted score +0.21 -> FLAG, worth a closer look
+  report  75: predicted score -0.22 -> FLAG, worth a closer look
+  report  85: predicted score -0.12 -> FLAG, worth a closer look
+  report  86: predicted score -0.03 -> FLAG, worth a closer look
+  report  87: predicted score +0.01 -> FLAG, worth a closer look
+  report  89: predicted score +0.03 -> FLAG, worth a closer look
+  report 112: predicted score +0.41 -> FLAG, worth a closer look
+  report 115: predicted score +0.07 -> FLAG, worth a closer look
+  report 119: predicted score -0.21 -> FLAG, worth a closer look
+  report 121: predicted score +0.63 -> FLAG, worth a closer look
+  report 123: predicted score -0.17 -> FLAG, worth a closer look
+  report 134: predicted score +0.05 -> FLAG, worth a closer look
+  report 136: predicted score +0.05 -> FLAG, worth a closer look
+  report 151: predicted score -0.08 -> FLAG, worth a closer look
+  report 157: predicted score +0.07 -> FLAG, worth a closer look
+  report 166: predicted score +0.04 -> FLAG, worth a closer look
+  report 173: predicted score -0.05 -> FLAG, worth a closer look
+  report 190: predicted score +0.38 -> FLAG, worth a closer look
+Flagged 20 of 200 reports.
+{"flagged": [44, 45, 46, 75, 85, 86, 87, 89, 112, 115, 119, 121, 123, 134, 136, 151, 157, 166, 173, 190]}
