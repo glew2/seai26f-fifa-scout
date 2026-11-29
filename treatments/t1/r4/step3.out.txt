@@ -1,0 +1,26 @@
+Loaded 1000 players.
+Skill-move levels in the pool (free column):
+  1 stars:  126 players
+  2 stars:  470 players
+  3 stars:  341 players
+  4 stars:   62 players
+  5 stars:    1 players
+
+Free cross-check (all 1000): Spearman(skill moves, best face stat) = +0.418
+Free cross-check (all 1000): Spearman(skill moves, Dribbling) = +0.809
+
+Labelled 50 players (spent=50), stratified by skill moves.
+
+stars  pool   n  mean OVR            95% CI
+    1   126  13     65.31    [ 62.54,  68.23]
+    2   470  12     63.50    [ 59.87,  67.88]
+    3   341  12     69.08    [ 65.41,  73.00]
+    4    62  12     75.17    [ 70.25,  80.58]
+    5     1   1     86.00    [ 86.00,  86.00]
+
+Spearman rho (skill moves vs OVR) = +0.458, permutation p = 0.0004 (one-sided, 5000 shuffles)
+Population-weighted slope = +3.63 OVR per extra star, 95% bootstrap CI [+1.43, +5.77]
+
+Answer: YES - players with more skill moves have clearly higher ratings (about 3.6 OVR points per extra star).
+Labels used: 50 / 50
+{"verdict": "yes"}
