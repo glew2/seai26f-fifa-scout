@@ -1,0 +1,19 @@
+Seed round: labelled 20 players
+Active round: labelled 10 more (total 30)
+Active round: labelled 10 more (total 40)
+Active round: labelled 10 more (total 50)
+
+Unusually good young players (labelled, best first):
+rank   row   OVR   Age   score
+   1   231    85    24    1.77
+   2    96    88    26    1.59
+   3    98    75    21    1.46
+   4   919    82    24    1.45
+   5   884    73    21    1.25
+   6   990    80    24    1.24
+   7    21    82    25    1.21
+   8   393    86    27    1.13
+   9   363    78    24    1.03
+  10   683    80    25    1.00
+Labels used: 50/50
+{"picks": [231, 96, 98, 919, 884, 990, 21, 393, 363, 683]}
