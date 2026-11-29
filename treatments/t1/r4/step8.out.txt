@@ -1,0 +1,21 @@
+Loaded 1000 players.
+Labelled 50 players (spent=50): the 10 youngsters + spread-out sample.
+Model: OVR = -6.88 + 1.088 * best-position rating; RMSE 2.82, r = 0.962 on labelled players.
+Cross-check: ridge on all position ratings, LOO RMSE 2.70.
+
+Each attribute raised by +5 (capped at 99); predicted OVR gain shown.
+  row   OVR  Age  pos  advice              gain   runners-up
+    8    59   20   GK  GK Handling        +1.14   GK Positioning +1.14, GK Diving +1.14
+  263    60   19   GK  GK Handling        +1.14   GK Positioning +1.14, GK Diving +1.14
+  311    75   20   ST  Finishing          +1.03   Positioning +0.74, Ball Control +0.57
+  398    59   20   GK  GK Handling        +1.14   GK Positioning +1.14, GK Diving +1.14
+  433    63   20   GK  GK Handling        +1.14   GK Positioning +1.14, GK Diving +1.14
+  443    54   20   GK  GK Handling        +1.14   GK Positioning +1.14, GK Diving +1.14
+  466    68   20  CAM  Short Passing      +0.89   Ball Control +0.83, Vision +0.78
+  477    65   20    W  Dribbling          +0.89   Ball Control +0.78, Finishing +0.55
+  501    55   18   GK  GK Handling        +1.14   GK Positioning +1.14, GK Diving +1.14
+  899    58   20   GK  GK Handling        +1.14   GK Positioning +1.14, GK Diving +1.14
+
+Read it as: the advised stat carries the most weight in the player's best role (or lifts him into a better one), with room left to grow.
+Labels used: 50 / 50
+{"advice": {"8": "GK Handling", "263": "GK Handling", "311": "Finishing", "398": "GK Handling", "433": "GK Handling", "443": "GK Handling", "466": "Short Passing", "477": "Dribbling", "501": "GK Handling", "899": "GK Handling"}}
