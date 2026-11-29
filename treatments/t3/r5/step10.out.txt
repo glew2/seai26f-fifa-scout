@@ -1,0 +1,34 @@
+Loaded 1000 players with 42 free columns.
+Random arm labelled: 15
+Method starting sample labelled: 15
+Labelled so far: 35 (method 20, random 15)
+Labelled so far: 40 (method 25, random 15)
+Labelled so far: 45 (method 30, random 15)
+Labelled so far: 50 (method 35, random 15)
+Labels used: 50 / 50
+
+True-label comparison:
+  Method picks (top 10)              n=10  goodness 0.650  OVR  74.0  age 22.8
+  Random players (random picks)      n=15  goodness 0.466  OVR  69.7  age 26.3
+  Best 10 of random players          n=10  goodness 0.534  OVR  71.0  age 24.4
+  All method-labelled players        n=35  goodness 0.478  OVR  70.7  age 26.2
+
+Method picks vs random picks: goodness diff +0.185, 95% CI [+0.107, +0.257], one-sided permutation p = 0.0004
+Harder check vs best 10 of random sample: diff +0.117, one-sided permutation p = 0.0030
+Chance a method pick beats a random player: 87%
+
+Method picks (true labels):
+rank   row    OVR   Age   good
+   1   743   74.0  20.0  0.719
+   2   698   74.0  20.0  0.719
+   3   363   78.0  24.0  0.698
+   4   838   73.0  20.0  0.696
+   5   162   71.0  21.0  0.637
+   6   197   74.0  24.0  0.634
+   7   430   72.0  23.0  0.621
+   8   199   74.0  25.0  0.604
+   9   868   79.0  27.0  0.598
+  10   704   71.0  24.0  0.577
+
+Answer: Yes - our method finds clearly better young players than random picks.
+{"verdict": "yes", "picks": [743, 698, 363, 838, 162, 197, 430, 199, 868, 704]}
