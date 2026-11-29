@@ -1,0 +1,7 @@
+Labelled 50 players (chosen by the step-1 young-star search).
+Best trade-offs (no one labelled is both better and younger):
+  row  |  OVR+ | Age-
+    96 |  88.0 | 26.0
+   294 |  82.0 | 22.0
+   253 |  73.0 | 21.0
+{"front": [96, 294, 253]}
