@@ -1,0 +1,28 @@
+Labelled the 10 youngsters
+Labelled neighbours too (total 50/50)
+
+Advice per youngster (expected OVR gain from +10 points, capped at 99):
+  keeper model: lambda=1.0, LOO RMSE 2.86
+  row    8 (keeper, OVR 59, age 20): work on Reactions
+      top stats: Reactions (+2.21, now 62), Short Passing (+2.07, now 52), Jumping (+1.48, now 53)
+  row  263 (keeper, OVR 60, age 19): work on Reactions
+      top stats: Reactions (+2.19, now 55), Short Passing (+1.76, now 57), Jumping (+1.74, now 60)
+  outfield model: lambda=3.0, LOO RMSE 2.52
+  row  311 (outfield, OVR 75, age 20): work on Reactions
+      top stats: Reactions (+1.53, now 75), Ball Control (+1.28, now 75), Composure (+0.75, now 56)
+  row  398 (keeper, OVR 59, age 20): work on Reactions
+      top stats: Reactions (+2.37, now 61), Short Passing (+2.05, now 61), Jumping (+1.52, now 64)
+  row  433 (keeper, OVR 63, age 20): work on Reactions
+      top stats: Reactions (+2.19, now 62), Short Passing (+2.09, now 57), Jumping (+1.93, now 39)
+  row  443 (keeper, OVR 54, age 20): work on Reactions
+      top stats: Reactions (+2.20, now 45), Jumping (+2.16, now 59), Short Passing (+1.87, now 33)
+  row  466 (outfield, OVR 68, age 20): work on Reactions
+      top stats: Reactions (+1.50, now 69), Ball Control (+1.35, now 72), Composure (+0.82, now 63)
+  row  477 (outfield, OVR 65, age 20): work on Reactions
+      top stats: Reactions (+1.48, now 65), Ball Control (+1.34, now 64), Composure (+0.80, now 66)
+  row  501 (keeper, OVR 55, age 18): work on Reactions
+      top stats: Reactions (+2.16, now 55), Jumping (+2.03, now 56), Short Passing (+1.79, now 54)
+  row  899 (keeper, OVR 58, age 20): work on Reactions
+      top stats: Reactions (+2.09, now 41), Short Passing (+2.03, now 57), Jumping (+1.74, now 43)
+Labels used: 50/50
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
