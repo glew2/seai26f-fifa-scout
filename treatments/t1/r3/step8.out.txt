@@ -1,0 +1,52 @@
+Youngsters labelled: 10
+Labelled 50 pool players (budget 50)
+Template model: OVR ~ 1.27 x best-position score (RMSE 2.74)
+  group GK : 35 labels, lambda=300, LOO RMSE=2.83
+  group ST : 5 labels, lambda=300, LOO RMSE=1.50
+  group CAM: 5 labels, lambda=300, LOO RMSE=0.94
+  group W  : 5 labels, lambda=1e+06, LOO RMSE=0.63
+
+Gain in OVR from +5 points on one stat (capped at 99):
+row    8 (GK, OVR 59, age 20): work on Reactions
+     Reactions            now  62.0  gain +1.60
+     GK Diving            now  65.9  gain +1.33
+     GK Handling          now  63.9  gain +1.33
+row  263 (GK, OVR 60, age 19): work on Reactions
+     Reactions            now  55.0  gain +1.60
+     GK Diving            now  65.9  gain +1.33
+     GK Handling          now  63.9  gain +1.33
+row  311 (ST, OVR 75, age 20): work on Finishing
+     Finishing            now  79.0  gain +1.16
+     Positioning          now  76.0  gain +0.83
+     Shot Power           now  76.0  gain +0.64
+row  398 (GK, OVR 59, age 20): work on Reactions
+     Reactions            now  61.0  gain +1.60
+     GK Diving            now  65.9  gain +1.33
+     GK Handling          now  63.9  gain +1.33
+row  433 (GK, OVR 63, age 20): work on Reactions
+     Reactions            now  62.0  gain +1.60
+     GK Diving            now  65.9  gain +1.33
+     GK Handling          now  63.9  gain +1.33
+row  443 (GK, OVR 54, age 20): work on Reactions
+     Reactions            now  45.0  gain +1.60
+     GK Diving            now  65.9  gain +1.33
+     GK Handling          now  63.9  gain +1.33
+row  466 (CAM, OVR 68, age 20): work on Short Passing
+     Short Passing        now  69.0  gain +1.00
+     Ball Control         now  72.0  gain +0.93
+     Vision               now  68.0  gain +0.87
+row  477 (W, OVR 65, age 20): work on Dribbling
+     Dribbling            now  65.0  gain +1.02
+     Ball Control         now  64.0  gain +0.89
+     Finishing            now  59.0  gain +0.63
+row  501 (GK, OVR 55, age 18): work on Reactions
+     Reactions            now  55.0  gain +1.60
+     GK Diving            now  65.9  gain +1.33
+     GK Handling          now  63.9  gain +1.33
+row  899 (GK, OVR 58, age 20): work on Reactions
+     Reactions            now  41.0  gain +1.60
+     GK Diving            now  65.9  gain +1.33
+     GK Handling          now  63.9  gain +1.33
+(Gains come from a model fitted on labelled look-alike players; they are estimates, not guarantees.)
+Labels used: 50 / 50
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Finishing", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Short Passing", "477": "Dribbling", "501": "Reactions", "899": "Reactions"}}
