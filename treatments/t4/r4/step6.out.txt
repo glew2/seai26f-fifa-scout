@@ -1,0 +1,8 @@
+Labels used: 50; star = top 10% goodness score (>= -0.23)
+Rule of thumb (all must hold):
+  Reactions >= 72
+  Sprint Speed >= 59
+  Crossing <= 72
+Pool: rule flags 78 players, 86% of them stars (base rate 10%); catches 67 of 100 stars
+Labelled players (true labels): rule flags 21, 86% stars vs 56% among all labelled
+{"rule": [["Reactions", ">=", 72], ["Sprint Speed", ">=", 59], ["Crossing", "<=", 72]]}
