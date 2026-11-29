@@ -1,0 +1,9 @@
+Labelled 50 players; 6 are on the best trade-off front (no one is both better and younger):
+  row    OVR   Age
+  479   51.0  20.0
+  926   81.0  22.0
+  231   85.0  24.0
+  724   85.0  24.0
+   96   88.0  26.0
+  417   89.0  32.0
+{"front": [479, 926, 231, 724, 96, 417]}
