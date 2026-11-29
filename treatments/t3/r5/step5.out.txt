@@ -1,0 +1,22 @@
+Loaded 1000 players with 42 free columns.
+Labels used: 50 / 50
+Labelled OVR+: mean 66.2, range 51-88
+Low-rated group: bottom 25% (OVR+ <= 62.1), 250 players
+
+Stats most to blame for low ratings:
+rank stat                  rho(OVR)  low mean  rest mean  gap(sd)   blame  top3%
+   1 Reactions               +0.853      51.3       66.1    +1.62   1.386   100%
+   2 PHY                     +0.790      56.4       68.6    +1.25   0.986    98%
+   3 Composure               +0.662      46.3       62.0    +1.25   0.830    56%
+   4 Jumping                 +0.650      55.2       70.0    +1.21   0.786    20%
+   5 DRI                     +0.784      56.6       65.8    +1.00   0.781    25%
+   6 PAS                     +0.659      51.1       61.2    +1.04   0.686     1%
+   7 Shot Power              +0.578      48.5       61.2    +0.97   0.562     0%
+   8 Strength                +0.556      56.6       68.4    +0.91   0.506     0%
+   9 Ball Control            +0.559      47.9       62.1    +0.80   0.449     0%
+  10 SHO                     +0.596      46.9       57.0    +0.73   0.435     0%
+  11 Stamina                 +0.467      51.7       66.9    +0.91   0.424     0%
+  12 Short Passing           +0.445      49.0       62.9    +0.92   0.410     0%
+
+Answer: low-rated players are low-rated mainly because they are weak at Reactions, PHY, Composure - stats that go strongly with OVR+ and where they trail the rest of the players the most.
+{"stats": ["Reactions", "PHY", "Composure"]}
