@@ -1,0 +1,30 @@
+Labelled 50 players (40 for the method, 10 random).
+Method picks:
+   row    OVR   Age    d2h
+   753   80.0  22.0  0.179
+   231   85.0  24.0  0.190
+   724   85.0  24.0  0.190
+   404   77.0  23.0  0.246
+    21   82.0  25.0  0.252
+   469   78.0  24.0  0.259
+   354   76.0  23.0  0.260
+    96   88.0  26.0  0.266
+   315   84.0  26.0  0.279
+   530   77.0  25.0  0.303
+  mean d2h = 0.242, mean OVR = 81.2, mean age = 24.2
+Random picks:
+   row    OVR   Age    d2h
+   842   65.0  27.0  0.517
+   813   77.0  24.0  0.272
+   631   50.0  20.0  0.673
+   507   78.0  30.0  0.481
+   268   64.0  33.0  0.718
+    40   62.0  21.0  0.468
+    16   68.0  22.0  0.373
+   306   67.0  28.0  0.519
+   175   77.0  28.0  0.410
+    75   60.0  25.0  0.547
+  mean d2h = 0.498, mean OVR = 66.8, mean age = 25.8
+Method improves mean d2h by 0.255; one-sided permutation p = 0.0001
+Answer: yes - the scouting method beats random picking.
+{"verdict": "yes", "picks": [753, 231, 724, 404, 21, 469, 354, 96, 315, 530]}
