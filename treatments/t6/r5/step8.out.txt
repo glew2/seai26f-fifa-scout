@@ -1,0 +1,14 @@
+labels spent: 50
+ridge on 42 columns, train MAE: 1.42
+  row  OVR+  pred  work on             now -> target  gain
+    8    59  61.9  Reactions             62 -> 71.17  +2.04
+  263    60  60.1  Reactions             55 -> 64.17  +2.04
+  311    75  72.0  Reactions             75 -> 84.17  +2.04
+  398    59  63.8  Reactions             61 -> 70.17  +2.04
+  433    63  62.6  Reactions             62 -> 71.17  +2.04
+  443    54  50.7  Reactions             45 -> 54.17  +2.04
+  466    68  67.4  Reactions             69 -> 78.17  +2.04
+  477    65  67.5  Reactions             65 -> 74.17  +2.04
+  501    55  56.1  Reactions             55 -> 64.17  +2.04
+  899    58  58.4  Reactions             41 -> 50.17  +2.04
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
