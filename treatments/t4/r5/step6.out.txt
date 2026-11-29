@@ -1,0 +1,7 @@
+Labelled 50 players to learn what a future star looks like.
+Rule of thumb (all must hold):
+  DRI >= 71.5
+  DRI >= 74.5
+  Acceleration >= 68.5
+On the 1,000-player pool: rule matches 76 players; 86% of them are stars (base rate 10%), catching 65% of all stars.
+{"rule": [["DRI", ">=", 71.5], ["DRI", ">=", 74.5], ["Acceleration", ">=", 68.5]]}
