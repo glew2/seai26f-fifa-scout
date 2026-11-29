@@ -1,0 +1,67 @@
+Pool: 1000 players, 51 features.
+Seed labels bought: 30
+Labels bought: 50 / 50
+Labelled OVR 54..89, Age 18..37
+Initial flag threshold (pool 80th pct): 0.391
+
+ row  predOVR  predAge   score     thr  decision
+   0     63.6     22.5   0.030   0.391  pass
+   1     70.5     25.8   0.333   0.390  pass
+   2     59.6     25.8  -1.252   0.389  pass
+   3     55.6     23.1  -1.277   0.389  pass
+   4     64.7     23.6  -0.044   0.389  pass
+   5     64.5     24.9  -0.346   0.388  pass
+   6     67.3     22.5   0.561   0.388  LOOK CLOSER
+   7     69.6     25.9   0.174   0.389  pass
+   8     55.1     23.5  -1.429   0.389  pass
+   9     65.9     28.0  -0.816   0.389  pass
+  15     74.7     24.8   1.164   0.387  LOOK CLOSER
+  16     69.0     24.4   0.399   0.388  LOOK CLOSER
+  19     71.4     25.4   0.556   0.389  LOOK CLOSER
+  30     69.2     24.3   0.454   0.387  LOOK CLOSER
+  44     78.6     26.3   1.407   0.381  LOOK CLOSER
+  45     70.8     25.7   0.402   0.385  LOOK CLOSER
+  46     78.8     26.6   1.384   0.387  LOOK CLOSER
+  48     79.8     27.4   1.356   0.387  LOOK CLOSER
+  49     74.0     27.7   0.424   0.389  LOOK CLOSER
+  51     71.0     25.8   0.412   0.390  LOOK CLOSER
+  54     71.7     25.8   0.506   0.391  LOOK CLOSER
+  56     73.5     25.3   0.888   0.394  LOOK CLOSER
+  60     81.2     31.1   0.754   0.395  LOOK CLOSER
+  64     74.3     25.4   0.985   0.395  LOOK CLOSER
+  68     78.3     30.4   0.490   0.395  LOOK CLOSER
+  75     73.0     26.1   0.620   0.395  LOOK CLOSER
+  76     78.5     24.1   1.864   0.396  LOOK CLOSER
+  77     72.7     25.8   0.651   0.399  LOOK CLOSER
+  85     73.0     25.8   0.702   0.397  LOOK CLOSER
+  87     73.6     27.0   0.542   0.399  LOOK CLOSER
+  89     75.3     26.4   0.906   0.400  LOOK CLOSER
+ 108     69.7     24.7   0.445   0.392  LOOK CLOSER
+ 109     80.5     30.5   0.797   0.395  LOOK CLOSER
+ 112     75.6     24.6   1.348   0.396  LOOK CLOSER
+ 115     74.8     24.3   1.287   0.397  LOOK CLOSER
+ 121     79.3     27.1   1.334   0.396  LOOK CLOSER
+ 127     79.6     30.5   0.656   0.396  LOOK CLOSER
+ 134     73.8     25.1   0.964   0.395  LOOK CLOSER
+ 135     80.4     30.8   0.719   0.397  LOOK CLOSER
+ 136     73.4     26.5   0.597   0.399  LOOK CLOSER
+ 139     76.2     28.6   0.571   0.400  LOOK CLOSER
+ 140     70.7     25.2   0.482   0.401  LOOK CLOSER
+ 141     70.8     23.5   0.876   0.402  LOOK CLOSER
+ 142     71.3     25.2   0.584   0.405  LOOK CLOSER
+ 145     76.6     25.3   1.331   0.407  LOOK CLOSER
+ 151     77.8     25.1   1.539   0.406  LOOK CLOSER
+ 154     74.1     25.7   0.883   0.407  LOOK CLOSER
+ 155     79.2     27.4   1.266   0.409  LOOK CLOSER
+ 156     73.0     26.0   0.662   0.410  LOOK CLOSER
+ 157     76.1     24.6   1.400   0.410  LOOK CLOSER
+ 162     78.2     26.8   1.249   0.410  LOOK CLOSER
+ 166     74.0     26.0   0.802   0.410  LOOK CLOSER
+ 171     71.2     25.2   0.556   0.410  LOOK CLOSER
+ 173     73.4     25.8   0.757   0.410  LOOK CLOSER
+ 186     70.0     24.7   0.508   0.410  LOOK CLOSER
+ 190     75.2     25.8   1.019   0.410  LOOK CLOSER
+ 195     70.8     25.1   0.536   0.410  LOOK CLOSER
+
+Reports processed: 200; flagged: 48
+{"flagged": [6, 15, 16, 19, 30, 44, 45, 46, 48, 49, 51, 54, 56, 60, 64, 68, 75, 76, 77, 85, 87, 89, 108, 109, 112, 115, 121, 127, 134, 135, 136, 139, 140, 141, 142, 145, 151, 154, 155, 156, 157, 162, 166, 171, 173, 186, 190, 195]}
