@@ -1,0 +1,7 @@
+labels spent: 50
+group      n   mean OVR+  mean Age-  mean d2h  median d2h
+method    10      78.10      24.40     0.372     0.375
+random    10      65.70      24.90     0.592     0.684
+cohen d 1.811  cliffs delta 0.830  significantly different: true
+Answer: yes, our method picks better players than random.
+{"verdict": "yes", "picks": [231, 354, 21, 191, 96, 84, 393, 119, 856, 748]}
