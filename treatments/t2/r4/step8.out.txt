@@ -1,0 +1,13 @@
+Labelled 50 players. Ridge lambda = 10.0 (CV RMSE 2.92).
+ row pred OVR            best stat   now  +pts OVR gain
+   8     60.2            Reactions    62     5     1.26
+ 263     58.6            Reactions    55     5     1.26
+ 311     71.0            Reactions    75     5     1.26
+ 398     63.4            Reactions    61     5     1.26
+ 433     58.8            Reactions    62     5     1.26
+ 443     50.2            Reactions    45     5     1.26
+ 466     67.0            Reactions    69     5     1.26
+ 477     67.2            Reactions    65     5     1.26
+ 501     55.9            Reactions    55     5     1.26
+ 899     55.0            Reactions    41     5     1.26
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
