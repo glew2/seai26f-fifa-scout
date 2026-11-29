@@ -1,0 +1,29 @@
+loaded 1000 players, 42 free columns
+our method: 30 labels (22 active learning, 8 tree-guided)
+random baseline: 20 random players (20 new labels)
+total labels spent: 50
+
+our picks (best first):
+  rank    row   OVR   Age    d2h
+     1    354    76    23  0.258
+     2    231    85    24  0.264
+     3     21    82    25  0.330
+     4    191    72    23  0.334
+     5     96    88    26  0.389
+     6    393    86    27  0.451
+     7    119    84    27  0.452
+     8    748    70    25  0.461
+     9    895    72    26  0.469
+    10    916    68    24  0.472
+
+comparison (lower d2h = closer to high-OVR, young):
+  group                     n     d2h     OVR     Age
+  our picks                10   0.388    78.3    25.0
+  random players           20   0.619    65.1    25.1
+
+(a) picks vs random players: cohen d 2.29, cliffs delta 0.94, ks 2.45 -> different
+(b) budget-matched random (30 random labels, keep best 10): mean d2h 0.508
+    our picks beat it in 100% of 2000 bootstraps
+
+Answer: YES - our method finds clearly better young players than random picking.
+{"verdict": "yes", "picks": [354, 231, 21, 191, 96, 393, 119, 748, 895, 916]}
