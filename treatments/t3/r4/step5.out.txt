@@ -1,0 +1,19 @@
+Loaded 1000 players, 42 free stats.
+Labels bought: 50 / 50
+Labelled OVR range 50.0..82.0; low-rated = OVR <= 64.0 (17 players)
+
+Stats where low-rated players fall short (worst first):
+                stat  low mean  rest mean  deficit(sd)    rho   blame
+           Reactions      56.8       67.6         1.48   0.87   1.347
+                 DRI      59.2       67.5         1.14   0.74   0.882
+                 PAS      53.8       62.4         1.16   0.64   0.749
+        Ball Control      52.4       66.2         0.84   0.70   0.607
+           Composure      53.6       63.7         0.97   0.57   0.574
+           Dribbling      48.4       62.8         0.79   0.63   0.514
+       Short Passing      53.9       66.2         0.86   0.53   0.481
+              Vision      49.4       60.5         0.93   0.49   0.466
+         Positioning      42.9       59.1         0.85   0.50   0.437
+        Long Passing      49.1       60.4         0.84   0.48   0.427
+
+Answer: low-rated players are low-rated mainly because of weak Reactions, DRI, PAS.
+{"stats": ["Reactions", "DRI", "PAS"]}
