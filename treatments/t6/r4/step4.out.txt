@@ -1,0 +1,74 @@
+    n   d2h     OVR+     Age-
+   50  0.56    67.32    25.72  
+   16  0.47    74.44    26.56  Reactions >  65
+    7  0.33    69.71    23.14  |  Skill moves <= 2
+▲   3  0.25    71.67       22  |  |  Finishing >  47
+    4  0.40    68.25       24  |  |  Finishing <= 47
+    9  0.57    78.11    29.22  |  Skill moves >  2
+    5  0.49     80.6     27.8  |  |  Shot Power >  77
+    4  0.67       75       31  |  |  Shot Power <= 77
+   34  0.60    63.97    25.32  Reactions <= 65
+   24  0.57    65.04    25.33  |  Sprint Speed >  65
+   11  0.48    65.64    23.55  |  |  Free Kick Accuracy <= 44
+    4  0.41       67       23  |  |  |  Finishing >  58
+    7  0.53    64.86    23.86  |  |  |  Finishing <= 58
+   13  0.64    64.54    26.85  |  |  Free Kick Accuracy >  44
+    6  0.57     64.5       24  |  |  |  Long Shots >  53
+    7  0.71    64.57    29.29  |  |  |  Long Shots <= 53
+   10  0.68     61.4     25.3  |  Sprint Speed <= 65
+    6  0.64    60.17       23  |  |  Jumping <= 69
+    3  0.62    64.67       26  |  |  |  PHY >  49
+    3  0.66    55.67       20  |  |  |  PHY <= 49
+▼   4  0.75    63.25    28.75  |  |  Jumping >  69
+
+labels spent: 50
+flag bar: guessed d2h <= 0.411
+
+report  16  guess d2h 0.411  -> closer look
+report  18  guess d2h 0.250  -> closer look
+report  19  guess d2h 0.411  -> closer look
+report  20  guess d2h 0.411  -> closer look
+report  23  guess d2h 0.250  -> closer look
+report  26  guess d2h 0.250  -> closer look
+report  33  guess d2h 0.399  -> closer look
+report  36  guess d2h 0.250  -> closer look
+report  37  guess d2h 0.411  -> closer look
+report  38  guess d2h 0.250  -> closer look
+report  40  guess d2h 0.399  -> closer look
+report  46  guess d2h 0.399  -> closer look
+report  47  guess d2h 0.399  -> closer look
+report  60  guess d2h 0.399  -> closer look
+report  68  guess d2h 0.399  -> closer look
+report  70  guess d2h 0.250  -> closer look
+report  78  guess d2h 0.399  -> closer look
+report  79  guess d2h 0.399  -> closer look
+report  80  guess d2h 0.411  -> closer look
+report  81  guess d2h 0.250  -> closer look
+report  82  guess d2h 0.250  -> closer look
+report  88  guess d2h 0.411  -> closer look
+report 109  guess d2h 0.399  -> closer look
+report 110  guess d2h 0.250  -> closer look
+report 112  guess d2h 0.399  -> closer look
+report 114  guess d2h 0.250  -> closer look
+report 115  guess d2h 0.399  -> closer look
+report 117  guess d2h 0.411  -> closer look
+report 119  guess d2h 0.250  -> closer look
+report 120  guess d2h 0.250  -> closer look
+report 122  guess d2h 0.411  -> closer look
+report 123  guess d2h 0.250  -> closer look
+report 127  guess d2h 0.399  -> closer look
+report 135  guess d2h 0.399  -> closer look
+report 140  guess d2h 0.399  -> closer look
+report 145  guess d2h 0.399  -> closer look
+report 151  guess d2h 0.399  -> closer look
+report 157  guess d2h 0.399  -> closer look
+report 163  guess d2h 0.411  -> closer look
+report 175  guess d2h 0.399  -> closer look
+report 181  guess d2h 0.399  -> closer look
+report 182  guess d2h 0.399  -> closer look
+report 191  guess d2h 0.250  -> closer look
+report 197  guess d2h 0.399  -> closer look
+report 198  guess d2h 0.411  -> closer look
+
+flagged 45 of 200 reports
+{"flagged": [16, 18, 19, 20, 23, 26, 33, 36, 37, 38, 40, 46, 47, 60, 68, 70, 78, 79, 80, 81, 82, 88, 109, 110, 112, 114, 115, 117, 119, 120, 122, 123, 127, 135, 140, 145, 151, 157, 163, 175, 181, 182, 191, 197, 198]}
