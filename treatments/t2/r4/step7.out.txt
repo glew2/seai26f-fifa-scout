@@ -1,0 +1,8 @@
+Labelled 50 players. Best trade-offs between rating and youth (5 players; nobody labelled is both better and younger):
+  row    OVR   Age
+  698   74.0  20.0
+  219   79.0  22.0
+  231   85.0  24.0
+   96   88.0  26.0
+  417   89.0  32.0
+{"front": [698, 219, 231, 96, 417]}
