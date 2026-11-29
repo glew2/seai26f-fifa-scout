@@ -1,0 +1,20 @@
+Loaded 1000 players, 23 engineered free features.
+Round 0: labelled 20 players (stratified).
+Round 1: labelled 30 (spent=30).
+Round 2: labelled 40 (spent=40).
+Round 3: labelled 50 (spent=50).
+
+Top 10 unusually good young players (labelled, true values):
+rank   row    OVR   Age  front   score
+   1   294   82.0  22.0      0    1.82
+   2   231   85.0  24.0      0    1.60
+   3   743   74.0  20.0      0    1.58
+   4   668   68.0  18.0      0    1.52
+   5    96   88.0  26.0      0    1.39
+   6   919   82.0  24.0      1    1.33
+   7   354   76.0  23.0      1    1.03
+   8   315   84.0  26.0      1    1.03
+   9   393   86.0  27.0      1    0.97
+  10   755   87.0  29.0      1    0.57
+Labels used: 50 / 50
+{"picks": [294, 231, 743, 668, 96, 919, 354, 315, 393, 755]}
