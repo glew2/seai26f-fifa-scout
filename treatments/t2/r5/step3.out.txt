@@ -1,0 +1,9 @@
+Labelled 50 players.
+skill moves  players  mean OVR
+          1       10      66.3
+          2       21      65.0
+          3       16      68.8
+          4        3      71.0
+Correlation between skill moves and OVR: 0.19
+More skill moves does go with a higher rating in this sample.
+{"verdict": "yes"}
