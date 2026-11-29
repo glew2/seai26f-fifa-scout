@@ -1,0 +1,20 @@
+labels spent: 50
+
+method   n=25  best d2h 0.235  median d2h 0.538  mean d2h 0.534  mean OVR 69.0  mean Age 25.1
+random   n=25  best d2h 0.163  median d2h 0.640  mean d2h 0.586  mean OVR 65.6  mean Age 25.8
+
+cohen 0.36  cliffs 0.25  ks 0.85  -> statistically different
+rank tiers (0 = lowest d2h): method 0, random 1
+
+  row    d2h   OVR   Age
+  354  0.235    76    23
+   84  0.288    70    21
+   96  0.388    88    26
+  748  0.417    70    25
+  916  0.421    68    24
+  578  0.427    66    22
+  735  0.427    66    22
+  895  0.437    72    26
+  480  0.447    66    23
+  393  0.449    86    27
+{"verdict": "yes", "picks": [354, 84, 96, 748, 916, 578, 735, 895, 480, 393]}
