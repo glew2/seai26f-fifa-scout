@@ -1,0 +1,37 @@
+stage A: 30 labels spread over the quality proxy
+surrogate models from stage A:
+  OVR+  ridge: lambda=1  LOO MAE=1.09
+  Age-  ridge: lambda=100  LOO MAE=2.79
+stage B: labels spent now 50 (best predicted d2h first)
+surrogate models refit on all labels:
+  OVR+  ridge: lambda=1  LOO MAE=1.03
+  Age-  ridge: lambda=30  LOO MAE=3.12
+
+stars: best 13 of 50 labelled players by d2h (d2h <= 0.455)
+   row   OVR   Age    d2h
+   588    77    21  0.155
+   432    74    19  0.181
+   743    74    20  0.192
+   838    73    20  0.220
+   314    75    23  0.258
+   246    75    24  0.309
+    15    77    25  0.352
+   345    77    25  0.352
+   198    72    24  0.363
+   704    71    24  0.389
+   668    68    18  0.401
+   629    72    25  0.414
+   886    67    21  0.455
+
+Rule of thumb (all conditions must hold):
+  IF  DRI >= 75
+  AND Acceleration >= 70
+  AND Long Passing <= 71
+  THEN this player is worth watching as a future star
+
+on the 50 labelled players: F1=0.88  stars caught 11/13  false alarms 1  precision 0.92
+(base rate: 26% of labelled players are stars)
+
+on all 1000 players: rule picks 45; mean predicted d2h 0.454 for picks vs 0.592 for the rest
+(lower d2h = higher rated and younger. Caveat: learned from 50 labels.)
+{"rule": [["DRI", ">=", 75], ["Acceleration", ">=", 70], ["Long Passing", "<=", 71]]}
