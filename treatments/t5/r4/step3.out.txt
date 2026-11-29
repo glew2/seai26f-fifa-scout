@@ -1,0 +1,27 @@
+loaded 1000 players
+
+players per skill-moves level (whole file, free column):
+  1 stars:  126 players
+  2 stars:  470 players
+  3 stars:  341 players
+  4 stars:   62 players
+  5 stars:    1 players
+
+labels spent: 50
+
+OVR by skill-moves level (labelled sample):
+   stars    n    mean  median     sd
+       1   13    65.8    68.0    7.9
+       2   12    61.6    64.0    6.1
+       3   12    71.8    72.0    5.3
+       4   12    74.8    75.0    5.9
+       5    1    86.0    86.0    0.0
+
+Spearman rho(skill moves, OVR) = 0.540, one-sided permutation p = 0.0002
+
+1-2 stars: n=25 mean OVR 63.8 | 4-5 stars: n=13 mean OVR 75.7
+  cohen d 1.69, cliffs delta 0.79, ks 1.79 -> different
+
+Answer: YES - players with more skill moves do tend to have higher ratings.
+(based on 50 labelled players, stratified by skill moves)
+{"verdict": "yes"}
