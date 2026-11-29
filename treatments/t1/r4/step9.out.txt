@@ -1,0 +1,25 @@
+Loaded 1000 reference players and 100 suspect reports; 42 shared free columns.
+Reference pool: 772 outfield players, 228 goalkeepers.
+Pool consistency scores: median 2.63, 99.5th pct 6.54 -> suspect cutoff 7.85
+
+ row   score  model z     group  reasons
+   1  432.92   432.02        GK * PAS=670 outside 1-99; PAS=670 but rest of profile implies ~71 (GK model, z=432.0)
+   4  267.55   266.65        GK * Sliding Tackle=760 outside 1-99; Sliding Tackle=760 but rest of profile implies ~68 (GK model, z=266.7)
+  27  256.62   255.72        GK * Sprint Speed=690 outside 1-99; Sprint Speed=690 but rest of profile implies ~78 (GK model, z=255.7)
+   7   90.76    76.47        GK * Composure=580 outside 1-99; Composure=580 but rest of profile implies ~55 (GK model, z=76.5)
+  74   88.51    21.04        GK * Balance=-82 outside 1-99; Balance=-82 but rest of profile implies ~76 (GK model, z=21.0)
+  94   88.23    53.44        GK * PHY=-76 outside 1-99; PHY=-76 but rest of profile implies ~71 (GK model, z=53.4)
+  73   81.30     9.91        GK * Heading Accuracy=-11 outside 1-99; Heading Accuracy=-11 but rest of profile implies ~17 (GK model, z=9.9)
+  49   48.11    47.91        GK * DRI=5 far outside pool range; DRI=5 but rest of profile implies ~59 (GK model, z=47.9)
+  61   18.91    18.91        GK * Finishing=47 but rest of profile implies ~6 (GK model, z=18.9)
+  36   14.13    14.13  outfield * Crossing=4 but rest of profile implies ~45 (outfield model, z=14.1)
+  40    9.25     9.25  outfield * Positioning=4 but rest of profile implies ~49 (outfield model, z=9.3)
+   2    6.10     6.10  outfield   -
+  67    5.96     5.96  outfield   -
+  83    5.62     5.62        GK   -
+   9    5.60     5.60  outfield   -
+
+11 reports above the cutoff; reporting 10 (most suspicious first).
+Read it as: each flagged report has a stat that is impossible, or that does not fit the rest of the player's profile far beyond normal variation.
+Labels used: 0 (none needed)
+{"suspects": [1, 4, 27, 7, 74, 94, 73, 49, 61, 36]}
