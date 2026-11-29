@@ -1,0 +1,23 @@
+Loaded 1000 players, 42 free columns.
+Labelled 50 players (oracle spent 50).
+Low-rated = bottom 25% of (predicted/true) OVR: OVR <= 62.6, 250 players.
+Labelled OVR range 50-86, mean 66.9.
+
+Columns most to blame for low ratings:
+              column link(rho)  gap(sd)  blame  low mean  others
+           Reactions     +0.89     1.54   1.38      51.6    66.0
+           Composure     +0.80     1.35   1.07      44.9    62.4
+                 DRI     +0.74     1.19   0.89      55.6    66.2
+       Short Passing     +0.70     1.18   0.82      46.6    63.7
+        Ball Control     +0.70     1.09   0.77      44.6    63.2
+          Shot Power     +0.62     1.18   0.74      47.2    61.6
+                 PAS     +0.70     1.05   0.73      50.7    61.3
+           Dribbling     +0.64     1.08   0.69      41.8    60.1
+             Stamina     +0.56     1.19   0.67      49.5    67.6
+        Long Passing     +0.64     1.01   0.65      42.0    58.2
+
+Check - extra-trees importances for OVR+: Reactions 0.304, Composure 0.140, DRI 0.085, Jumping 0.062, Short Passing 0.034
+
+Answer: low-rated players are low-rated mainly because of weak Reactions, Composure and DRI.
+Labels used: 50 / 50
+{"stats": ["Reactions", "Composure", "DRI"]}
