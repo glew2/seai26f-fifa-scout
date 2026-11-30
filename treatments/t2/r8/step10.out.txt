@@ -1,0 +1,10 @@
+Labelled 49 players: 25 chosen by our method, 25 at random (any overlap is paid for once).
+Best 10 from each group (score: 1 is ideal):
+group       mean score  mean OVR  mean age
+our method       0.636      80.1      26.0
+random           0.580      72.4      24.3
+
+Difference in mean score: +0.055 (one-sided permutation p = 0.0929).
+No: this test gives no clear evidence that our method beats random picking.
+This is a single trial with 25 labels each; it does not measure how the result varies between runs or with a 50-label search.
+{"verdict": "no", "picks": [919, 96, 959, 277, 536, 1, 868, 843, 283, 322]}
