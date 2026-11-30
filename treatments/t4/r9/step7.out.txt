@@ -1,0 +1,8 @@
+Labelled 50 players. Best good-vs-young trade-offs (no labelled player is both better and younger):
+  row    OVR   Age
+   96   88.0  26.0
+  294   82.0  22.0
+  728   76.0  21.0
+  377   66.0  19.0
+Moving down the list: each player is younger but lower rated than the one above.
+{"front": [96, 294, 728, 377]}
