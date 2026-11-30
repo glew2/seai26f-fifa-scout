@@ -1,0 +1,16 @@
+Labelled 50 players (budget 50); OVR 54-89, Age 18-37.
+Future stars: best 15% by d2h (<= 0.479); 150 pool players, mean OVR~70.0, mean Age~24.0 (pool: 66.5, 24.9).
+Searching 1371 candidate conditions, up to 3 per rule.
+  best 1-condition rule: F0.5 = 0.532
+  best 2-condition rule: F0.5 = 0.610
+  best 3-condition rule: F0.5 = 0.661
+
+Rule of thumb - flag a player as a future star if ALL hold:
+  SHO >= 58
+  Acceleration >= 78
+  Weak foot <= 3
+
+On the pool (surrogate + true labels): flags 75 players, 79% are stars (base rate 15%), catches 39% of stars.
+Flagged players: mean OVR~71.2, mean Age~24.1; others: OVR~66.1, Age~24.9.
+Check on the 50 truly labelled players: rule flags 14, 10 are true stars; true OVR 77.7 vs 68.9, true Age 24.6 vs 25.8.
+{"rule": [["SHO", ">=", 58], ["Acceleration", ">=", 78], ["Weak foot", "<=", 3]]}
