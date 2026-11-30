@@ -1,0 +1,25 @@
+pool: 1000 players
+labelled 50 players, studying 40 outfield players, spent 50 of 50
+low-rated: OVR <= 64 (14 players); rest: 26 players
+
+stats where low-rated players fall furthest behind:
+  stat                 lowMean  restMu  cohenD    rho  test
+  Reactions               52.9    67.8    2.49   0.94  different
+  Composure               50.2    67.4    2.42   0.93  different
+  Ball Control            52.3    69.9    2.10   0.87  different
+  Short Passing           53.0    68.2    2.10   0.86  different
+  Long Shots              37.5    60.6    2.05   0.78  different
+  PAS                     48.3    63.4    1.77   0.78  different
+  DRI                     53.4    68.8    1.77   0.80  different
+  Curve                   40.8    60.3    1.71   0.75  different
+  Shot Power              50.4    67.1    1.69   0.78  different
+  SHO                     41.9    61.7    1.67   0.75  different
+  Dribbling               52.1    68.1    1.62   0.76  different
+  Positioning             45.1    65.0    1.56   0.74  different
+
+answer: low-rated players are low-rated mostly because of weak:
+  1. Reactions
+  2. Composure
+  3. Ball Control
+labels spent: 50
+{"stats": ["Reactions", "Composure", "Ball Control"]}
