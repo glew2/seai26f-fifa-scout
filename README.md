@@ -107,6 +107,24 @@ Lua 5.1 (set `LUA` to the interpreter if it is not on the PATH).
 
 Teammates running rounds on their own machine: see [docs/running-rounds.md](docs/running-rounds.md).
 
+T7 (by hand, plain Python, in `treatments/t7/r1/`) is recorded with the same
+columns, commits and tags by `scripts/run_t7.py`:
+
+```bash
+python scripts/run_t7.py start 1   # start the clock and show the ask
+python scripts/run_t7.py try 1     # run it, record nothing (repeat freely)
+python scripts/run_t7.py done 1    # final run: record, commit, tag v2-t7-r1-step1
+python scripts/run_t7.py status
+```
+
+For T7, new lines for a step are the code lines added to any `.py` file in the
+folder since the last recorded step, so shared base methods (in a helper module
+or in step 1) count where they are first written.
+T7's base is our own week 7 Python ports of ezr (`eg2.py` to `eg6.py`,
+`rand.py`, 1,015 code lines), copied in unchanged, so they count in step 1.
+Their writing time is an estimate (`done 1 --base-minutes N`); the measured
+and estimated parts are kept apart in `treatments/t7/r1/clock.json`.
+
 ## Steps and tags
 
 Each finished step is committed and tagged `v2-<treatment>-r<run>-step<n>`,

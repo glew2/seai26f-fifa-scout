@@ -343,7 +343,8 @@ def summary(rows):
     print(f"{t}: {runs} runs, {sum(int(r['in_tokens']) for r in got):,} tokens in, "
           f"{sum(int(r['out_tokens']) for r in got):,} out, "
           f"${sum(float(r['cost_usd']) for r in got):.2f} (API-equivalent), "
-          f"{sum(float(r['llm_secs']) for r in got) / 60:.1f} min of LLM time")
+          f"{sum(float(r['llm_secs']) for r in got) / 60:.1f} min of "
+          f"{'hand-writing' if t == 't7' else 'LLM'} time")
 
 def rounds_arg(s):
   out = []

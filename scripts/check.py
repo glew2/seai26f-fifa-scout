@@ -227,7 +227,9 @@ def main():
     if k > len(STEPS): continue
     ans = last_json(f.read_text(encoding="utf-8", errors="replace"))
     m = score(T, k, ans) if ans is not None else {}
-    code = [c for c in f.parent.glob(f"step{k}.*") if c.suffix in (".py", ".lua")]
+    # the step's file, plus any helper module that is not a step file (T7 may have one)
+    code = [c for c in f.parent.iterdir() if c.suffix in (".py", ".lua")
+            and (c.stem == f"step{k}" or not c.stem.startswith("step"))]
     text = "\n".join(c.read_text(encoding="utf-8", errors="replace") for c in code)
     ledger = f.parent / f"step{k}.labels"
     try: used = len(json.loads(ledger.read_text())) if ledger.exists() else 0
