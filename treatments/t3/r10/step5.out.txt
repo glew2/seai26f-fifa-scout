@@ -1,0 +1,19 @@
+Loaded 1000 players, 42 free columns from C:\Users\glewi\development\CSC491\fifa-scout\data\scout1000.csv
+Labels spent: 50 / 50; OVR range 53-89
+Low-rated group: bottom 25% of pool (OVR <= 62.3), 250 players (12 of them labelled)
+
+Why low-rated players are low-rated (most to blame first):
+rank  stat                    rho  gap(sd)  low avg  rest avg   blame
+   1  Reactions             +0.92    -1.68     50.9      66.3   1.542
+   2  PAS                   +0.74    -1.14     50.4      61.4   0.842
+   3  DRI                   +0.77    -1.06     56.1      66.0   0.818
+   4  Composure             +0.62    -1.26     46.2      62.0   0.789
+   5  PHY                   +0.67    -1.10     57.5      68.2   0.737
+   6  Jumping               +0.54    -1.07     56.4      69.6   0.577
+   7  Shot Power            +0.52    -1.00     48.3      61.2   0.518
+   8  SHO                   +0.64    -0.78     46.4      57.2   0.503
+   9  Vision                +0.46    -0.98     44.3      57.7   0.452
+  10  Long Passing          +0.41    -0.97     43.4      57.7   0.397
+
+Answer: low-rated players are mostly held back by Reactions, PAS and DRI. These stats rise with OVR, and the low-rated group falls furthest behind on them.
+{"stats": ["Reactions", "PAS", "DRI"]}
