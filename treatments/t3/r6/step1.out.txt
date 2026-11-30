@@ -1,0 +1,15 @@
+Labelled 50 of 1000 players.
+Best young players found (ranked by closeness to 'top rating, youngest age'):
+rank   row   OVR  age  score  OVR vs age trend
+   1   588    77   21  0.837              +8.7
+   2   432    74   19  0.830              +6.6
+   3   698    74   20  0.812              +6.1
+   4   753    80   22  0.811             +11.3
+   5   838    73   20  0.788              +5.1
+   6   386    75   22  0.768              +6.3
+   7   950    75   23  0.728              +5.9
+   8   314    75   23  0.728              +5.9
+   9   363    78   24  0.712              +8.5
+  10   329    70   21  0.693              +1.7
+These are the best among the labelled players, not a proof over all players.
+{"picks": [588, 432, 698, 753, 838, 386, 950, 314, 363, 329]}
