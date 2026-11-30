@@ -1,0 +1,81 @@
+pool: 1000 players; youngsters to advise: 10
+bought the 10 youngsters (spent 10 of 50)
+labelled 50 players in all (8 keepers), spent 50 of 50
+
+ridge lambda -> leave-one-out MAE (OVR)
+     0.03   3.586
+     0.10   3.036
+     0.30   2.619
+     1.00   2.360
+     3.00   2.284
+    10.00   2.385
+    30.00   2.799
+   100.00   3.546
+   300.00   4.307
+chosen lambda 3.00 (LOO MAE 2.28 OVR points)
+
+advice: raise each stat by up to 10 points, predict the OVR gain
+
+row 8 (outfield, age 20, true OVR 59, model OVR 59.6):
+  1. Reactions           62 ->  72   predicted OVR +4.19
+  2. Jumping             53 ->  63   predicted OVR +1.93
+  3. Composure           44 ->  54   predicted OVR +1.83
+
+row 263 (outfield, age 19, true OVR 60, model OVR 59.4):
+  1. Reactions           55 ->  65   predicted OVR +4.26
+  2. Jumping             60 ->  70   predicted OVR +1.88
+  3. Composure           48 ->  58   predicted OVR +1.77
+
+row 311 (outfield, age 20, true OVR 75, model OVR 73.3):
+  1. Reactions           75 ->  85   predicted OVR +4.26
+  2. Jumping             85 ->  95   predicted OVR +1.98
+  3. Composure           56 ->  66   predicted OVR +1.72
+
+row 398 (outfield, age 20, true OVR 59, model OVR 60.2):
+  1. Reactions           61 ->  71   predicted OVR +4.22
+  2. Jumping             64 ->  74   predicted OVR +1.87
+  3. Composure           55 ->  65   predicted OVR +1.84
+
+row 433 (outfield, age 20, true OVR 63, model OVR 63.6):
+  1. Reactions           62 ->  72   predicted OVR +4.24
+  2. Jumping             39 ->  49   predicted OVR +1.99
+  3. Composure           58 ->  68   predicted OVR +1.70
+
+row 443 (outfield, age 20, true OVR 54, model OVR 52.9):
+  1. Reactions           45 ->  55   predicted OVR +4.33
+  2. Jumping             59 ->  69   predicted OVR +1.94
+  3. Composure           44 ->  54   predicted OVR +1.60
+
+row 466 (outfield, age 20, true OVR 68, model OVR 66.6):
+  1. Reactions           69 ->  79   predicted OVR +4.18
+  2. Jumping             58 ->  68   predicted OVR +1.90
+  3. Composure           63 ->  73   predicted OVR +1.84
+
+row 477 (outfield, age 20, true OVR 65, model OVR 65.0):
+  1. Reactions           65 ->  75   predicted OVR +4.18
+  2. Jumping             71 ->  81   predicted OVR +1.89
+  3. Composure           66 ->  76   predicted OVR +1.87
+
+row 501 (outfield, age 18, true OVR 55, model OVR 57.2):
+  1. Reactions           55 ->  65   predicted OVR +4.30
+  2. Jumping             56 ->  66   predicted OVR +1.94
+  3. Composure           53 ->  63   predicted OVR +1.67
+
+row 899 (outfield, age 20, true OVR 58, model OVR 56.5):
+  1. Reactions           41 ->  51   predicted OVR +4.22
+  2. Jumping             43 ->  53   predicted OVR +1.97
+  3. Composure           59 ->  69   predicted OVR +1.76
+
+answer: the one stat each youngster should work on:
+  row    8 -> Reactions
+  row  263 -> Reactions
+  row  311 -> Reactions
+  row  398 -> Reactions
+  row  433 -> Reactions
+  row  443 -> Reactions
+  row  466 -> Reactions
+  row  477 -> Reactions
+  row  501 -> Reactions
+  row  899 -> Reactions
+labels spent: 50
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
