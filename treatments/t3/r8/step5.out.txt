@@ -1,0 +1,21 @@
+Labelled 50 random outfield players (126 goalkeepers left out).
+Low-rated = OVR 63 or less: 13 players, average OVR 57.5. The other 37 average 70.5.
+
+Skills where the low-rated trail furthest:
+skill                 low-rated  others  gap (spread units)  in top 3
+Composure                  47.4    65.4                1.81       96%
+Ball Control               54.0    67.6                1.41       44%
+Reactions                  56.1    67.4                1.36       35%
+Curve                      35.8    55.1                1.32       23%
+Shot Power                 47.2    63.2                1.27       20%
+Jumping                    58.5    73.5                1.24       24%
+Short Passing              56.0    66.9                1.22       20%
+Long Shots                 37.5    53.9                1.12        4%
+
+Answer: low-rated outfield players mostly trail in Composure, then Ball Control, then Reactions.
+These three alone account for about 86% of the rating differences among checked players (leave-one-out).
+Caution: skills move together, so close places in the ranking can swap;
+'in top 3' shows how steady each one is. This is an association, not
+proof that training these skills would raise a rating. One player may
+be low for other reasons, and goalkeepers are not covered.
+{"stats": ["Composure", "Ball Control", "Reactions"]}
