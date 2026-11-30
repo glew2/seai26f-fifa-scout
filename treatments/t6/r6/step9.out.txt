@@ -1,0 +1,17 @@
+Reports that look most like data entry errors (no labels spent)
+Suspicion = gap from similar players, in usual gaps. Bar: 4.2
+
+  row  column                  value  similar players  suspicion
+    1  PAS                       670             71.5     1000.0  SUSPECT
+    4  Sliding Tackle            760             72.5     1000.0  SUSPECT
+    7  Composure                 580             56.5     1000.0  SUSPECT
+   27  Sprint Speed              690               73     1000.0  SUSPECT
+   73  Heading Accuracy          -11               13     1000.0  SUSPECT
+   74  Balance                   -82             68.5     1000.0  SUSPECT
+   94  PHY                       -76             67.5     1000.0  SUSPECT
+   49  DRI                         5             59.5       19.8  SUSPECT
+   40  Positioning                 4               42        7.5  SUSPECT
+   61  Finishing                  47              8.5        7.3  SUSPECT
+
+These are oddities worth checking against the source, not proven errors.
+{"suspects": [1, 4, 7, 27, 73, 74, 94, 49, 40, 61]}
