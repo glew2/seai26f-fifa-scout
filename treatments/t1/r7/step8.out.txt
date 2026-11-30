@@ -1,0 +1,25 @@
+Ask: which one stat should each youngster work on to raise his rating most?
+
+Labels bought: 50.
+Typical error when guessing a left-out player's rating: 0.5 OVR.
+gain = estimated OVR points from 5 more points in that stat alone.
+sure = how often the same stat wins when the labels are resampled.
+
+ row position      OVR  Age  work on             now  gain  sure  next best (gain)
+   8 winger         59   20  Dribbling            68 +0.79  100%  Ball Control (+0.69)
+ 263 full_back      60   19  Sliding Tackle       54 +0.70  100%  Interceptions (+0.60)
+ 311 striker        75   20  Finishing            79 +0.89  100%  Positioning (+0.64)
+ 398 midfield       59   20  Short Passing        61 +0.86  100%  Ball Control (+0.71)
+ 433 winger         63   20  Dribbling            69 +0.79  100%  Ball Control (+0.69)
+ 443 centre_back    54   20  Standing Tackle      63 +0.85  100%  Def Awareness (+0.70)
+ 466 midfield       68   20  Short Passing        69 +0.86  100%  Ball Control (+0.71)
+ 477 winger         65   20  Dribbling            65 +0.79  100%  Ball Control (+0.69)
+ 501 centre_back    55   18  Standing Tackle      55 +0.85  100%  Def Awareness (+0.70)
+ 899 winger         58   20  Dribbling            64 +0.79  100%  Ball Control (+0.69)
+
+Labelled players used per position: centre_back 10, full_back 5, midfield 10, striker 5, winger 20.
+Caution: these are estimates from links across players and from assumed
+position weights, not from watching anyone train. Positions are guessed
+from stats. Where 'sure' is low or the next best is close, either will do.
+The advice does not consider how hard each stat is to improve.
+{"advice": {"8": "Dribbling", "263": "Sliding Tackle", "311": "Finishing", "398": "Short Passing", "433": "Dribbling", "443": "Standing Tackle", "466": "Short Passing", "477": "Dribbling", "501": "Standing Tackle", "899": "Dribbling"}}
