@@ -1,0 +1,14 @@
+Labelled 50 outfield players (goalkeepers excluded).
+The bottom 25% by guessed OVR are 7.6 points below the average outfield player.
+Stats that account for the most of that shortfall:
+stat                 OVR points  low group  all outfield
+Reactions                 -3.66       52.5          63.1
+Composure                 -1.18       50.0          60.7
+Short Passing             -0.64       54.8          64.0
+Shot Power                -0.56       49.5          59.6
+Ball Control              -0.54       55.6          64.3
+Jumping                   -0.54       58.2          67.8
+Crossing                  -0.45       46.0          53.6
+Vision                    -0.44       47.9          56.5
+These are estimates from a model of OVR. Related stats share the blame, and this does not prove that training them would raise a rating.
+{"stats": ["Reactions", "Composure", "Short Passing"]}
