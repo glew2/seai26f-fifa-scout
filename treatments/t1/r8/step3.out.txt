@@ -1,0 +1,19 @@
+Do players with more skill moves have higher ratings?
+Bought 50 ratings, chosen at random within each group.
+
+group      skill  players  labelled  mean OVR  min  max
+outfield       2      470        15      66.2   57   81
+outfield       3      341        14      69.8   58   83
+outfield       4       62        14      75.8   65   88
+outfield       5        1         1      86.0   86   86
+keeper         1      126         6      68.8   56   78
+
+Rating points per extra skill move (95% interval):
+  outfield players:  +4.28  (+1.05 to +7.40)
+  including keepers: +2.30  (+0.12 to +4.64)
+
+Answer: yes. Among outfield players, those with more skill moves
+tend to be rated higher on average.
+This is a trend, not a rule for individual players, and it does not
+show that learning tricks raises a rating. Small groups are uncertain.
+{"verdict": "yes"}
