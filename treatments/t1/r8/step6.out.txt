@@ -1,0 +1,24 @@
+Rule of thumb for spotting a future star (good AND young)
+Bought 50 of 1000 labels; the rest are estimated.
+Typical estimation error: rating 0.6 points, age 2.3 years.
+
+Take a closer look when ALL of these hold:
+  Positioning >= 66
+  Aggression <= 54
+  PAC >= 69
+
+On the 1000 players (stars = top 10% by score):
+  players matching the rule: 50
+  of those, stars: 36 (72%, against 10% for a random pick)
+  stars caught: 36%
+
+group               players  mean OVR  mean age
+rule matches (est.)       50      71.5      23.9
+everyone (est.)        1000      66.4      25.1
+matches, verified        14      74.6      23.4
+
+These figures are optimistic: the rule was tuned on the same players,
+mostly on estimates, and the bought players were not a random sample.
+'Future star' means young and already rated well; the data does not
+show how anyone develops. Use the rule to shortlist, not to decide.
+{"rule": [["Positioning", ">=", 66], ["Aggression", "<=", 54], ["PAC", ">=", 69]]}
