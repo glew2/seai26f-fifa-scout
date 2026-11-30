@@ -1,0 +1,23 @@
+Which one stat should each youngster work on to raise his rating most?
+Labels bought: 50 of 1000 players
+
+gain = estimated rating points from +5 in that stat
+
+ row age OVR position  work on            now  gain  second choice       gain seen
+   8  20  59 Winger    Dribbling           68  0.84  Ball Control        0.75   20
+ 263  19  60 Fullback  Sliding Tackle      54  0.70  Interceptions       0.60    5
+ 311  20  75 ST        Finishing           79  0.90  Positioning         0.65    5
+ 398  20  59 CAM       Short Passing       61  0.80  Ball Control        0.75   10
+ 433  20  63 Winger    Dribbling           69  0.84  Ball Control        0.75   20
+ 443  20  54 CB        Standing Tackle     63  0.87  Def Awareness       0.70   10
+ 466  20  68 CAM       Short Passing       69  0.80  Ball Control        0.75   10
+ 477  20  65 Winger    Dribbling           65  0.84  Ball Control        0.75   20
+ 501  18  55 CB        Standing Tackle     55  0.87  Def Awareness       0.70   10
+ 899  20  58 Winger    Dribbling           64  0.84  Ball Control        0.75   20
+
+seen = bought ratings in that position used to adjust the weights
+Caution: positions are inferred from stats, and with few ratings per
+position the advice leans on typical position weights. Close second
+choices are about as good. Gains are estimates and do not say how
+hard each stat is to train.
+{"advice": {"8": "Dribbling", "263": "Sliding Tackle", "311": "Finishing", "398": "Short Passing", "433": "Dribbling", "443": "Standing Tackle", "466": "Short Passing", "477": "Dribbling", "501": "Standing Tackle", "899": "Dribbling"}}
