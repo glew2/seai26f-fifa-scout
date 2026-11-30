@@ -1,0 +1,56 @@
+Loaded 1000 players, 42 free columns from C:\Users\glewi\development\CSC491\fifa-scout\data\scout1000.csv
+Labels spent: 50 / 50; OVR 51-79
+Ridge alpha (CV): 0.36
+
+What-if: train one stat by +5 points; predicted OVR gain
+Row    8 (outfield; OVR 59, age 20):
+    Reactions            now  62.0  gain +2.12
+    Ball Control         now  59.0  gain +0.74
+    Stamina              now  66.0  gain +0.34
+  -> work on Reactions
+Row  263 (outfield; OVR 60, age 19):
+    Reactions            now  55.0  gain +1.05
+    Ball Control         now  58.0  gain +0.56
+    Jumping              now  60.0  gain +0.37
+  -> work on Reactions
+Row  311 (outfield; OVR 75, age 20):
+    Reactions            now  75.0  gain +0.86
+    Ball Control         now  75.0  gain +0.39
+    Aggression           now  81.0  gain +0.22
+  -> work on Reactions
+Row  398 (outfield; OVR 59, age 20):
+    Reactions            now  61.0  gain +1.98
+    Ball Control         now  60.0  gain +0.77
+    Composure            now  55.0  gain +0.58
+  -> work on Reactions
+Row  433 (outfield; OVR 63, age 20):
+    Reactions            now  62.0  gain +1.72
+    Ball Control         now  68.0  gain +0.68
+    Composure            now  58.0  gain +0.54
+  -> work on Reactions
+Row  443 (outfield; OVR 54, age 20):
+    Reactions            now  45.0  gain +0.82
+    Ball Control         now  33.0  gain +0.60
+    Jumping              now  59.0  gain +0.57
+  -> work on Reactions
+Row  466 (outfield; OVR 68, age 20):
+    Reactions            now  69.0  gain +1.76
+    Ball Control         now  72.0  gain +0.49
+    Composure            now  63.0  gain +0.28
+  -> work on Reactions
+Row  477 (outfield; OVR 65, age 20):
+    Reactions            now  65.0  gain +1.53
+    Ball Control         now  64.0  gain +0.75
+    Composure            now  66.0  gain +0.40
+  -> work on Reactions
+Row  501 (outfield; OVR 55, age 18):
+    Reactions            now  55.0  gain +1.87
+    Composure            now  53.0  gain +0.61
+    Ball Control         now  44.0  gain +0.55
+  -> work on Reactions
+Row  899 (outfield; OVR 58, age 20):
+    Reactions            now  41.0  gain +0.75
+    Ball Control         now  63.0  gain +0.56
+    Composure            now  59.0  gain +0.48
+  -> work on Reactions
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
