@@ -1,0 +1,4 @@
+  Reactions >= 66
+  Skill moves <= 2
+  Finishing >= 48
+{"rule": [["Reactions", ">=", 66], ["Skill moves", "<=", 2], ["Finishing", ">=", 48]]}

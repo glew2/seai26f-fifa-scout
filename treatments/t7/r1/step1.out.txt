@@ -1,0 +1,11 @@
+  row 354: OVR+=76.0, Age-=23.0, disty=0.184
+  row 84: OVR+=70.0, Age-=21.0, disty=0.258
+  row 878: OVR+=69.0, Age-=22.0, disty=0.307
+  row 856: OVR+=68.0, Age-=23.0, disty=0.365
+  row 96: OVR+=88.0, Age-=26.0, disty=0.375
+  row 267: OVR+=67.0, Age-=21.0, disty=0.376
+  row 748: OVR+=70.0, Age-=25.0, disty=0.386
+  row 916: OVR+=68.0, Age-=24.0, disty=0.397
+  row 835: OVR+=68.0, Age-=24.0, disty=0.397
+  row 456: OVR+=67.0, Age-=23.0, disty=0.403
+{"picks": [354, 84, 878, 856, 96, 267, 748, 916, 835, 456]}

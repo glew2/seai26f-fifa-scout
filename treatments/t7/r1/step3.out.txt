@@ -1,0 +1,4 @@
+High skill moves (23): mean OVR+=69.5
+Low skill moves (27): mean OVR+=65.5
+Same? False, verdict: yes
+{"verdict": "yes"}

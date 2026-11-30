@@ -1,0 +1,11 @@
+  row 8: work on Aggression (gap=25.8)
+  row 263: work on SHO (gap=23.4)
+  row 311: work on Interceptions (gap=38.6)
+  row 398: work on PAC (gap=15.2)
+  row 433: work on Def Awareness (gap=36.2)
+  row 443: work on Positioning (gap=35.5)
+  row 466: work on Crossing (gap=20.0)
+  row 477: work on Strength (gap=6.1)
+  row 501: work on Finishing (gap=33.8)
+  row 899: work on Jumping (gap=28.5)
+{"advice": {"8": "Aggression", "263": "SHO", "311": "Interceptions", "398": "PAC", "433": "Def Awareness", "443": "Positioning", "466": "Crossing", "477": "Strength", "501": "Finishing", "899": "Jumping"}}

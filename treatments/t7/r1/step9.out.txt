@@ -1,0 +1,11 @@
+  row 73: z-total=90.6
+  row 1: z-total=88.4
+  row 59: z-total=73.7
+  row 81: z-total=73.6
+  row 27: z-total=70.0
+  row 11: z-total=68.2
+  row 75: z-total=67.8
+  row 76: z-total=66.0
+  row 61: z-total=63.0
+  row 83: z-total=61.3
+{"suspects": [73, 1, 59, 81, 27, 11, 75, 76, 61, 83]}

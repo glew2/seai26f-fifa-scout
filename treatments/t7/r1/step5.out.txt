@@ -1,0 +1,4 @@
+  Reactions: gap = 2.03 std devs
+  DRI: gap = 1.68 std devs
+  PAS: gap = 1.50 std devs
+{"stats": ["Reactions", "DRI", "PAS"]}
