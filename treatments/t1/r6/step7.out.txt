@@ -1,0 +1,14 @@
+Labelled 50 of 1000 players.
+Best trade-offs: nobody else labelled is both at least as good and at least as young (and better on one).
+ row  age  OVR  compared with the line above
+ 293   18   69  youngest end of the list
+ 432   19   74  +1 years of age buys +5 OVR
+ 588   21   77  +2 years of age buys +3 OVR
+ 294   22   82  +1 years of age buys +5 OVR
+  96   26   88  +4 years of age buys +6 OVR
+ 417   32   89  +6 years of age buys +1 OVR
+
+How to read it: pick the age you can accept; the last line at or below that age is the best-rated choice found.
+Caution: this is the list among the 50 players labelled, not a proven list for the whole file. Unlabelled players could improve on it.
+The models that chose whom to label typically miss by about 0.8 OVR points and 3.8 years; the ages and ratings listed above are bought, true values.
+{"front": [293, 432, 588, 294, 96, 417]}
