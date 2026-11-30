@@ -1,0 +1,11 @@
+skill moves  players  labelled  mean OVR
+          2      470        17      63.9
+          3      341        16      66.9
+          4       62        16      73.8
+          5        1         1      86.0
+
+Labelled 50 outfield players (goalkeepers excluded).
+Each extra skill move goes with +4.09 OVR points (one-sided permutation p = 0.0063).
+Yes: players with more skill moves tend to have higher ratings.
+This is an association only; it does not show that tricks raise a rating.
+{"verdict": "yes"}
