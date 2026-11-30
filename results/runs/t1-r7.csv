@@ -2,3 +2,4 @@ treatment,run,step,ask,new_loc,total_loc,runs_ok,json_ok,out_lines,imports_earli
 t1,7,1,1,120,120,1,1,17,0,50,0,1656,3119,0.0378,21.4,1.8,claude-sonnet-5-5,5,Arav Khullar,2026-11-29T21:02:30
 t1,7,2,3,200,320,1,1,45,0,50,0,3896,6726,0.0828,44.2,6.6,claude-sonnet-5-5,5,Arav Khullar,2026-11-29T21:03:21
 t1,7,3,6,116,436,1,1,18,1,50,0,8050,3328,0.0655,23.3,0.4,claude-sonnet-5-5,5,Arav Khullar,2026-11-29T21:03:44
+t1,7,4,7,124,560,1,1,210,2,50,0,10310,4301,0.0842,31.1,29.6,claude-sonnet-5-5,5,Arav Khullar,2026-11-29T21:04:45
