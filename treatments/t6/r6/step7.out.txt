@@ -1,0 +1,11 @@
+Best trade-offs between rating and youth (50 labels spent)
+Among the labelled players, nobody beats these on both counts.
+Unlabelled players could still beat some of them.
+
+  row  Age  OVR
+  128   17   69
+  432   19   74
+  728   21   76
+  294   22   82
+   96   26   88
+{"front": [128, 432, 728, 294, 96]}
