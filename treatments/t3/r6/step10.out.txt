@@ -1,0 +1,26 @@
+Method: 34 labels. Random comparison: 16 players (oracle count in total: 50).
+
+The method's 10 picks:
+  row   OVR  age  score
+  588    77   21  0.813
+  698    74   20  0.783
+  838    73   20  0.761
+  386    75   22  0.746
+  261    76   25  0.639
+  198    72   24  0.627
+  178    74   25  0.617
+  704    71   24  0.610
+   16    68   22  0.610
+  519    65   18  0.585
+
+Average of 10 players (score: 1 = top rating and youngest, 0 = worst):
+way of picking                              score   OVR   age  random as good
+our method                                  0.679  72.5  22.1
+A) 10 random players                        0.431  65.3  25.1            0.0%
+B) best 10 of 34 random players             0.562  69.9  24.3            0.0%
+
+Direct check: 1 of 16 random players are as good as the weakest of our 10 picks (score 0.585).
+
+Answer: YES. Our picks beat random picking, even when random picking gets the same number of labels and keeps its best 10.
+Limits: this is one run of the method with 34 labels, not the full 50 of step 1. The random side is estimated from only 16 players, so rare stars may be missing from it.
+{"verdict": "yes", "picks": [588, 698, 838, 386, 261, 198, 178, 704, 16, 519]}
