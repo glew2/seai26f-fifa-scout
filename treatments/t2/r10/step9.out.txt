@@ -1,0 +1,13 @@
+Labelled 0 players (none needed: errors show up as stats that don't fit together).
+  row   score  reason
+    1   703.9  missing/out of range: PAS
+   27   448.0  missing/out of range: Sprint Speed
+    4   321.4  missing/out of range: Sliding Tackle
+    7   196.9  missing/out of range: Composure
+   94   193.9  missing/out of range: PHY
+   74   124.7  missing/out of range: Balance
+   73   109.7  missing/out of range: Heading Accuracy
+   49    59.8  DRI=5 inconsistent with other stats (59.8 sd)
+   61    19.6  Finishing=47 inconsistent with other stats (19.6 sd)
+   83    10.7  GK Kicking=55 inconsistent with other stats (10.7 sd)
+{"suspects": [1, 27, 4, 7, 94, 74, 73, 49, 61, 83]}
