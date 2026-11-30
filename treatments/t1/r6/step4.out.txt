@@ -1,0 +1,207 @@
+Learned from 50 labelled players.
+Closer look = guessed rating and youth together match the top 15% of the scouting file.
+Typical miss (leave-one-out): 0.5 OVR points, 2.7 years of age.
+Age is guessed from stats, so treat flags as leads to check, not as verdicts.
+ row  guessed OVR  guessed age decision
+   0         60.6         23.0 pass
+   1         70.9         26.1 pass
+   2         59.4         25.1 pass
+   3         54.2         21.8 pass
+   4         63.0         24.4 pass
+   5         63.3         23.8 pass
+   6         67.1         23.3 pass
+   7         64.3         25.7 pass
+   8         50.8         22.4 pass
+   9         68.3         26.4 pass
+  10         60.3         29.6 pass
+  11         63.9         25.6 pass
+  12         55.4         22.8 pass
+  13         66.2         25.1 pass
+  14         63.8         30.8 pass
+  15         75.7         23.8 CLOSER LOOK
+  16         67.6         23.2 pass
+  17         66.1         24.0 pass
+  18         69.5         26.9 pass
+  19         69.4         23.2 CLOSER LOOK
+  20         67.1         25.2 pass
+  21         68.7         24.5 pass
+  22         67.7         24.6 pass
+  23         63.5         22.7 pass
+  24         67.5         24.4 pass
+  25         65.1         27.4 pass
+  26         67.8         25.1 pass
+  27         59.8         25.2 pass
+  28         67.9         34.4 pass
+  29         65.0         32.1 pass
+  30         70.8         25.7 pass
+  31         60.8         28.8 pass
+  32         69.3         25.3 pass
+  33         70.4         35.3 pass
+  34         55.6         22.0 pass
+  35         64.0         25.5 pass
+  36         70.1         25.9 pass
+  37         65.2         27.4 pass
+  38         71.0         28.0 pass
+  39         59.1         25.1 pass
+  40         73.3         36.8 pass
+  41         60.7         23.4 pass
+  42         54.8         24.4 pass
+  43         50.6         21.0 pass
+  44         79.6         27.4 CLOSER LOOK
+  45         70.5         24.8 CLOSER LOOK
+  46         81.6         27.9 CLOSER LOOK
+  47         73.9         38.9 pass
+  48         76.9         28.8 pass
+  49         73.3         27.8 pass
+  50         64.4         23.4 pass
+  51         71.0         25.1 CLOSER LOOK
+  52         68.2         26.0 pass
+  53         54.0         22.4 pass
+  54         70.2         24.9 CLOSER LOOK
+  55         56.9         23.1 pass
+  56         75.1         24.4 CLOSER LOOK
+  57         68.1         26.5 pass
+  58         68.0         25.4 pass
+  59         61.0         26.5 pass
+  60         81.3         42.8 pass
+  61         71.9         27.7 pass
+  62         64.7         24.6 pass
+  63         62.2         24.4 pass
+  64         75.6         26.4 CLOSER LOOK
+  65         71.9         26.8 pass
+  66         65.8         24.1 pass
+  67         67.8         27.3 pass
+  68         77.9         39.6 pass
+  69         62.0         24.5 pass
+  70         67.1         27.1 pass
+  71         62.4         24.6 pass
+  72         69.4         24.8 pass
+  73         60.6         22.5 pass
+  74         46.7         21.1 pass
+  75         73.1         24.0 CLOSER LOOK
+  76         80.1         26.2 CLOSER LOOK
+  77         71.8         27.0 pass
+  78         66.9         32.7 pass
+  79         71.2         25.8 pass
+  80         67.3         25.2 pass
+  81         67.5         26.5 pass
+  82         67.4         29.2 pass
+  83         74.8         28.9 pass
+  84         59.8         27.0 pass
+  85         74.4         26.5 CLOSER LOOK
+  86         71.5         27.2 pass
+  87         73.9         25.4 CLOSER LOOK
+  88         63.6         23.9 pass
+  89         76.7         27.9 CLOSER LOOK
+  90         72.5         28.6 pass
+  91         68.3         24.4 pass
+  92         66.3         26.3 pass
+  93         63.1         24.7 pass
+  94         64.9         26.1 pass
+  95         58.8         24.2 pass
+  96         66.7         24.2 pass
+  97         67.9         22.6 CLOSER LOOK
+  98         62.3         22.6 pass
+  99         72.0         26.2 CLOSER LOOK
+ 100         56.3         22.5 pass
+ 101         58.9         25.7 pass
+ 102         63.3         26.6 pass
+ 103         49.5         20.2 pass
+ 104         63.6         24.0 pass
+ 105         67.2         23.4 pass
+ 106         57.0         20.8 pass
+ 107         55.0         22.7 pass
+ 108         73.5         24.1 CLOSER LOOK
+ 109         78.4         40.2 pass
+ 110         68.0         26.9 pass
+ 111         54.8         22.6 pass
+ 112         76.0         25.9 CLOSER LOOK
+ 113         67.0         24.0 pass
+ 114         70.4         27.5 pass
+ 115         73.0         25.3 CLOSER LOOK
+ 116         56.0         22.1 pass
+ 117         70.5         24.0 CLOSER LOOK
+ 118         51.2         22.2 pass
+ 119         70.0         26.5 pass
+ 120         69.9         25.6 pass
+ 121         78.5         28.8 pass
+ 122         65.0         23.2 pass
+ 123         67.4         24.8 pass
+ 124         59.3         23.1 pass
+ 125         65.2         23.9 pass
+ 126         68.9         24.7 pass
+ 127         80.1         41.7 pass
+ 128         64.8         24.9 pass
+ 129         63.4         24.7 pass
+ 130         61.5         23.6 pass
+ 131         70.5         27.2 pass
+ 132         59.6         24.9 pass
+ 133         71.3         25.8 CLOSER LOOK
+ 134         71.4         24.0 CLOSER LOOK
+ 135         80.2         41.6 pass
+ 136         72.8         27.2 pass
+ 137         71.5         27.0 pass
+ 138         56.3         21.7 pass
+ 139         76.3         29.0 pass
+ 140         71.9         25.2 CLOSER LOOK
+ 141         66.5         23.9 pass
+ 142         71.5         25.3 CLOSER LOOK
+ 143         55.3         22.9 pass
+ 144         59.5         23.8 pass
+ 145         77.0         28.2 pass
+ 146         61.4         22.4 pass
+ 147         61.8         23.7 pass
+ 148         60.6         25.9 pass
+ 149         63.4         24.1 pass
+ 150         57.2         22.7 pass
+ 151         79.4         27.5 CLOSER LOOK
+ 152         56.5         23.4 pass
+ 153         71.9         26.5 pass
+ 154         76.3         25.9 CLOSER LOOK
+ 155         78.9         29.1 pass
+ 156         74.0         25.7 CLOSER LOOK
+ 157         78.2         25.8 CLOSER LOOK
+ 158         57.4         23.1 pass
+ 159         64.7         25.0 pass
+ 160         64.7         21.4 pass
+ 161         62.0         24.0 pass
+ 162         78.1         27.7 CLOSER LOOK
+ 163         61.3         25.8 pass
+ 164         52.2         24.0 pass
+ 165         63.1         23.6 pass
+ 166         76.1         24.9 CLOSER LOOK
+ 167         69.5         25.4 pass
+ 168         57.2         22.9 pass
+ 169         64.3         21.3 pass
+ 170         64.2         22.7 pass
+ 171         72.0         26.4 pass
+ 172         60.9         23.3 pass
+ 173         74.4         25.8 CLOSER LOOK
+ 174         67.0         23.6 pass
+ 175         70.1         25.4 pass
+ 176         60.5         23.2 pass
+ 177         62.5         23.8 pass
+ 178         61.5         23.0 pass
+ 179         52.4         23.5 pass
+ 180         65.8         23.5 pass
+ 181         70.4         35.1 pass
+ 182         69.7         36.5 pass
+ 183         62.0         23.3 pass
+ 184         66.8         33.3 pass
+ 185         67.6         26.7 pass
+ 186         70.6         23.6 CLOSER LOOK
+ 187         53.2         24.5 pass
+ 188         57.1         23.8 pass
+ 189         56.1         23.7 pass
+ 190         76.3         27.6 CLOSER LOOK
+ 191         67.6         25.7 pass
+ 192         65.5         21.9 pass
+ 193         64.9         25.7 pass
+ 194         64.7         31.7 pass
+ 195         70.2         24.6 CLOSER LOOK
+ 196         58.8         26.7 pass
+ 197         70.8         33.7 pass
+ 198         63.2         24.8 pass
+ 199         63.1         22.4 pass
+Flagged 34 of 200 new reports.
+{"flagged": [15, 19, 44, 45, 46, 51, 54, 56, 64, 75, 76, 85, 87, 89, 97, 99, 108, 112, 115, 117, 133, 134, 140, 142, 151, 154, 156, 157, 162, 166, 173, 186, 190, 195]}
