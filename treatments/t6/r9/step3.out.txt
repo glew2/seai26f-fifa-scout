@@ -1,0 +1,8 @@
+pool sizes: low(1-2)=596 high(4-5)=63
+group           n median   mean
+skill 1-2      25     66   64.5
+skill 4-5      25     72   72.7
+cohen d=1.20  cliffs delta=0.58  ks=1.56
+statistically same? false
+labels spent: 50
+{"verdict": "yes"}
