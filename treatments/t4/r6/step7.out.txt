@@ -1,0 +1,11 @@
+Labelled 50 players. Best trade-offs between rating and youth among them:
+ row  Age  OVR
+ 128   17   69
+ 698   20   74
+ 588   21   77
+ 294   22   82
+ 231   24   85
+Reading down the list, each step up in age buys a higher rating.
+No other labelled player is both at least as young and at least as good (and better on one).
+The other 950 players were not labelled, so some of them may beat this list.
+{"front": [128, 698, 588, 294, 231]}
