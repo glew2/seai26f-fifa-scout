@@ -1,0 +1,12 @@
+Rule of thumb: look closer at a player if ALL of these hold:
+  DRI >= 73
+  Positioning >= 60
+  Short Passing >= 66
+'Future star' here means the top 10% for high rating combined with young age.
+In the database the rule matches 112 players; 79% of them are stars (base rate 10%).
+It catches 89% of all stars.
+Bought labels, matching: 34 players, average OVR 81.0, age 27.8
+Bought labels, not matching: 16 players, average OVR 68.0, age 25.5
+Caution: most star labels are model estimates, and the rule was tuned on the same
+players it is measured on, so expect it to do worse on new reports.
+{"rule": [["DRI", ">=", 73], ["Positioning", ">=", 60], ["Short Passing", ">=", 66]]}
