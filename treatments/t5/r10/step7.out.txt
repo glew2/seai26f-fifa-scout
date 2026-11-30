@@ -1,0 +1,48 @@
+pool: 1000 players
+phase 1: labelled 30 players spread by k-means (spent 30 of 50)
+
+phase 2: buy players the models place near the front
+  OVR  ridge (n=30): lambda 0.03, leave-one-out MAE 1.15
+  Age  ridge (n=30): lambda 10.00, leave-one-out MAE 3.86
+    round 1: row  393 predicted OVR  83.7 Age 20.0 (0 dominators) -> true OVR 86 Age 27
+    round 1: row   26 predicted OVR  73.6 Age 19.5 (0 dominators) -> true OVR 69 Age 23
+    round 1: row  555 predicted OVR  84.4 Age 22.1 (0 dominators) -> true OVR 76 Age 27
+    round 1: row  219 predicted OVR  85.0 Age 24.4 (0 dominators) -> true OVR 79 Age 22
+    round 1: row  842 predicted OVR  67.5 Age 17.9 (0 dominators) -> true OVR 65 Age 27
+  OVR  ridge (n=35): lambda 3.00, leave-one-out MAE 1.77
+  Age  ridge (n=35): lambda 100.00, leave-one-out MAE 3.97
+    round 2: row  784 predicted OVR  81.8 Age 26.3 (0 dominators) -> true OVR 84 Age 27
+    round 2: row   21 predicted OVR  84.4 Age 26.6 (0 dominators) -> true OVR 82 Age 25
+    round 2: row  322 predicted OVR  87.4 Age 27.8 (0 dominators) -> true OVR 81 Age 28
+    round 2: row   96 predicted OVR  87.7 Age 27.9 (0 dominators) -> true OVR 88 Age 26
+    round 2: row  926 predicted OVR  79.6 Age 25.8 (1 dominators) -> true OVR 81 Age 22
+  OVR  ridge (n=40): lambda 3.00, leave-one-out MAE 1.99
+  Age  ridge (n=40): lambda 100.00, leave-one-out MAE 3.65
+    round 3: row  755 predicted OVR  82.1 Age 26.5 (1 dominators) -> true OVR 87 Age 29
+    round 3: row  131 predicted OVR  83.8 Age 26.7 (1 dominators) -> true OVR 88 Age 27
+    round 3: row  417 predicted OVR  87.4 Age 29.0 (1 dominators) -> true OVR 89 Age 32
+    round 3: row  990 predicted OVR  81.3 Age 26.4 (2 dominators) -> true OVR 80 Age 24
+    round 3: row  866 predicted OVR  83.1 Age 26.8 (2 dominators) -> true OVR 84 Age 32
+  OVR  ridge (n=45): lambda 10.00, leave-one-out MAE 1.96
+  Age  ridge (n=45): lambda 30.00, leave-one-out MAE 3.36
+    round 4: row  935 predicted OVR  64.8 Age 21.9 (0 dominators) -> true OVR 66 Age 25
+    round 4: row   92 predicted OVR  63.8 Age 21.4 (0 dominators) -> true OVR 62 Age 24
+    round 4: row  851 predicted OVR  61.8 Age 21.0 (0 dominators) -> true OVR 63 Age 24
+    round 4: row  614 predicted OVR  61.7 Age 21.0 (0 dominators) -> true OVR 63 Age 23
+    round 4: row   89 predicted OVR  62.1 Age 21.8 (1 dominators) -> true OVR 66 Age 21
+labelled 50 players in all (spent 50 of 50)
+
+best trade-offs between rating and youth (Pareto front, true goals):
+     #    row   OVR   Age  note
+     1    417    89    32  highest rated, GK
+     2     96    88    26  
+     3     21    82    25  
+     4    926    81    22  
+     5     89    66    21  
+     6     23    59    18  youngest
+
+6 of 50 labelled players are on the front: going down the list,
+each step trades some rating for a younger player; no one else
+among the labelled players is both better and younger.
+labels spent: 50
+{"front": [417, 96, 21, 926, 89, 23]}
