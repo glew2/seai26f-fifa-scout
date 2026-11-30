@@ -1,0 +1,33 @@
+Loaded 1000 players with 42 free columns.
+Random sample: 20 players, mean OVR 67.0 (sd 6.0), mean Age 26.0 (sd 3.8)
+  active search: labelled 30 (resid sd OVR 1.09, Age 2.44)
+  active search: labelled 34 (resid sd OVR 1.09, Age 2.47)
+  active search: labelled 38 (resid sd OVR 1.13, Age 2.45)
+  active search: labelled 42 (resid sd OVR 1.10, Age 2.44)
+  active search: labelled 46 (resid sd OVR 1.10, Age 2.49)
+  active search: labelled 50 (resid sd OVR 1.13, Age 2.81)
+Oracle spent: 50 labels
+
+Our method's picks (true goals):
+rank   row   OVR   Age   util
+   1   294    82    22   3.56
+   2   231    85    24   3.53
+   3    96    88    26   3.51
+   4   753    80    22   3.22
+   5   588    77    21   2.99
+   6   393    86    27   2.91
+   7   698    74    20   2.75
+   8   990    80    24   2.70
+   9   453    83    26   2.67
+  10    14    78    23   2.63
+
+                         method   random     random 95% range
+          mean utility     3.05    -0.00    [-0.75, +0.67]
+              mean OVR     81.3     67.0    [63.5, 70.7]
+              mean Age     23.5     26.0    [23.8, 28.5]
+
+The method beats 100.0% of 5000 simulated random 10-picks on utility (p = 0.0002).
+It has a higher mean OVR than 100% of them and is younger than 99% of them.
+
+Answer: YES - our scouting method picks clearly better good-and-young players than picking at random.
+{"verdict": "yes", "picks": [294, 231, 96, 753, 588, 393, 698, 990, 453, 14]}
