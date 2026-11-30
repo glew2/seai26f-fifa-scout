@@ -1,0 +1,18 @@
+Labelled 50 of 1000 players.
+Young = age <= 23. Surplus = OVR minus typical OVR at that age
+(typical OVR estimated from 22 random players, so it is rough).
+
+rank  row  age  OVR  typical  surplus
+   1  753   22   80     64.0    +16.0
+   2   14   23   78     65.2    +12.8
+   3  141   22   73     64.0     +9.0
+   4  738   22   71     64.0     +7.0
+   5  645   22   69     64.0     +5.0
+   6  886   21   67     62.6     +4.4
+   7  522   19   61     59.5     +1.5
+   8   85   23   66     65.2     +0.8
+   9   34   22   63     64.0     -1.0
+  10  640   20   60     61.1     -1.1
+
+These are the best among the players checked, not proven best of all.
+{"picks": [753, 14, 141, 738, 645, 886, 522, 85, 34, 640]}
