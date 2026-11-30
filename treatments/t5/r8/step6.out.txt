@@ -1,0 +1,17 @@
+Players: 1000. Labels bought: 50 of 50.
+
+Rule of thumb: look closer at a player when ALL of these hold:
+  1. Positioning >= 68
+  2. Aggression <= 64
+  3. Long Shots <= 68
+
+The rule picks 65 of 1000 players (6%).
+
+Fresh check on 10 picked players (not used to build the rule):
+  picked by rule : average rating 68.3, age 26.3; stars 6 of 10
+  random players : average rating 66.3, age 24.8; stars 6 of 25
+
+"Star" here means a mix of high rating and youth in roughly the best 10%.
+Stars among unchecked players were estimated, and the fresh check is small,
+so treat the rule as a first filter, not a verdict.
+{"rule": [["Positioning", ">=", 68], ["Aggression", "<=", 64], ["Long Shots", "<=", 68]]}
