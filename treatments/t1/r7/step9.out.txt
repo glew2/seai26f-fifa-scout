@@ -1,0 +1,36 @@
+Ask: spot players whose stats look like a data entry error.
+
+Checked 100 reports against patterns in 1000 known players. No labels were needed.
+A stat is flagged as odd if it is more than 4.9 typical misses from
+its estimate (only about 1% of known players go that far).
+
+Most suspicious first:
+  1. row 94 (outfield)
+       PHY = -76, outside 1 to 99
+       Stamina = 89, other stats suggest about 53 (26.1 typical misses)
+  2. row 1 (outfield)
+       PAS = 670, outside 1 to 99
+       Crossing = 60, other stats suggest about 28 (17.4 typical misses)
+  3. row 4 (outfield)
+       Sliding Tackle = 760, outside 1 to 99
+  4. row 27 (outfield)
+       Sprint Speed = 690, outside 1 to 99
+  5. row 7 (outfield)
+       Composure = 580, outside 1 to 99
+  6. row 74 (outfield)
+       Balance = -82, outside 1 to 99
+  7. row 73 (goalkeeper)
+       Heading Accuracy = -11, outside 1 to 99
+  8. row 49 (goalkeeper)
+       DRI = 5, other stats suggest about 60 (23.3 typical misses)
+  9. row 36 (outfield)
+       Crossing = 4, other stats suggest about 43 (21.4 typical misses)
+ 10. row 61 (goalkeeper)
+       Finishing = 47, other stats suggest about 8 (11.8 typical misses)
+
+1 more reports were flagged but not listed.
+
+These are prompts to check the original report, not proof of a mistake:
+an unusual player can look the same, and small typos can go unnoticed.
+One wrong entry may also make a related stat look odd.
+{"suspects": [94, 1, 4, 27, 7, 74, 73, 49, 36, 61]}
