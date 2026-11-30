@@ -1,0 +1,15 @@
+Labels bought: 50 of 50 (outfield players only)
+
+skill moves  players  average OVR
+          2       25         64.6
+          3       20         71.5
+          4        5         68.4
+
+Few  (1-2): 25 players, average OVR 64.6
+Many (3-5): 25 players, average OVR 70.9
+Gap: +6.3 OVR points
+Effect size: Cohen 1.06, Cliff's delta 0.50, KS 1.56
+Is the difference more than noise? yes
+Answer: yes, players with more skill moves tend to be rated higher.
+This is an association; it does not show that skill moves cause the rating.
+{"verdict": "yes"}
