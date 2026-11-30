@@ -1,0 +1,20 @@
+Which new reports look like they contain a data entry error?
+Reports checked: 100, against 1000 pool players. Labels bought: 0.
+Reports raising an alarm: 11 (at most 10 are listed).
+
+rank  row  type      what looks wrong
+   1    1  outfield  PAS = 670 is outside 1..99
+   2   27  outfield  Sprint Speed = 690 is outside 1..99
+   3   94  outfield  PHY = -76 is outside 1..99
+   4    4  outfield  Sliding Tackle = 760 is outside 1..99
+   5    7  outfield  Composure = 580 is outside 1..99
+   6   74  outfield  Balance = -82 is outside 1..99
+   7   73  keeper    Heading Accuracy = -11 is outside 1..99
+   8   49  outfield  Dribbling = 59, other stats suggest about -49 (153.2 x typical miss)
+   9   36  outfield  Crossing = 4, other stats suggest about 43 (22.4 x typical miss)
+  10   61  keeper    Finishing = 47, other stats suggest about 10 (13.6 x typical miss)
+
+These are suspicions to verify against the source, not proof of an error.
+The stat named is the likeliest culprit. Small errors can go unnoticed, and
+age and overall rating are hidden in these reports, so they are not checked.
+{"suspects": [1, 27, 94, 4, 7, 74, 73, 49, 36, 61]}
