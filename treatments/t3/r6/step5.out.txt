@@ -1,0 +1,21 @@
+Labelled 50 random outfield players (oracle count: 50).
+'Low-rated' means the bottom 25% of outfield players by predicted rating (219 players, predicted 63.2 or less).
+True mean rating of labelled players: low group 57.3 (18 players), others 70.1.
+
+Stats most to blame:
+stat                 low group  others  points lost  in top 3  link to OVR
+Reactions                 53.0    66.5         1.49      78%        +0.87
+Ball Control              54.7    67.5         1.36      80%        +0.77
+Short Passing             54.3    67.2         1.15      62%        +0.84
+Dribbling                 52.9    64.6         0.77      10%        +0.63
+Heading Accuracy          50.3    60.2         0.75      12%        +0.61
+Composure                 50.2    64.2         0.65      35%        +0.80
+Def Awareness             44.8    54.2         0.61       8%        +0.38
+Stamina                   58.7    71.2         0.55       8%        +0.59
+
+Short answer: low-rated outfield players are held back most by weak Reactions, then Ball Control and Short Passing.
+'Points lost' is the predicted gain from fixing that one stat. Stats overlap strongly, so credit is shared among them and the order can change.
+'In top 3' shows how often the stat stayed there when the labels were resampled.
+These are links in the data, not proof that training a stat raises a rating.
+Goalkeepers (126 players) are rated on different skills and are not covered here.
+{"stats": ["Reactions", "Ball Control", "Short Passing"]}
