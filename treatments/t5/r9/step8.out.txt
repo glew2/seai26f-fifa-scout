@@ -1,0 +1,26 @@
+labelled the 10 youngsters (spent=10)
+plus nearest neighbours (spent=30)
+plus k-means coverage: 50 labelled players (spent=50)
+
+global ridge penalty (leave-one-out MAE on OVR+):
+  lambda=1    MAE=1.766
+  lambda=3    MAE=1.929
+  lambda=10   MAE=2.041
+  lambda=30   MAE=2.215
+  lambda=100  MAE=2.594
+  lambda=300  MAE=3.207
+chosen lambda=1
+
+advice (local model: slope per stat point, gain for +10 points, capped at 99):
+  row    8 (outfield, OVR 59, model says 59.5): work on Reactions            now  62  -> +2.14 OVR
+  row  263 (outfield, OVR 60, model says 60.2): work on Reactions            now  55  -> +2.04 OVR
+  row  311 (outfield, OVR 75, model says 74.4): work on Reactions            now  75  -> +2.27 OVR
+  row  398 (outfield, OVR 59, model says 62.1): work on Reactions            now  61  -> +2.16 OVR
+  row  433 (outfield, OVR 63, model says 62.1): work on Reactions            now  62  -> +2.22 OVR
+  row  443 (GK, OVR 54, model says 53.2): work on Reactions            now  45  -> +2.06 OVR
+  row  466 (outfield, OVR 68, model says 67.5): work on Reactions            now  69  -> +2.27 OVR
+  row  477 (outfield, OVR 65, model says 65.8): work on Reactions            now  65  -> +2.24 OVR
+  row  501 (GK, OVR 55, model says 55.3): work on Reactions            now  55  -> +2.04 OVR
+  row  899 (outfield, OVR 58, model says 57.9): work on Reactions            now  41  -> +2.15 OVR
+(labels spent=50)
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
