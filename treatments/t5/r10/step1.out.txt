@@ -1,0 +1,37 @@
+loaded 1000 players, 42 x-cols, 2 goals
+phase 1: acquirer labelled 40 players (spent 40)
+
+tree learned from labelled players:
+    n   d2h     OVR+     Age-
+   40  0.56     67.7    25.55  
+   14  0.47    75.43    26.57  Reactions >  65
+    9  0.40       74    24.56  |  Volleys <= 69
+▲   5  0.37     77.8     24.4  |  |  Sprint Speed >  75
+    4  0.43    69.25    24.75  |  |  Sprint Speed <= 75
+    5  0.61       78     30.2  |  Volleys >  69
+   26  0.61    63.54       25  Reactions <= 65
+    6  0.50     66.5    23.83  |  Finishing >  62
+    3  0.43    67.33    23.33  |  |  Free Kick Accuracy <= 42
+    3  0.57    65.67    24.33  |  |  Free Kick Accuracy >  42
+   20  0.65    62.65    25.35  |  Finishing <= 62
+    4  0.53    63.75       23  |  |  Penalties <= 40
+   16  0.67    62.38    25.94  |  |  Penalties >  40
+   13  0.65    62.08    24.77  |  |  |  Reactions <= 63
+▼   3  0.78    63.67       31  |  |  |  Reactions >  63
+
+phase 2: labelled tree's top guesses (spent 50 of 50)
+
+unusually good young players (best first):
+rank    row   OVR   Age    d2h
+   1     98    75    21  0.175
+   2    354    76    23  0.218
+   3     21    82    25  0.321
+   4     84    70    21  0.328
+   5     15    77    25  0.336
+   6     26    69    23  0.396
+   7     96    88    26  0.399
+   8      1    77    26  0.413
+   9    856    68    23  0.430
+  10    748    70    25  0.450
+labels spent: 50
+{"picks": [98, 354, 21, 84, 15, 26, 96, 1, 856, 748]}
