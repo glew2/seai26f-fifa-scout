@@ -1,0 +1,34 @@
+Question: does our scouting method beat just picking players at random?
+
+Score = OVR - 1.5 x Age. Labels bought: 50.
+Each side used 32 (method) and 32 (random) labels; 14 are shared.
+
+group (averages)                      OVR    Age   score
+Method's 10 picks                    82.9   24.8    45.7
+Best 10 of the random players        73.5   23.9    37.6
+Any random player                    66.7   25.3    28.7
+Players the models chose to label    81.2   27.3    40.2
+
+Method's picks against the best random picks: +8.1 score points.
+78% of model-chosen players beat the score that only about the top
+quarter of random players exceed.
+Shuffle test, model-chosen against random players: p = 0.0000.
+10 players drawn blind from the random sample matched our picks in 0.0% of 20000 draws.
+
+rank  row   OVR  Age  score
+   1  231    85   24   49.0
+   2   96    88   26   49.0
+   3  926    81   22   48.0
+   4  753    80   22   47.0
+   5  393    86   27   45.5
+   6   21    82   25   44.5
+   7  990    80   24   44.0
+   8   14    78   23   43.5
+   9  119    84   27   43.5
+  10  843    85   28   43.0
+
+Answer: yes. With equal labels the method found a better 10 than random
+picking, and the players it chose are better than luck would readily explain.
+Caution: this is one trial with one random draw, using fewer labels per side
+than step 1's 50. It says nothing about how players develop later.
+{"verdict": "yes", "picks": [231, 96, 926, 753, 393, 21, 990, 14, 119, 843]}
