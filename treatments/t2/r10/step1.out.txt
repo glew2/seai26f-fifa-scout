@@ -1,0 +1,14 @@
+Labelled 50 players.
+Unusually good young players (best first):
+  row   OVR   Age  front
+   96    88    26      0
+  231    85    24      0
+  724    85    24      0
+  294    82    22      0
+  743    74    20      0
+   98    75    21      0
+  417    89    32      0
+  131    88    27      1
+  753    80    22      1
+  919    82    24      1
+{"picks": [96, 231, 724, 294, 743, 98, 417, 131, 753, 919]}
