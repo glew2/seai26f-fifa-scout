@@ -1,0 +1,16 @@
+Checked 100 reports against 1000 pool players; 0 labels spent.
+Consistency threshold (max robust z): 26.28 (pool 99.5th pct 26.28).
+Hard-rule failures: 7 reports; missing values in 0 reports.
+
+Most suspicious reports:
+ row    score  worst stat            value  expected
+   4     HARD  Sliding Tackle        760.0      75.2  (out of range / not whole)
+  27     HARD  Sprint Speed          690.0      68.6  (out of range / not whole)
+   1     HARD  PAS                   670.0      67.9  (out of range / not whole)
+   7     HARD  Composure             580.0      54.1  (out of range / not whole)
+  74     HARD  Balance               -82.0      77.1  (out of range / not whole)
+  94     HARD  PHY                   -76.0      76.3  (out of range / not whole)
+  73     HARD  Heading Accuracy      -11.0      20.6  (out of range / not whole)
+  49     93.8  DRI                     5.0      59.1  (z=93.8)
+  61     30.1  SHO                    61.0      77.6  (z=30.1)
+{"suspects": [4, 27, 1, 7, 74, 94, 73, 49, 61]}
