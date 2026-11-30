@@ -1,0 +1,27 @@
+pool: 1000 players
+players per skill-move level (free column):
+  1 stars:  126 players
+  2 stars:  470 players
+  3 stars:  341 players
+  4 stars:   62 players
+  5 stars:    1 players
+
+labelled 50 players, spent 50 of 50
+
+OVR by skill moves:
+  stars   n  median    mean     sd
+      1  13    70.0    67.2    8.1
+      2  12    64.5    64.8    4.8
+      3  12    67.0    68.1    5.2
+      4  12    70.5    72.0    7.8
+      5   1    86.0    86.0    0.0
+
+Spearman rho (skill moves vs OVR), all labelled: 0.242  95% CI [-0.055, 0.511]
+Spearman rho, outfield only (n=37):            0.463  95% CI [0.157, 0.724]
+
+low (1-2 stars, n=25) median OVR 66.0 vs high (4-5 stars, n=13) median OVR 71.0
+  cohen d 0.96, cliffs delta 0.43, ks 1.12 -> statistically different
+
+answer: NO -- no reliable evidence that more skill moves means higher ratings
+labels spent: 50
+{"verdict": "no"}
