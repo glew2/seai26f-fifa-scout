@@ -1,0 +1,19 @@
+Unusually good young players (high OVR, low age)
+Labelled 50 of 1000 players (oracle count: 50).
+Average of labelled players: OVR 71.0, age 24.9
+
+rank   row  OVR  age  d2h(0=best)  OVR vs. age trend
+   1   588   77   21        0.179               +8.7
+   2   219   79   22        0.182              +10.0
+   3   432   74   19        0.243               +7.1
+   4   743   74   20        0.248               +6.4
+   5   698   74   20        0.248               +6.4
+   6   386   75   22        0.254               +6.0
+   7   354   76   23        0.273               +6.3
+   8   363   78   24        0.308               +7.6
+   9   959   76   24        0.332               +5.6
+  10   109   80   25        0.371               +9.0
+
+Note: these are the best among the labelled players;
+unlabelled players were screened only by estimate.
+{"picks": [588, 219, 432, 743, 698, 386, 354, 363, 959, 109]}
