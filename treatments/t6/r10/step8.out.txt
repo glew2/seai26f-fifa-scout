@@ -1,0 +1,13 @@
+labels spent: 50
+  row     now  work on                    to    gain
+    8    60.4  Reactions               71.17    2.73
+  263    60.9  Reactions               64.17    2.86
+  311    67.8  PAS                     63.69    4.88
+  398    63.5  Ball Control            77.63    5.57
+  433    62.6  Reactions               71.17    3.14
+  443    52.2  Reactions               54.17    4.31
+  466    67.1  Ball Control            89.63    5.57
+  477    68.8  Ball Control            81.63    4.00
+  501    57.6  Reactions               64.17    4.85
+  899    58.3  PAS                     64.69    4.20
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "PAS", "398": "Ball Control", "433": "Reactions", "443": "Reactions", "466": "Ball Control", "477": "Ball Control", "501": "Reactions", "899": "PAS"}}
