@@ -1,0 +1,14 @@
+Which one stat should each youngster work on to raise his rating the most?
+  row   8 (outfield): Reactions        now 62, +4 points -> about +0.7 OVR (from 20 similar players)
+  row 263 (outfield): Reactions        now 55, +4 points -> about +0.9 OVR (from 20 similar players)
+  row 311 (outfield): Reactions        now 75, +4 points -> about +1.1 OVR (from 20 similar players)
+  row 398 (outfield): Reactions        now 61, +4 points -> about +0.9 OVR (from 20 similar players)
+  row 433 (outfield): Reactions        now 62, +4 points -> about +0.8 OVR (from 20 similar players)
+  row 443 (outfield): Sliding Tackle   now 60, +9 points -> about +0.6 OVR (from 20 similar players)
+  row 466 (outfield): Reactions        now 69, +4 points -> about +0.7 OVR (from 20 similar players)
+  row 477 (outfield): Reactions        now 65, +4 points -> about +0.7 OVR (from 20 similar players)
+  row 501 (outfield): Sliding Tackle   now 51, +9 points -> about +0.7 OVR (from 20 similar players)
+  row 899 (outfield): Reactions        now 41, +4 points -> about +0.8 OVR (from 20 similar players)
+Labels used: 50. These are estimates from associations among similar players,
+not proof that training a stat will raise the rating by this much.
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Sliding Tackle", "466": "Reactions", "477": "Reactions", "501": "Sliding Tackle", "899": "Reactions"}}
