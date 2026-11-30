@@ -1,0 +1,20 @@
+Does our scouting method beat picking players at random?
+Score = high rating plus low age, in standard deviations (higher is better).
+  20 players picked at random      mean OVR 69.5, mean age 26.1, mean score -0.00
+  30 players chosen by our method  mean OVR 75.4, mean age 26.3, mean score +0.77
+Method minus random: +0.77 score (95% bootstrap range +0.15 to +1.34)
+Of the best 10 players found, 9 were chosen by the method (it used 30 of the 50 labels).
+Answer: YES, the method's choices are better than random ones.
+Labels used: 50. This is one run with a small random group, so treat the size
+of the advantage as rough.
+  row  231  OVR 85  age 24  score 2.58
+  row   96  OVR 88  age 26  score 2.54
+  row  432  OVR 74  age 19  score 2.18
+  row  919  OVR 82  age 24  score 2.17
+  row  393  OVR 86  age 27  score 2.05
+  row  698  OVR 74  age 20  score 1.96
+  row   21  OVR 82  age 25  score 1.95
+  row  990  OVR 80  age 24  score 1.90
+  row  784  OVR 84  age 27  score 1.78
+  row  119  OVR 84  age 27  score 1.78
+{"verdict": "yes", "picks": [231, 96, 432, 919, 393, 698, 21, 990, 784, 119]}
