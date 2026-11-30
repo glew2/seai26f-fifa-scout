@@ -1,0 +1,15 @@
+Checked 100 reports. Most suspicious first:
+ row  stat                  entered  expected  surprise
+   1  PAS                     670.0      68.2  impossible value
+  27  Sprint Speed            690.0      68.5  impossible value
+   4  Sliding Tackle          760.0      75.5  impossible value
+   7  Composure               580.0      52.2  impossible value
+  94  PHY                     -76.0      74.0  impossible value
+  74  Balance                 -82.0      74.7  impossible value
+  73  Heading Accuracy        -11.0      12.9  impossible value
+  49  DRI                       5.0      59.8  27.4x typical miss
+  61  Finishing                47.0      11.4  14.7x typical miss
+  40  Positioning               4.0      47.5  7.6x typical miss
+These are stats that clash with the rest of the player's profile. Some may be
+real but unusual players, so check the original report before changing anything.
+{"suspects": [1, 27, 4, 7, 94, 74, 73, 49, 61, 40]}
