@@ -1,0 +1,28 @@
+    n   d2h     OVR+     Age-
+   50  0.56    67.32    25.72  
+   16  0.47    74.44    26.56  Reactions >  65
+    7  0.33    69.71    23.14  |  Skill moves <= 2
+▲   3  0.25    71.67       22  |  |  Finishing >  47
+    4  0.40    68.25       24  |  |  Finishing <= 47
+    9  0.57    78.11    29.22  |  Skill moves >  2
+    5  0.49     80.6     27.8  |  |  Shot Power >  77
+    4  0.67       75       31  |  |  Shot Power <= 77
+   34  0.60    63.97    25.32  Reactions <= 65
+   24  0.57    65.04    25.33  |  Sprint Speed >  65
+   11  0.48    65.64    23.55  |  |  Free Kick Accuracy <= 44
+   13  0.64    64.54    26.85  |  |  Free Kick Accuracy >  44
+   10  0.68     61.4     25.3  |  Sprint Speed <= 65
+    6  0.64    60.17       23  |  |  Jumping <= 69
+▼   4  0.75    63.25    28.75  |  |  Jumping >  69
+
+rule of thumb (all must hold):
+  Reactions >= 66
+  Skill moves <= 2
+  Finishing >= 53
+
+labelled players           n   OVR+   Age-
+rule holds                 3   71.7   22.0
+rule fails                47   67.0   26.0
+rule picks 42 of 1000 players in the pool
+labels spent: 50
+{"rule": [["Reactions", ">=", 66], ["Skill moves", "<=", 2], ["Finishing", ">=", 53]]}
