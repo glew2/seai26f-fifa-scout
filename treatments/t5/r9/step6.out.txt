@@ -1,0 +1,23 @@
+labelled 50 players (spent=50)
+future stars = best 10 labelled players by d2h (high OVR, young)
+   row   OVR   Age    d2h
+   253    73    21  0.264
+   738    71    22  0.326
+   246    75    24  0.332
+   891    76    25  0.360
+   199    74    25  0.380
+   551    74    25  0.380
+    16    68    22  0.381
+   938    68    23  0.405
+    69    67    23  0.423
+    39    70    25  0.431
+
+2322 candidate conditions
+
+Rule of thumb for a future star:
+  IF Dribbling >= 69 AND Heading Accuracy <= 64
+  on labelled players: flags 8, of which 8 are stars (10 stars in all)
+  flagged:     mean OVR 71.1, mean Age 23.6 (n=8)
+  not flagged: mean OVR 65.2, mean Age 25.3 (n=42)
+  the rule flags 148 of the 1000 scout players (14.8%); labels spent=50
+{"rule": [["Dribbling", ">=", 69], ["Heading Accuracy", "<=", 64]]}
