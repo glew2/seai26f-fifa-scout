@@ -1,0 +1,20 @@
+Which new reports look like they contain a data entry error?
+Reports checked: 100, against 1000 known players (labels bought: 0)
+Alarm bar: surprise above 4.6 (about 1 in 100 known players)
+
+ row surprise  suspect stat       entered expected  reason
+  94    107.7  PHY                    -76       76  outside the possible range
+   1    105.9  PAS                    670       67  outside the possible range
+   4    100.5  Sliding Tackle         760       75  outside the possible range
+  73    100.4  Heading Accuracy       -11       17  outside the possible range
+   7    100.0  Composure              580       56  outside the possible range
+  27    100.0  Sprint Speed           690       69  outside the possible range
+  74    100.0  Balance                -82       81  outside the possible range
+  49     73.8  Ball Control            61        1  does not fit his other stats
+  36     30.6  Crossing                 4       42  does not fit his other stats
+  61     13.5  Finishing               47       10  does not fit his other stats
+
+Most suspicious first. 'expected' is an estimate, not the true value.
+Caution: unusual players can look like errors, and small typos can
+slip through. Check each flagged report against its source.
+{"suspects": [94, 1, 4, 73, 7, 27, 74, 49, 36, 61]}
