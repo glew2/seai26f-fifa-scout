@@ -1,0 +1,24 @@
+Our method against random picking, 25 labels each (lower d2h is better)
+
+Our method   best 10: mean OVR 77.3, mean age 25.3, mean d2h 0.415
+Random       best 10: mean OVR 70.1, mean age 23.7, mean d2h 0.426
+
+d2h advantage to our method: 0.011
+Cohen's d 0.15 (> 0.35), Cliff's delta 0.07 (> 0.195), KS 0.45 (> 1.36)
+
+No: this trial does not show our method clearly beating random picking. (49 labels spent)
+This is one trial with a small budget; another random seed could differ.
+
+Our 10 picks:
+  row  OVR  Age
+  354   76   23
+   21   82   25
+   96   88   26
+  393   86   27
+  119   84   27
+  748   70   25
+  895   72   26
+  916   68   24
+  735   66   22
+   81   81   28
+{"verdict": "no", "picks": [354, 21, 96, 393, 119, 748, 895, 916, 735, 81]}
