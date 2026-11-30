@@ -1,0 +1,22 @@
+Labels bought: 50 of 50 (outfield players only, via step 3)
+Low-rated: 16 players, average OVR 61.2
+The rest:  34 players, average OVR 70.8
+
+Where the low-rated players fall furthest short:
+column                 low avg  rest avg  gap (sd)
+Reactions                 56.8      67.6      1.61
+Ball Control              60.2      70.2      1.47
+Short Passing             59.3      69.1      1.40
+Composure                 53.3      63.9      1.07
+PAS                       53.4      62.2      1.03
+DRI                       59.0      66.8      0.85
+Curve                     44.5      56.0      0.84
+Stamina                   63.0      71.2      0.81
+Penalties                 46.4      55.6      0.77
+PHY                       61.8      69.0      0.72
+C:\Users\khull\AppData\Local\Programs\Lua\bin\lua.EXE: C:/Users/khull/seai26f-fifa-scout/lib/ezr/ezr-lib.lua:127: attempt to call a string value (field '?')
+stack traceback:
+	C:/Users/khull/seai26f-fifa-scout/lib/ezr/ezr-lib.lua:127: in local 'f'
+	C:/Users/khull/seai26f-fifa-scout/lib/ezr/ezr-lib.lua:135: in function 'ezr-lib.map'
+	step5.lua:54: in main chunk
+	[C]: in ?
