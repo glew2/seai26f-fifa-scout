@@ -1,0 +1,10 @@
+Labelled 50 random players. 'Low-rated' means the bottom quarter by predicted OVR.
+Mean predicted OVR: low-rated 59.0, everyone else 68.3.
+The stats most to blame:
+stat                  low mean  others mean  OVR gained if fixed
+Reactions                 51.4         66.1                 3.53
+DRI                       55.0         66.3                 1.60
+PAS                       49.6         61.6                 0.86
+These are associations from a model fitted to a small sample, not proof of cause.
+Related stats move together, so each single-stat gain can understate its group's importance.
+{"stats": ["Reactions", "DRI", "PAS"]}
