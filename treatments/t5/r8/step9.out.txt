@@ -1,0 +1,19 @@
+Reports checked: 100 (learned from 1000 players; labels bought: 0).
+A report is suspect if its oddness score is above 1.49.
+
+ row  score  most likely wrong entry
+  49  64.79  DRI = 5 (others suggest about 59)
+  94  23.94  PHY = -76 (outside 1 to 99)
+   1  20.60  PAS = 670 (outside 1 to 99)
+   4  11.46  Sliding Tackle = 760 (outside 1 to 99)
+  74  11.28  Balance = -82 (outside 1 to 99)
+  36  11.27  Crossing = 4 (others suggest about 43)
+  27  11.13  Sprint Speed = 690 (outside 1 to 99)
+  73  11.08  Heading Accuracy = -11 (outside 1 to 99)
+   7  11.00  Composure = 580 (outside 1 to 99)
+  61   4.79  Finishing = 47 (others suggest about 10)
+
+These are suspicions, not proof: an unusual player can look like a typo.
+Small errors that still fit the other stats cannot be detected this way.
+Please check the flagged entries against the original reports.
+{"suspects": [49, 94, 1, 4, 74, 36, 27, 73, 7, 61]}
