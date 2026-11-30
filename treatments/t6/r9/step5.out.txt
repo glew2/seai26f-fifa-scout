@@ -1,0 +1,14 @@
+labels spent: 50   mean OVR+ of sample: 65.3
+
+column                cut<=     n  OVR+ low OVR+ high      sd
+PAS                      56    21      59.6      69.4    5.11
+DRI                      63    22      59.9      69.6    5.14
+Reactions                60    21      59.8      69.3    5.22
+Composure                63    38      62.8      73.2    5.48
+Ball Control             62    24      61.0      69.2    5.73
+Short Passing            73    44      63.8      76.0    5.84
+Vision                   68    44      63.8      76.0    5.84
+Positioning              71    45      64.0      77.0    5.84
+Dribbling                72    44      63.9      75.5    6.00
+Curve                    50    25      61.6      69.0    6.00
+{"stats": ["PAS", "DRI", "Reactions"]}
