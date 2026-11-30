@@ -1,0 +1,13 @@
+Labelled 50 players; ridge alpha=8.53; what-if: +5 points (+1 on 1-5 scales), capped at the pool max.
+  row   OVR+  Age-            best stat   gain            runner-up   gain
+    8   59.0  20.0            Reactions   3.31          GK Handling   0.31
+  263   60.0  19.0            Reactions   1.86          GK Handling   0.31
+  311   75.0  20.0            Reactions   0.98            Weak foot   0.37
+  398   59.0  20.0            Reactions   3.51          GK Handling   0.31
+  433   63.0  20.0            Reactions   2.53          GK Handling   0.31
+  443   54.0  20.0            Reactions   0.61          GK Handling   0.31
+  466   68.0  20.0            Reactions   1.95          GK Handling   0.33
+  477   65.0  20.0            Reactions   2.01          GK Handling   0.31
+  501   55.0  18.0            Reactions   2.58          GK Handling   0.31
+  899   58.0  20.0            Reactions   0.60          GK Handling   0.31
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
