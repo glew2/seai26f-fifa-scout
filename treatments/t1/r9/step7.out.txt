@@ -1,0 +1,24 @@
+Loaded 1000 players with 42 free columns.
+Seeded with 20 labels.
+Labels used: 50 / 50
+OVR model: lambda=10.0, CV RMSE=2.27 (label sd 10.81)
+Age model: lambda=30.0, CV RMSE=3.14 (label sd 4.02)
+
+Best trade-offs (Pareto front of labelled players, youngest first):
+No other labelled player is both better and younger than these.
+  row    OVR   Age
+  360   64.0  19.0
+  743   74.0  20.0
+  294   82.0  22.0
+  724   85.0  24.0
+   96   88.0  26.0
+  417   89.0  32.0
+
+Unlabelled players worth checking (predicted, not in the answer):
+  row  predOVR  predAge  margin
+  277     82.3     26.9   -0.25
+  919     81.9     26.9   -0.29
+   15     78.5     25.0   -0.33
+  238     70.1     22.9   -0.36
+  522     60.5     21.5   -0.37
+{"front": [360, 743, 294, 724, 96, 417]}
