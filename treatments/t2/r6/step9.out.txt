@@ -1,0 +1,17 @@
+Checked 100 reports against the patterns in 1000 players (no labels bought).
+Surprise = how many typical misses a stat is from its expected value; bar 4.4.
+(Impossible values get 100 extra.)
+row  surprise  most doubtful stat   entered expected
+  1     625.5  GK Kicking                63      311
+ 27     269.5  Sprint Speed             690       69
+  4     252.4  Sliding Tackle           760       75
+  7     207.2  Composure                580       54
+ 94     194.9  PHY                      -76       76
+ 74     124.7  Balance                  -82       77
+ 73     111.1  Heading Accuracy         -11       22
+ 49      52.8  GK Reflexes               67       46
+ 61      10.3  Finishing                 47        9
+ 36       9.8  Crossing                   4       44
+Spotted: row 1 is the most suspicious, check its GK Kicking.
+These are unusual values, not proven errors: confirm them against the source.
+{"suspects": [1, 27, 4, 7, 94, 74, 73, 49, 61, 36]}
