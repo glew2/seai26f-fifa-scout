@@ -1,0 +1,11 @@
+Labelled 50 players. Compared 874 outfield players; 126 goalkeepers left out.
+skill moves  players  labelled  mean OVR    range
+          2      470        17      65.9   57-81 
+          3      341        16      69.5   58-83 
+          4       62        16      74.8   65-85 
+          5        1         1      86.0   86-86 
+Each extra skill move goes with +4.1 OVR points (95% bootstrap interval +1.4 to +6.9).
+Answer: yes, on average outfield players with more skill moves are rated higher.
+Levels overlap, so skill moves alone are a poor way to judge one player. This is a link, not proof that tricks cause higher ratings.
+Levels with very few labels have uncertain averages.
+{"verdict": "yes"}
