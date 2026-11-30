@@ -1,0 +1,13 @@
+Labels used: 0 (none needed). Checked 100 reports against 1000 scout1000 players.
+rank  row   score             odd stat    value  expected
+   1    1  603.66                  PAS    670.0      67.9
+   2   27  456.72         Sprint Speed    690.0      68.8
+   3    4  294.05       Sliding Tackle    760.0      75.6
+   4    7  204.71            Composure    580.0      53.9
+   5   94  109.87                  PHY    -76.0      76.3
+   6   49   57.31                  DRI      5.0      59.1
+   7   74   42.30              Balance    -82.0      77.3
+   8   61   20.92            Finishing     47.0       8.5
+   9   73   11.19     Heading Accuracy    -11.0      19.8
+  10   36    8.55             Crossing      4.0      43.8
+{"suspects": [1, 27, 4, 7, 94, 49, 74, 61, 73, 36]}
