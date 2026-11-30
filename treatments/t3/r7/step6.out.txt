@@ -1,0 +1,27 @@
+Labels bought: 50.
+Future star (assumed meaning): age <= 23 and OVR at least +3.3 above the median of similar-aged players.
+Estimation error on unlabelled players: about 1.0 OVR points and 3.5 years.
+
+RULE OF THUMB - take a closer look if ALL of these hold:
+  DRI >= 63
+  PHY <= 55
+  Acceleration >= 66
+
+On this file the rule matches 65 of 1000 players.
+Estimated share of matches that are future stars: 43% (picking at random: 7%).
+Estimated share of all future stars that the rule catches: 40%.
+Among bought labels, 14 of 21 matching players are stars by the definition above.
+
+Examples of matching players:
+  row   OVR   age  source
+   28    63    22  verified
+   89    66    21  verified
+  112    65    21  verified
+  360    64    19  verified
+  433    63    20  verified
+  511    63    19  verified
+  522    61    19  verified
+  544    65    23  verified
+
+Caution: the rule was fitted to estimates from few labels and checked on the same data, so these figures are likely optimistic. It is a first filter, not proof of future development. Check the real age and rating of anyone it picks.
+{"rule": [["DRI", ">=", 63], ["PHY", "<=", 55], ["Acceleration", ">=", 66]]}
