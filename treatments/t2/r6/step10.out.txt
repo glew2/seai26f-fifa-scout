@@ -1,0 +1,9 @@
+Labelled 50 players: 20 at random, then 30 chosen by the step 1 method.
+Score = high OVR and young age (higher is better).
+group       players  avg OVR  avg age  avg score  in best 10
+random           20     69.5     26.1      -0.00           1
+our method       30     78.7     26.4       1.19           9
+The method's players score +1.19 compared with random ones (one-sided permutation p = 0.0001).
+Yes: the method found better players than random picking.
+Caveats: this is one run with one random start. The method learns as it goes, so its choices are not independent and the p-value is only approximate.
+{"verdict": "yes", "picks": [231, 96, 432, 919, 393, 698, 743, 990, 784, 119]}
