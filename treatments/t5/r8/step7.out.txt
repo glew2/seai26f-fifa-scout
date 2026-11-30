@@ -1,0 +1,15 @@
+Players: 1000. Labels bought: 50 of 50.
+
+Best trade-offs found (youngest first; ratings and ages verified):
+  row  age  rating  compared with the step above
+  709   17      58  youngest option on the list
+  668   18      68  +10 rating for +1 years
+  743   20      74  +6 rating for +2 years
+  294   22      82  +8 rating for +2 years
+   96   26      88  +6 rating for +4 years
+  417   32      89  +1 rating for +6 years
+
+How to read it: moving down the list buys a better player at the price of
+age. No checked player is both younger and better than anyone listed.
+Only the checked players are covered; an unchecked player could beat some.
+{"front": [709, 668, 743, 294, 96, 417]}
