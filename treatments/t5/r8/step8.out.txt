@@ -1,0 +1,69 @@
+Players: 1000. Ratings bought: 50 of 50.
+
+For each youngster: the three most rewarding stats to work on.
+gain = expected rating points from a realistic improvement in that stat.
+
+Row 8 (winger, rating 59, 19 peers of this position checked)
+  1. Ball Control       now  59  add  7.0 points  rating gain +1.07
+  2. Dribbling          now  68  add  6.1 points  rating gain +1.03
+  3. Finishing          now  56  add  7.3 points  rating gain +0.80
+  Work on: Ball Control (stays first in 78% of resamples)
+
+Row 263 (fullback, rating 60, 4 peers of this position checked)
+  1. Sliding Tackle     now  54  add  7.5 points  rating gain +1.08
+  2. Interceptions      now  58  add  7.1 points  rating gain +0.86
+  3. Standing Tackle    now  60  add  6.9 points  rating gain +0.79
+  Work on: Sliding Tackle (stays first in 100% of resamples)
+
+Row 311 (striker, rating 75, 4 peers of this position checked)
+  1. Finishing          now  79  add  5.0 points  rating gain +0.90
+  2. Positioning        now  76  add  5.3 points  rating gain +0.69
+  3. Ball Control       now  75  add  5.4 points  rating gain +0.54
+  Work on: Finishing (stays first in 100% of resamples)
+
+Row 398 (playmaker, rating 59, 9 peers of this position checked)
+  1. Short Passing      now  61  add  6.8 points  rating gain +1.09
+  2. Ball Control       now  60  add  6.9 points  rating gain +1.02
+  3. Vision             now  58  add  7.1 points  rating gain +0.98
+  Work on: Short Passing (stays first in 100% of resamples)
+
+Row 433 (winger, rating 63, 19 peers of this position checked)
+  1. Dribbling          now  69  add  6.0 points  rating gain +1.01
+  2. Ball Control       now  68  add  6.1 points  rating gain +0.93
+  3. Finishing          now  62  add  6.7 points  rating gain +0.73
+  Work on: Dribbling (stays first in 100% of resamples)
+
+Row 443 (centreback, rating 54, 9 peers of this position checked)
+  1. Standing Tackle    now  63  add  6.6 points  rating gain +1.15
+  2. Def Awareness      now  50  add  7.9 points  rating gain +1.10
+  3. Interceptions      now  53  add  7.6 points  rating gain +0.99
+  Work on: Standing Tackle (stays first in 100% of resamples)
+
+Row 466 (playmaker, rating 68, 9 peers of this position checked)
+  1. Short Passing      now  69  add  6.0 points  rating gain +0.96
+  2. Vision             now  68  add  6.1 points  rating gain +0.85
+  3. Ball Control       now  72  add  5.7 points  rating gain +0.85
+  Work on: Short Passing (stays first in 100% of resamples)
+
+Row 477 (winger, rating 65, 19 peers of this position checked)
+  1. Dribbling          now  65  add  6.4 points  rating gain +1.08
+  2. Ball Control       now  64  add  6.5 points  rating gain +0.99
+  3. Finishing          now  59  add  7.0 points  rating gain +0.77
+  Work on: Dribbling (stays first in 100% of resamples)
+
+Row 501 (centreback, rating 55, 9 peers of this position checked)
+  1. Standing Tackle    now  55  add  7.4 points  rating gain +1.29
+  2. Def Awareness      now  58  add  7.1 points  rating gain +0.99
+  3. Interceptions      now  58  add  7.1 points  rating gain +0.92
+  Work on: Standing Tackle (stays first in 100% of resamples)
+
+Row 899 (winger, rating 58, 19 peers of this position checked)
+  1. Dribbling          now  64  add  6.5 points  rating gain +1.10
+  2. Ball Control       now  63  add  6.6 points  rating gain +1.00
+  3. Finishing          now  47  add  8.2 points  rating gain +0.90
+  Work on: Dribbling (stays first in 100% of resamples)
+
+Caution: positions are inferred from stats, and the weights rest on football
+knowledge adjusted by a small sample. The size of the improvement is an
+assumption (more for weak stats). Close gains are effectively ties.
+{"advice": {"8": "Ball Control", "263": "Sliding Tackle", "311": "Finishing", "398": "Short Passing", "433": "Dribbling", "443": "Standing Tackle", "466": "Short Passing", "477": "Dribbling", "501": "Standing Tackle", "899": "Dribbling"}}
