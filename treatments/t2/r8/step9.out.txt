@@ -1,0 +1,17 @@
+Checked 100 reports against the patterns in 1000 players (no labels bought).
+A report is suspect if a stat misses its expected value by more than 4.1 times the usual miss.
+
+row  stat                 entered  expected  strangeness
+  1  PAS                      670      77.8  impossible value
+ 27  Sprint Speed             690      78.2  impossible value
+  4  Sliding Tackle           760      61.5  impossible value
+ 94  PHY                      -76      63.7  impossible value
+  7  Composure                580      64.5  impossible value
+ 49  GK Reflexes          66.74537269      10.4  impossible value
+ 93  GK Handling          63.91445723      27.4  impossible value
+ 16  GK Handling          63.91445723      29.1  impossible value
+ 95  GK Handling          63.91445723      29.3  impossible value
+ 17  GK Handling          63.91445723      30.9  impossible value
+
+These are suspicions, not proof: an unusual player can look like a typo. Check them against the original reports.
+{"suspects": [1, 27, 4, 94, 7, 49, 93, 16, 95, 17]}
