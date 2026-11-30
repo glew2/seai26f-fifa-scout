@@ -1,0 +1,17 @@
+Labels bought: 50 outfield players (goalkeepers set aside).
+Low-rated means OVR 63 or less: 16 players, against 34 rated higher.
+
+Where low-rated players fall furthest behind:
+stat                  low mean  others   gap (in spreads)
+Reactions                 54.0    67.1   2.23
+Composure                 49.2    62.8   1.80
+Short Passing             53.9    65.0   1.58
+Stamina                   61.4    73.1   1.37
+Long Passing              47.1    60.6   1.35
+PAS                       48.9    59.9   1.32
+Ball Control              56.1    65.8   1.24
+Long Shots                40.6    55.3   1.06
+
+Most to blame: Reactions, then Composure, then Short Passing.
+These stats go with a low rating in a small sample; that is not proof they cause it.
+{"stats": ["Reactions", "Composure", "Short Passing"]}
