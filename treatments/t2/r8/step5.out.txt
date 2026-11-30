@@ -1,0 +1,16 @@
+Labelled 50 outfield players (goalkeepers excluded).
+Low-rated: the bottom 12, mean OVR 58.4; the other 38 average 69.9.
+
+stat                    low others  gap (sd)
+Reactions              52.4   66.7      1.64
+Short Passing          52.9   67.1      1.54
+Shot Power             45.8   63.4      1.36
+Ball Control           54.6   66.8      1.30
+Long Shots             36.9   56.0      1.23
+Composure              52.6   64.8      1.23
+PAS                    48.3   60.2      1.21
+PHY                    58.7   70.0      1.14
+
+The low-rated players fall furthest behind in: Reactions, Short Passing, Shot Power.
+This is an association in a small sample: close gaps may swap places, and it does not prove these stats cause the low rating.
+{"stats": ["Reactions", "Short Passing", "Shot Power"]}
