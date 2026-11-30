@@ -1,0 +1,18 @@
+Checked 100 reports against 1000 reference players. No labels bought.
+A stat is suspicious if it is impossible, or misses what the player's other stats suggest by more than 5.6 times the usual miss.
+
+rank  row  what looks wrong
+   1    1  IMPOSSIBLE: PAS = 670 is outside 1-99
+   2   27  IMPOSSIBLE: Sprint Speed = 690 is outside 1-99
+   3    4  IMPOSSIBLE: Sliding Tackle = 760 is outside 1-99
+   4   94  IMPOSSIBLE: PHY = -76 is outside 1-99
+   5    7  IMPOSSIBLE: Composure = 580 is outside 1-99
+   6   74  IMPOSSIBLE: Balance = -82 is outside 1-99
+   7   73  IMPOSSIBLE: Heading Accuracy = -11 is outside 1-99
+   8   49  DRI = 5, other stats suggest about 59 (clash score 56.0)
+   9   61  Finishing = 47, other stats suggest about 8 (clash score 12.7)
+  10   36  Crossing = 4, other stats suggest about 45 (clash score 11.7)
+
+Player to check first: row 1 of suspect_reports.csv.
+These are suspicions, not proof: an unusual player can look like a typo. Confirm against the original report. Small errors may go unnoticed.
+{"suspects": [1, 27, 4, 94, 7, 74, 73, 49, 61, 36]}
