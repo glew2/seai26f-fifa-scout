@@ -1,0 +1,7 @@
+Labelled 50 players: method used 40, plus 10 picked uniformly at random.
+   group  mean OVR  mean age  on joint front
+  method      83.0      24.6               7
+  random      68.0      25.7               0
+Score gap (z OVR - z age, method minus random) = 2.01, one-sided permutation p = 0.0004
+Answer: Yes, our method finds clearly better young players than random picks.
+{"verdict": "yes", "picks": [96, 231, 724, 753, 743, 98, 417, 131, 919, 315]}
