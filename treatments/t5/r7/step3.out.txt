@@ -1,0 +1,18 @@
+Do players with more skill moves have higher ratings?
+Labels bought: 50 (outfield players only; 126 keepers set aside)
+
+skill moves  players labelled  mean OVR
+          2      470       17      64.5
+          3      341       16      68.2
+          4       62       16      73.2
+          5        1        1      86.0
+
+Trend: +4.79 rating points per extra skill-move star
+Chance of a trend this strong by luck alone: 0.0001
+Trend after allowing for Reactions: +1.91 points per star
+
+Answer: yes. Outfield players with more skill moves tend to rate higher.
+Caution: this is a tendency, not proof that learning tricks raises a
+rating, and it does not hold for every individual player. Levels with
+few labelled players have uncertain means.
+{"verdict": "yes"}
