@@ -1,0 +1,17 @@
+Labelled 50 players. Score = OVR - 1.5 x Age.
+'vs age' = rating points above the trend of the labelled players
+(a rough guide: they were chosen for promise, not at random).
+
+rank  row   OVR  Age  score  vs age
+   1  294    82   22   49.0   +10.4
+   2  231    85   24   49.0   +11.7
+   3   96    88   26   49.0   +13.1
+   4  919    82   24   46.0    +8.7
+   5  432    74   19   45.5    +4.8
+   6  393    86   27   45.5   +10.3
+   7  698    74   20   44.0    +4.0
+   8  743    74   20   44.0    +4.0
+   9  990    80   24   44.0    +6.7
+  10  119    84   27   43.5    +8.3
+
+{"picks": [294, 231, 96, 919, 432, 393, 698, 743, 990, 119]}
