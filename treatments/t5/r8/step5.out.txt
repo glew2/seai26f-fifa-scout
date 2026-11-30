@@ -1,0 +1,27 @@
+Players: 1000 (874 outfield, 126 keepers set aside).
+Ratings bought: 50 of 50.
+Low-rated means rating 61 or less: 13 checked players, average 57.2.
+The other 37 checked players average 69.0.
+
+Where the low-rated fall short (most to blame first):
+stat                  low-rated  others  gap(sd)  link  blame  stays top 3
+Reactions                  51.3    65.8     1.66  0.90   1.50         100%
+Short Passing              55.3    67.6     1.34  0.79   1.06          65%
+Ball Control               55.2    67.6     1.32  0.76   1.01          48%
+Stamina                    54.5    70.4     1.45  0.67   0.98          43%
+Composure                  53.3    64.7     1.15  0.75   0.87          21%
+Long Passing               49.2    62.6     1.18  0.70   0.83          14%
+Vision                     48.3    61.1     1.02  0.55   0.56           1%
+Long Shots                 41.5    56.8     0.99  0.54   0.54           1%
+
+Short answer: compared with other outfield players, the low-rated ones
+are held back most by:
+  1. Reactions: 51 on average, against 66 for the rest
+  2. Short Passing: 55 on average, against 68 for the rest
+  3. Ball Control: 55 on average, against 68 for the rest
+
+gap(sd) = shortfall in standard deviations; link = correlation with rating;
+blame = gap x link. These are associations in a small sample, not proof of
+cause. Related stats rise and fall together, so close ranks can swap.
+This says nothing about why keepers are rated low.
+{"stats": ["Reactions", "Short Passing", "Ball Control"]}
