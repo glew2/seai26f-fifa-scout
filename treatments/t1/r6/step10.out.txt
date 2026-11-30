@@ -1,0 +1,24 @@
+Labelled 50 players: 25 for our method, 25 for random scouting.
+
+group                               mean OVR  mean age  score
+Our method: best 10                     75.5      24.8   0.61
+Random scouting: best 10 of 25          72.0      24.8   0.54
+Blind pick, no ratings bought           66.4      25.2   0.44
+(Score: 1 is the best rating and youngest age seen; higher is better. The blind row is the average of all random players.)
+
+rank  row  OVR  age  score  our picks
+   1  219   79   22   0.74
+   2  884   73   21   0.66
+   3  141   73   22   0.64
+   4   15   77   25   0.64
+   5  903   75   25   0.61
+   6  868   79   27   0.60
+   7  199   74   25   0.59
+   8  555   76   27   0.57
+   9  252   77   28   0.55
+  10   11   72   26   0.54
+
+Score gap, our best 10 minus random's best 10: +0.073. Chance of a gap this large by luck: about 3.8%.
+Answer: yes, with the same number of ratings bought, our method found better young players than random scouting.
+Caution: this is one head-to-head run on one file, with half the usual budget per side. It tests this rating-and-youth goal only, not the other questions from earlier steps.
+{"verdict": "yes", "picks": [219, 884, 141, 15, 903, 868, 199, 555, 252, 11]}
