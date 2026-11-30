@@ -1,0 +1,210 @@
+Learned from 50 labelled players (oracle count: 50).
+Typical error predicting OVR+ (cross-validation): 1.0; always guessing the average: 5.3
+Typical error predicting Age- (cross-validation): 3.1; always guessing the average: 2.9
+Bar: score 0.566, the top 10% of predicted scores among the 1000 known players.
+
+Decisions, in arrival order (OVR and age are predictions, not facts):
+  report   0: OVR ~59.5, age ~24.2, score 0.372 -> pass
+  report   1: OVR ~70.7, age ~25.4, score 0.569 -> CLOSER LOOK
+  report   2: OVR ~60.8, age ~25.1, score 0.379 -> pass
+  report   3: OVR ~54.3, age ~22.6, score 0.268 -> pass
+  report   4: OVR ~61.0, age ~25.4, score 0.376 -> pass
+  report   5: OVR ~64.0, age ~25.3, score 0.445 -> pass
+  report   6: OVR ~66.9, age ~25.1, score 0.510 -> pass
+  report   7: OVR ~64.0, age ~26.6, score 0.404 -> pass
+  report   8: OVR ~53.0, age ~21.6, score 0.245 -> pass
+  report   9: OVR ~66.4, age ~24.9, score 0.509 -> pass
+  report  10: OVR ~62.1, age ~23.7, score 0.444 -> pass
+  report  11: OVR ~64.5, age ~27.4, score 0.388 -> pass
+  report  12: OVR ~59.3, age ~22.5, score 0.399 -> pass
+  report  13: OVR ~67.9, age ~25.7, score 0.511 -> pass
+  report  14: OVR ~64.6, age ~24.7, score 0.476 -> pass
+  report  15: OVR ~76.9, age ~24.1, score 0.702 -> CLOSER LOOK
+  report  16: OVR ~68.5, age ~24.3, score 0.568 -> CLOSER LOOK
+  report  17: OVR ~68.1, age ~24.5, score 0.553 -> pass
+  report  18: OVR ~68.2, age ~27.3, score 0.456 -> pass
+  report  19: OVR ~69.5, age ~23.9, score 0.600 -> CLOSER LOOK
+  report  20: OVR ~68.1, age ~24.5, score 0.555 -> pass
+  report  21: OVR ~70.0, age ~25.0, score 0.571 -> CLOSER LOOK
+  report  22: OVR ~65.2, age ~24.6, score 0.491 -> pass
+  report  23: OVR ~61.0, age ~23.1, score 0.430 -> pass
+  report  24: OVR ~68.9, age ~25.3, score 0.542 -> pass
+  report  25: OVR ~65.9, age ~26.0, score 0.463 -> pass
+  report  26: OVR ~66.5, age ~25.7, score 0.482 -> pass
+  report  27: OVR ~60.6, age ~24.0, score 0.401 -> pass
+  report  28: OVR ~66.8, age ~25.0, score 0.511 -> pass
+  report  29: OVR ~65.3, age ~24.9, score 0.485 -> pass
+  report  30: OVR ~70.1, age ~25.3, score 0.562 -> pass
+  report  31: OVR ~61.2, age ~23.4, score 0.428 -> pass
+  report  32: OVR ~70.1, age ~27.2, score 0.489 -> pass
+  report  33: OVR ~69.1, age ~25.7, score 0.530 -> pass
+  report  34: OVR ~58.2, age ~21.9, score 0.381 -> pass
+  report  35: OVR ~65.1, age ~25.7, score 0.454 -> pass
+  report  36: OVR ~70.3, age ~26.2, score 0.534 -> pass
+  report  37: OVR ~66.5, age ~25.8, score 0.479 -> pass
+  report  38: OVR ~70.8, age ~26.6, score 0.523 -> pass
+  report  39: OVR ~59.5, age ~24.3, score 0.369 -> pass
+  report  40: OVR ~73.7, age ~25.5, score 0.607 -> CLOSER LOOK
+  report  41: OVR ~61.9, age ~22.4, score 0.466 -> pass
+  report  42: OVR ~55.3, age ~22.8, score 0.292 -> pass
+  report  43: OVR ~54.7, age ~22.4, score 0.281 -> pass
+  report  44: OVR ~79.6, age ~26.9, score 0.579 -> CLOSER LOOK
+  report  45: OVR ~71.1, age ~25.4, score 0.573 -> CLOSER LOOK
+  report  46: OVR ~74.1, age ~27.5, score 0.524 -> pass
+  report  47: OVR ~70.4, age ~25.5, score 0.560 -> pass
+  report  48: OVR ~77.8, age ~29.6, score 0.452 -> pass
+  report  49: OVR ~73.3, age ~26.2, score 0.572 -> CLOSER LOOK
+  report  50: OVR ~65.2, age ~23.7, score 0.516 -> pass
+  report  51: OVR ~70.8, age ~27.0, score 0.510 -> pass
+  report  52: OVR ~70.4, age ~27.4, score 0.488 -> pass
+  report  53: OVR ~54.8, age ~22.1, score 0.289 -> pass
+  report  54: OVR ~72.0, age ~27.3, score 0.512 -> pass
+  report  55: OVR ~58.3, age ~21.5, score 0.387 -> pass
+  report  56: OVR ~75.1, age ~26.0, score 0.598 -> CLOSER LOOK
+  report  57: OVR ~67.7, age ~26.3, score 0.484 -> pass
+  report  58: OVR ~68.5, age ~23.8, score 0.584 -> CLOSER LOOK
+  report  59: OVR ~62.0, age ~26.5, score 0.367 -> pass
+  report  60: OVR ~76.9, age ~25.6, score 0.630 -> CLOSER LOOK
+  report  61: OVR ~74.1, age ~27.9, score 0.506 -> pass
+  report  62: OVR ~66.3, age ~26.9, score 0.440 -> pass
+  report  63: OVR ~62.4, age ~25.4, score 0.409 -> pass
+  report  64: OVR ~72.0, age ~26.8, score 0.532 -> pass
+  report  65: OVR ~72.3, age ~27.5, score 0.505 -> pass
+  report  66: OVR ~65.6, age ~25.5, score 0.471 -> pass
+  report  67: OVR ~66.1, age ~25.3, score 0.489 -> pass
+  report  68: OVR ~72.9, age ~25.1, score 0.612 -> CLOSER LOOK
+  report  69: OVR ~67.2, age ~24.6, score 0.534 -> pass
+  report  70: OVR ~68.0, age ~26.5, score 0.483 -> pass
+  report  71: OVR ~64.0, age ~25.0, score 0.454 -> pass
+  report  72: OVR ~67.1, age ~26.8, score 0.457 -> pass
+  report  73: OVR ~61.5, age ~23.2, score 0.441 -> pass
+  report  74: OVR ~51.2, age ~20.9, score 0.206 -> pass
+  report  75: OVR ~72.3, age ~25.4, score 0.593 -> CLOSER LOOK
+  report  76: OVR ~72.5, age ~27.3, score 0.518 -> pass
+  report  77: OVR ~70.7, age ~24.1, score 0.616 -> CLOSER LOOK
+  report  78: OVR ~68.2, age ~24.9, score 0.544 -> pass
+  report  79: OVR ~70.1, age ~25.5, score 0.555 -> pass
+  report  80: OVR ~68.3, age ~23.7, score 0.581 -> CLOSER LOOK
+  report  81: OVR ~66.9, age ~27.4, score 0.432 -> pass
+  report  82: OVR ~69.9, age ~27.8, score 0.461 -> pass
+  report  83: OVR ~73.4, age ~28.3, score 0.482 -> pass
+  report  84: OVR ~62.2, age ~26.0, score 0.385 -> pass
+  report  85: OVR ~74.8, age ~24.6, score 0.659 -> CLOSER LOOK
+  report  86: OVR ~71.1, age ~27.5, score 0.492 -> pass
+  report  87: OVR ~75.3, age ~28.1, score 0.505 -> pass
+  report  88: OVR ~63.4, age ~22.1, score 0.509 -> pass
+  report  89: OVR ~75.4, age ~26.9, score 0.561 -> pass
+  report  90: OVR ~72.0, age ~25.9, score 0.567 -> CLOSER LOOK
+  report  91: OVR ~69.5, age ~25.2, score 0.558 -> pass
+  report  92: OVR ~69.1, age ~26.6, score 0.499 -> pass
+  report  93: OVR ~65.8, age ~26.2, score 0.454 -> pass
+  report  94: OVR ~64.9, age ~27.3, score 0.397 -> pass
+  report  95: OVR ~61.1, age ~24.3, score 0.408 -> pass
+  report  96: OVR ~67.9, age ~23.8, score 0.572 -> CLOSER LOOK
+  report  97: OVR ~62.5, age ~24.7, score 0.427 -> pass
+  report  98: OVR ~63.5, age ~23.4, score 0.485 -> pass
+  report  99: OVR ~72.8, age ~25.6, score 0.591 -> CLOSER LOOK
+  report 100: OVR ~59.4, age ~22.3, score 0.402 -> pass
+  report 101: OVR ~57.9, age ~23.5, score 0.345 -> pass
+  report 102: OVR ~65.7, age ~25.4, score 0.477 -> pass
+  report 103: OVR ~49.9, age ~21.4, score 0.167 -> pass
+  report 104: OVR ~64.6, age ~24.7, score 0.475 -> pass
+  report 105: OVR ~67.3, age ~24.7, score 0.534 -> pass
+  report 106: OVR ~57.0, age ~21.0, score 0.358 -> pass
+  report 107: OVR ~54.7, age ~21.5, score 0.293 -> pass
+  report 108: OVR ~70.0, age ~25.7, score 0.547 -> pass
+  report 109: OVR ~76.2, age ~25.3, score 0.641 -> CLOSER LOOK
+  report 110: OVR ~67.4, age ~26.9, score 0.458 -> pass
+  report 111: OVR ~54.9, age ~23.0, score 0.279 -> pass
+  report 112: OVR ~70.6, age ~26.4, score 0.527 -> pass
+  report 113: OVR ~69.3, age ~25.5, score 0.540 -> pass
+  report 114: OVR ~70.6, age ~24.9, score 0.586 -> CLOSER LOOK
+  report 115: OVR ~69.3, age ~26.0, score 0.522 -> pass
+  report 116: OVR ~58.4, age ~21.4, score 0.391 -> pass
+  report 117: OVR ~73.0, age ~26.9, score 0.540 -> pass
+  report 118: OVR ~52.9, age ~21.0, score 0.251 -> pass
+  report 119: OVR ~70.6, age ~26.6, score 0.520 -> pass
+  report 120: OVR ~69.1, age ~22.9, score 0.624 -> CLOSER LOOK
+  report 121: OVR ~78.6, age ~26.1, score 0.618 -> CLOSER LOOK
+  report 122: OVR ~64.6, age ~22.9, score 0.521 -> pass
+  report 123: OVR ~65.7, age ~25.3, score 0.483 -> pass
+  report 124: OVR ~60.7, age ~24.0, score 0.404 -> pass
+  report 125: OVR ~67.0, age ~24.9, score 0.520 -> pass
+  report 126: OVR ~66.8, age ~27.1, score 0.440 -> pass
+  report 127: OVR ~77.3, age ~25.1, score 0.657 -> CLOSER LOOK
+  report 128: OVR ~62.9, age ~26.0, score 0.400 -> pass
+  report 129: OVR ~61.4, age ~25.7, score 0.377 -> pass
+  report 130: OVR ~60.6, age ~23.0, score 0.422 -> pass
+  report 131: OVR ~69.6, age ~26.2, score 0.520 -> pass
+  report 132: OVR ~61.0, age ~23.6, score 0.419 -> pass
+  report 133: OVR ~70.9, age ~24.4, score 0.611 -> CLOSER LOOK
+  report 134: OVR ~71.6, age ~25.7, score 0.572 -> CLOSER LOOK
+  report 135: OVR ~75.1, age ~25.2, score 0.636 -> CLOSER LOOK
+  report 136: OVR ~73.7, age ~27.7, score 0.514 -> pass
+  report 137: OVR ~71.7, age ~27.3, score 0.508 -> pass
+  report 138: OVR ~56.1, age ~22.5, score 0.317 -> pass
+  report 139: OVR ~78.1, age ~29.4, score 0.462 -> pass
+  report 140: OVR ~68.5, age ~26.5, score 0.493 -> pass
+  report 141: OVR ~64.4, age ~26.0, score 0.433 -> pass
+  report 142: OVR ~68.6, age ~26.8, score 0.483 -> pass
+  report 143: OVR ~55.5, age ~22.2, score 0.306 -> pass
+  report 144: OVR ~59.5, age ~23.3, score 0.389 -> pass
+  report 145: OVR ~73.1, age ~28.2, score 0.486 -> pass
+  report 146: OVR ~59.5, age ~22.2, score 0.409 -> pass
+  report 147: OVR ~62.0, age ~23.3, score 0.450 -> pass
+  report 148: OVR ~61.3, age ~24.3, score 0.410 -> pass
+  report 149: OVR ~64.3, age ~26.7, score 0.409 -> pass
+  report 150: OVR ~57.9, age ~20.8, score 0.385 -> pass
+  report 151: OVR ~74.1, age ~28.3, score 0.487 -> pass
+  report 152: OVR ~57.0, age ~21.8, score 0.350 -> pass
+  report 153: OVR ~74.3, age ~26.4, score 0.576 -> CLOSER LOOK
+  report 154: OVR ~72.2, age ~27.1, score 0.519 -> pass
+  report 155: OVR ~79.5, age ~28.9, score 0.485 -> pass
+  report 156: OVR ~71.0, age ~26.8, score 0.519 -> pass
+  report 157: OVR ~71.6, age ~25.8, score 0.566 -> CLOSER LOOK
+  report 158: OVR ~59.1, age ~22.9, score 0.385 -> pass
+  report 159: OVR ~66.0, age ~24.1, score 0.524 -> pass
+  report 160: OVR ~60.7, age ~23.0, score 0.426 -> pass
+  report 161: OVR ~60.8, age ~24.9, score 0.385 -> pass
+  report 162: OVR ~79.0, age ~28.0, score 0.526 -> pass
+  report 163: OVR ~61.3, age ~24.4, score 0.408 -> pass
+  report 164: OVR ~56.5, age ~22.6, score 0.326 -> pass
+  report 165: OVR ~61.7, age ~25.2, score 0.399 -> pass
+  report 166: OVR ~76.3, age ~24.4, score 0.680 -> CLOSER LOOK
+  report 167: OVR ~68.5, age ~27.7, score 0.446 -> pass
+  report 168: OVR ~59.0, age ~23.0, score 0.383 -> pass
+  report 169: OVR ~65.8, age ~23.8, score 0.528 -> pass
+  report 170: OVR ~60.8, age ~25.1, score 0.380 -> pass
+  report 171: OVR ~71.7, age ~24.0, score 0.638 -> CLOSER LOOK
+  report 172: OVR ~65.3, age ~24.1, score 0.506 -> pass
+  report 173: OVR ~75.1, age ~26.6, score 0.571 -> CLOSER LOOK
+  report 174: OVR ~69.7, age ~23.7, score 0.610 -> CLOSER LOOK
+  report 175: OVR ~67.5, age ~25.0, score 0.526 -> pass
+  report 176: OVR ~59.0, age ~22.9, score 0.383 -> pass
+  report 177: OVR ~60.3, age ~25.2, score 0.365 -> pass
+  report 178: OVR ~62.3, age ~22.0, score 0.482 -> pass
+  report 179: OVR ~54.4, age ~22.9, score 0.267 -> pass
+  report 180: OVR ~64.5, age ~24.8, score 0.471 -> pass
+  report 181: OVR ~65.6, age ~25.2, score 0.483 -> pass
+  report 182: OVR ~69.3, age ~24.9, score 0.563 -> pass
+  report 183: OVR ~63.3, age ~22.6, score 0.497 -> pass
+  report 184: OVR ~67.4, age ~24.5, score 0.541 -> pass
+  report 185: OVR ~68.3, age ~26.3, score 0.496 -> pass
+  report 186: OVR ~69.6, age ~25.9, score 0.533 -> pass
+  report 187: OVR ~55.8, age ~23.0, score 0.301 -> pass
+  report 188: OVR ~57.1, age ~23.6, score 0.323 -> pass
+  report 189: OVR ~57.3, age ~23.3, score 0.335 -> pass
+  report 190: OVR ~74.8, age ~25.1, score 0.636 -> CLOSER LOOK
+  report 191: OVR ~67.8, age ~25.5, score 0.513 -> pass
+  report 192: OVR ~57.4, age ~23.2, score 0.337 -> pass
+  report 193: OVR ~63.5, age ~25.1, score 0.438 -> pass
+  report 194: OVR ~61.7, age ~24.0, score 0.426 -> pass
+  report 195: OVR ~68.3, age ~25.5, score 0.524 -> pass
+  report 196: OVR ~58.3, age ~23.4, score 0.357 -> pass
+  report 197: OVR ~70.3, age ~25.3, score 0.565 -> pass
+  report 198: OVR ~64.1, age ~24.5, score 0.471 -> pass
+  report 199: OVR ~63.9, age ~23.1, score 0.501 -> pass
+
+Flagged 35 of 200 reports.
+Treat a flag as a reason to check the player, not as proof that he is good. Players near the bar could fall on either side.
+{"flagged": [1, 15, 16, 19, 21, 40, 44, 45, 49, 56, 58, 60, 68, 75, 77, 80, 85, 90, 96, 99, 109, 114, 120, 121, 127, 133, 134, 135, 153, 157, 166, 171, 173, 174, 190]}
