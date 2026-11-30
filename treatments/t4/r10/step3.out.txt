@@ -1,0 +1,10 @@
+Labelled 50 players, stratified by skill moves.
+skill moves   n  mean OVR+
+          1  13       66.5
+          2  13       63.5
+          3  13       66.0
+          4  10       71.5
+          5   1       86.0
+Spearman rho = 0.258, one-sided permutation p = 0.0375
+More skill moves go with higher ratings.
+{"verdict": "yes"}
