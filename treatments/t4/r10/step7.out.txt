@@ -1,0 +1,10 @@
+Labelled 50 players; 6 are on the best trade-off front.
+Each player below is unbeatable: nobody labelled is both better-rated and younger.
+  row   OVR+  Age-   dist
+  465   55.0  19.0  0.707
+  838   73.0  20.0  0.324
+  588   77.0  21.0  0.248
+  294   82.0  22.0  0.174
+  231   85.0  24.0  0.207
+   96   88.0  26.0  0.275
+{"front": [465, 838, 588, 294, 231, 96]}
