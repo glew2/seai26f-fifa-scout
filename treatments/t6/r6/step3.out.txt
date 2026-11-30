@@ -1,0 +1,13 @@
+Do more skill moves go with higher ratings? (1-star players excluded)
+
+2 skill moves   470 players, 25 labelled: mean OVR 64.6 (sd 4.8)
+4+ skill moves   63 players, 25 labelled: mean OVR 73.4 (sd 8.3)
+
+Gap (4+ minus 2): 8.8 OVR points
+Cohen's d 1.31 (noticeable if > 0.35)
+Cliff's delta 0.67 (noticeable if > 0.195)
+Kolmogorov-Smirnov 1.84 (significant if > 1.36)
+
+Yes: players with more skill moves do tend to have higher ratings. (50 labels spent)
+This is an association; it does not show that skill moves cause the rating.
+{"verdict": "yes"}
