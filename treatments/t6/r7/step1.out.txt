@@ -1,0 +1,39 @@
+What separates good young players (low d2h is better):
+    n   d2h     OVR+     Age-
+   50  0.56    72.08    26.52  
+   32  0.49    77.22    27.59  Reactions >  65
+   13  0.40    79.46    26.23  |  Jumping >  86
+    9  0.33    81.56    25.33  |  |  Heading Accuracy >  76
+▲   6  0.27    82.83    24.67  |  |  |  Jumping <= 91
+    3  0.43       79    26.67  |  |  |  Jumping >  91
+    4  0.55    74.75    28.25  |  |  Heading Accuracy <= 76
+   19  0.56    75.68    28.53  |  Jumping <= 86
+    9  0.46    75.11    25.56  |  |  Jumping <= 77
+    5  0.40       76     24.8  |  |  |  Stamina <= 72
+    4  0.54       74     26.5  |  |  |  Stamina >  72
+   10  0.65     76.2     31.2  |  |  Jumping >  77
+    5  0.61       76     29.8  |  |  |  PHY >  77
+    5  0.69     76.4     32.6  |  |  |  PHY <= 77
+   18  0.67    62.94    24.61  Reactions <= 65
+   15  0.65    62.33    23.47  |  Free Kick Accuracy <= 56
+    5  0.56     65.8     22.8  |  |  Sprint Speed >  72
+   10  0.69     60.6     23.8  |  |  Sprint Speed <= 72
+    7  0.65    59.14    20.71  |  |  |  PHY <= 62
+▼   3  0.80       64       31  |  |  |  PHY >  62
+    3  0.79       66    30.33  |  Free Kick Accuracy >  56
+
+Labelled 50 players. Averages among them: OVR 72.1, age 26.5
+(this sample leans toward promising players, not the whole file)
+
+rank  row  OVR  age    d2h
+   1  231   85   24  0.195
+   2   14   78   23  0.219
+   3  354   76   23  0.264
+   4   21   82   25  0.264
+   5    9   77   25  0.317
+   6   96   88   26  0.318
+   7  123   77   26  0.373
+   8  131   88   27  0.389
+   9  393   86   27  0.390
+  10  119   84   27  0.393
+{"picks": [231, 14, 354, 21, 9, 96, 123, 131, 393, 119]}
