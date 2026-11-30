@@ -1,0 +1,13 @@
+Rule of thumb for a future star (all must hold):
+   DRI >= 71
+   Stamina <= 73
+
+The rule matches 119 of all 1000 players.
+
+Learning set, everyone        40 players,   7 stars, mean OVR 65.7, mean age 24.7
+Learning set, rule matches     5 players,   4 stars, mean OVR 70.6, mean age 22.6
+Fresh check, rule matches     10 players,   1 stars, mean OVR 74.8, mean age 27.7
+
+50 labels spent. Learning-set results flatter the rule; trust the fresh check more.
+About 1 in 5 random players counts as a star here, for comparison.
+{"rule": [["DRI", ">=", 71], ["Stamina", "<=", 73]]}
