@@ -1,0 +1,13 @@
+labels spent: 0   reports checked: 100
+rank  row    score  odd column                value neighbours
+   1    1    62.12  PAS                         670       68.2
+   2    7     41.9  Composure                   580       56.2
+   3   27    39.81  Sprint Speed                690       72.6
+   4    4    32.96  Sliding Tackle              760       72.8
+   5   94     14.8  PHY                         -76       68.6
+   6   74    10.13  Balance                     -82       65.6
+   7   49     5.44  DRI                           5       55.6
+   8   61     1.94  GK Handling                  61       56.2
+   9   36     1.91  Crossing                      4         39
+  10   75     1.84  GK Positioning               62       56.8
+{"suspects": [1, 7, 27, 4, 94, 74, 49, 61, 36, 75]}
