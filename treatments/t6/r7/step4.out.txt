@@ -1,0 +1,5 @@
+C:\Users\khull\AppData\Local\Programs\Lua\bin\lua.EXE: step4.lua:81: attempt to call a nil value (global 'unpack')
+stack traceback:
+	step4.lua:81: in local 'model'
+	step4.lua:85: in main chunk
+	[C]: in ?
