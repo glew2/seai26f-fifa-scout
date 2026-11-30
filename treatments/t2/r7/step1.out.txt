@@ -1,0 +1,13 @@
+Unusually good young players (high rating for a low age)
+Best 10 of the 50 players labelled:
+  row  231  OVR 85  age 24  score 2.58
+  row   96  OVR 88  age 26  score 2.54
+  row  432  OVR 74  age 19  score 2.18
+  row  919  OVR 82  age 24  score 2.17
+  row  393  OVR 86  age 27  score 2.05
+  row  698  OVR 74  age 20  score 1.96
+  row   21  OVR 82  age 25  score 1.95
+  row  990  OVR 80  age 24  score 1.90
+  row  784  OVR 84  age 27  score 1.78
+  row  119  OVR 84  age 27  score 1.78
+{"picks": [231, 96, 432, 919, 393, 698, 21, 990, 784, 119]}
