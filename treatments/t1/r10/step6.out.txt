@@ -1,0 +1,30 @@
+Loaded 1000 players with 42 free columns.
+Seed labels: 25
+Oracle spent: 50 labels
+OVR model lambda=1.0 (CV RMSE 2.57); Age model lambda=60.0 (CV RMSE 3.70)
+Star definition: utility >= 0.85 and OVR >= 67.3; 124 stars in pool (28 labelled).
+  best 1-condition rule: F1=0.697
+  best 2-condition rule: F1=0.752
+  best 3-condition rule: F1=0.770
+
+Rule of thumb (all must hold):
+  PAC >= 71
+  Dribbling >= 69
+  Reactions >= 62
+
+Pool: rule picks 134 players; 92 are stars (precision 0.69, recall 0.74, weighted F1 0.770). Base rate 0.12.
+Labelled only (true goals): rule picks 30; 26 are stars (precision 0.87, recall 0.93).
+
+Labelled players the rule picks:
+  row   OVR   Age  star
+  432    74    19   yes
+  294    82    22   yes
+  668    68    18   yes
+  926    81    22   yes
+  743    74    20   yes
+  588    77    21   yes
+  753    80    22   yes
+  231    85    24   yes
+   98    75    21   yes
+   96    88    26   yes
+{"rule": [["PAC", ">=", 71], ["Dribbling", ">=", 69], ["Reactions", ">=", 62]]}
