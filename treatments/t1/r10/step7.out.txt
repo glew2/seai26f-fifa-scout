@@ -1,0 +1,24 @@
+Loaded 1000 players with 42 free columns.
+Seed labels: 18
+  round 1: labelled 22 (resid sd OVR 0.84, Age 1.62; front size 5)
+  round 2: labelled 26 (resid sd OVR 0.88, Age 1.58; front size 6)
+  round 3: labelled 30 (resid sd OVR 1.04, Age 1.92; front size 7)
+  round 4: labelled 34 (resid sd OVR 1.04, Age 1.96; front size 7)
+  round 5: labelled 38 (resid sd OVR 1.05, Age 2.36; front size 7)
+  round 6: labelled 41 (resid sd OVR 1.03, Age 2.38; front size 7)
+Oracle spent: 41 labels
+
+Best trade-offs between quality and youth (Pareto front, best OVR first):
+  row    OVR   Age
+  417   89.0  32.0
+   96   88.0  26.0
+  724   85.0  24.0
+  294   82.0  22.0
+   98   75.0  21.0
+  743   74.0  20.0
+  668   68.0  18.0
+
+Each player above is the best rating seen at his age or younger: to get a higher OVR you must accept an older player.
+
+Next-best trade-offs (second front): 131 (88, 27y), 315 (84, 26y), 919 (82, 24y), 926 (81, 22y), 89 (66, 21y), 479 (51, 20y)
+{"front": [417, 96, 724, 294, 98, 743, 668]}
