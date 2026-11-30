@@ -1,0 +1,30 @@
+Pool: 1000 players, 42 free columns.
+Labels used: 50 / 50
+OVR model: features=all, lambda=0.3, LOO RMSE=2.40 (label sd 9.89)
+Age model: features=all, lambda=0.3, LOO RMSE=3.69 (label sd 5.29)
+Initial flag line (pool 90th pct score): 1.43; OVR floor 67.2
+
+ row  predOVR  predAge  score   line  decision
+   6     70.8     20.2   1.85   1.43  LOOK CLOSER
+  15     71.7     22.2   1.55   1.43  LOOK CLOSER
+  16     70.2     15.7   2.81   1.43  LOOK CLOSER
+  19     76.6     24.6   1.72   1.44  LOOK CLOSER
+  45     71.9     21.5   1.72   1.43  LOOK CLOSER
+  46     80.0     27.9   1.46   1.43  LOOK CLOSER
+  48     82.8     29.1   1.60   1.44  LOOK CLOSER
+  54     74.0     24.2   1.44   1.44  LOOK CLOSER
+  56     77.7     15.9   3.88   1.44  LOOK CLOSER
+  76     85.1     24.5   3.02   1.44  LOOK CLOSER
+ 108     73.5     19.4   2.43   1.43  LOOK CLOSER
+ 113     69.8     21.4   1.45   1.44  LOOK CLOSER
+ 115     75.1     20.8   2.37   1.44  LOOK CLOSER
+ 134     78.6     21.9   2.64   1.44  LOOK CLOSER
+ 155     81.1     28.2   1.56   1.44  LOOK CLOSER
+ 156     74.4     23.6   1.63   1.44  LOOK CLOSER
+ 162     81.6     29.0   1.45   1.44  LOOK CLOSER
+ 169     68.8     18.1   2.04   1.44  LOOK CLOSER
+ 175     71.3     21.5   1.63   1.44  LOOK CLOSER
+ 195     75.5     21.9   2.17   1.44  LOOK CLOSER
+
+Reports processed: 200; flagged 20 (10.0%).
+{"flagged": [6, 15, 16, 19, 45, 46, 48, 54, 56, 76, 108, 113, 115, 134, 155, 156, 162, 169, 175, 195]}
