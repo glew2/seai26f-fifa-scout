@@ -1,0 +1,15 @@
+Labelled 50 players. Best young talents among them:
+rank  row  OVR  Age  score
+   1  294   82   22  0.79
+   2  753   80   22  0.76
+   3  231   85   24  0.75
+   4  588   77   21  0.73
+   5   14   78   23  0.70
+   6  404   77   23  0.69
+   7  683   80   25  0.67
+   8  109   80   25  0.67
+   9  838   73   20  0.67
+  10  314   75   23  0.66
+Mean OVR+: picks 78.7 vs all labelled 73.4
+Mean Age-: picks 22.8 vs all labelled 25.9
+{"picks": [294, 753, 231, 588, 14, 404, 683, 109, 838, 314]}
