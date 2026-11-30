@@ -1,0 +1,13 @@
+Labels bought: 25 for our method, 25 more for random picking.
+
+group                        n  mean OVR   mean age   mean d2h
+our method's 10 picks       10      72.9       23.6   0.436
+best 10 of 25 random        10      73.1       23.9   0.394
+typical random player       25      67.4       25.0   0.562
+
+Cohen 0.51 (needs > 0.35), Cliff's delta 0.35 (needs > 0.195), KS 0.89 (needs > 1.36)
+A difference counts if any one of these tests clears its bar.
+
+Answer: no, this run does not show our method clearly beating random picking.
+This is one run with half the usual labels per side, so treat it as a check, not proof.
+{"verdict": "no", "picks": [14, 9, 96, 13, 735, 748, 393, 916, 480, 602]}
