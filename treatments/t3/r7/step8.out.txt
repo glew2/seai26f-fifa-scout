@@ -1,0 +1,18 @@
+Labels bought: 50.
+Assumption: training adds up to 5 points to one stat (never above 99), and the youngster keeps his position.
+
+ row position  age OVR  work on            now OVR gain  next best           gain agree labels
+   8 Winger     20  59  Dribbling           68    +0.81  Ball Control       +0.70  100%     20
+ 263 Fullback   19  60  Sliding Tackle      54    +0.70  Interceptions      +0.59  100%      5
+ 311 ST         20  75  Finishing           79    +0.92  Positioning        +0.66  100%      5
+ 398 CAM        20  59  Short Passing       61    +0.80  Ball Control       +0.77  100%     10
+ 433 Winger     20  63  Dribbling           69    +0.81  Ball Control       +0.70  100%     20
+ 443 CB         20  54  Standing Tackle     63    +0.85  Def Awareness      +0.69  100%     10
+ 466 CAM        20  68  Short Passing       69    +0.80  Ball Control       +0.77  100%     10
+ 477 Winger     20  65  Dribbling           65    +0.81  Ball Control       +0.70  100%     20
+ 501 CB         18  55  Standing Tackle     55    +0.85  Def Awareness      +0.69  100%     10
+ 899 Winger     20  58  Dribbling           64    +0.81  Ball Control       +0.70  100%     20
+
+'position' is guessed from the stats. 'agree' = how often the same stat wins when the labels are resampled; 'labels' = labelled players used for that position.
+These are estimates leaning on our assumed position weights, especially where labels are few. Where the next best gain is close, either stat is a fair choice. Training one stat in practice may move others too.
+{"advice": {"8": "Dribbling", "433": "Dribbling", "477": "Dribbling", "899": "Dribbling", "263": "Sliding Tackle", "311": "Finishing", "398": "Short Passing", "466": "Short Passing", "443": "Standing Tackle", "501": "Standing Tackle"}}
