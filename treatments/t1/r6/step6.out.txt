@@ -1,0 +1,16 @@
+Learned from 50 labelled players.
+Future star = rating and youth together in about the top 10% of the scouting file.
+
+Rule of thumb: take a closer look if ALL of these hold:
+  - Composure is at least 56
+  - Reactions is at least 68
+  - Standing Tackle is at least 55
+
+In the scouting file 191 of 1000 players pass.
+Estimated stars among those who pass: 31% (any player: 10%).
+Estimated share of all stars that the rule catches: 59%.
+Bought labels among passers: 12 of 19 are stars; average OVR 73.6, age 25.4.
+Random players for comparison: average OVR 66.2, age 25.7.
+
+Caution: most figures are model estimates (typical error about 0.6 OVR points and 3.6 years). The rule was tuned on this data, so expect it to do worse on new players. It finds leads to check, not guaranteed stars.
+{"rule": [["Composure", ">=", 56], ["Reactions", ">=", 68], ["Standing Tackle", ">=", 55]]}
