@@ -1,0 +1,23 @@
+Pool: 1000 players; suspect reports: 100; 42 free columns
+Alarm line (99th percentile of pool consistency score): 14.16
+
+Most suspicious reports:
+ row    score  worst stat             value  expected       z  notes
+   1*  533.36  PAS                    670.0      68.5  +432.8  PAS=670 outside 1-99
+  27*  400.07  Sprint Speed           690.0      67.2  +297.8  Sprint Speed=690 outside 1-99
+   4*  335.93  Sliding Tackle         760.0      74.9  +234.2  Sliding Tackle=760 outside 1-99
+   7*  207.97  Composure              580.0      52.6  +107.1  Composure=580 outside 1-99
+  94*  188.83  PHY                    -76.0      72.6   -87.5  PHY=-76 outside 1-99
+  74*  121.78  Balance                -82.0      75.5   -21.2  Balance=-82 outside 1-99
+  73*  107.95  GK Diving               52.0      55.3    -6.6  Heading Accuracy=-11 outside 1-99
+  49*   46.78  DRI                      5.0      59.8   -45.8  
+  61    13.25  Finishing               47.0      10.9   +12.1  
+  40    11.19  Positioning              4.0      46.4   -10.5  
+  83    10.88  GK Reflexes             71.0      66.6    +8.9  
+  36     8.25  Crossing                 4.0      47.3    -7.8  
+  67     7.80  Dribbling               34.0      49.1    -6.5  
+  10     7.63  Positioning             30.0      57.3    -6.8  
+  91     7.57  PAC                     39.0      45.7    -6.5  
+
+8 report(s) flagged as likely data entry errors (marked *).
+{"suspects": [1, 27, 4, 7, 94, 74, 73, 49]}
