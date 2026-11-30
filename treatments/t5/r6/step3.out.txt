@@ -1,0 +1,18 @@
+Do players with more skill moves really have higher ratings?
+Labels bought: 50 of 1000 players.
+Outfield players studied: 874 (126 goalkeepers set aside).
+
+skill moves  players in file  labelled  mean OVR  lowest  highest
+          2              470        17      64.5      54       72
+          3              341        16      68.2      59       75
+          4               62        16      73.2      60       85
+          5                1         1      86.0      86       86
+
+Trend: +4.79 OVR points per extra skill move (95% range +2.80 to +6.64).
+Chance of a rise this steep from luck alone: p = 0.0002.
+Among players with similar Reactions: +1.91 points per skill move.
+
+Answer: yes. Outfield players with more skill moves tend to be rated higher.
+This is a tendency across players, not proof that learning tricks raises a rating,
+and single players can easily go against it.
+{"verdict": "yes"}
