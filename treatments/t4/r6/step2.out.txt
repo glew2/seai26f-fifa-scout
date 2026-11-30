@@ -1,0 +1,31 @@
+ridge             cross-validated mean absolute error: 1.94 OVR points
+gaussian process  cross-validated mean absolute error: 2.51 OVR points
+extra trees       cross-validated mean absolute error: 2.10 OVR points
+Labelled 50 players. Using ridge to guess 200 new players.
+Typical error (estimated on the labelled sample): about 1.9 points.
+First 10 guesses: [75.4, 62.7, 64.9, 55.3, 60.2, 71.9, 55.0, 73.8, 78.5, 59.9]
+{"guesses": [75.4, 62.7, 64.9, 55.3, 60.2, 71.9, 55.0, 73.8, 78.5, 59.9, 61.2, 56.1, 61.8, 63.9, 74.4, 70.1, 66.8, 59.1, 67.7, 64.8, 70.1, 73.4, 69.6, 58.8, 68.1, 67.8, 66.7, 59.6, 76.2, 74.0, 74.0, 71.1, 74.3, 72.4, 68.6, 64.7, 71.2, 70.8, 77.1, 75.0, 53.7, 61.6, 62.3, 54.8, 68.9, 64.7, 73.0, 65.4, 75.1, 66.7, 60.7, 62.6, 75.1, 72.3, 61.5, 69.9, 62.8, 59.7, 73.0, 75.8, 64.0, 70.9, 63.0, 70.1, 70.0, 66.4, 65.8, 67.8, 56.6, 56.9, 74.3, 71.3, 81.9, 71.7, 67.7, 70.3, 77.4, 62.0, 76.0, 70.5, 66.3, 55.2, 61.9, 60.9, 75.5, 73.0, 72.1, 69.6, 59.6, 66.7, 63.7, 64.1, 60.2, 61.8, 59.6, 62.8, 73.0, 68.4, 66.1, 64.9, 71.4, 68.7, 64.6, 64.9, 66.6, 64.8, 65.8, 60.0, 61.9, 64.5, 73.2, 52.8, 72.3, 77.4, 67.2, 78.6, 80.0, 68.7, 65.8, 68.4, 62.5, 64.5, 68.1, 72.5, 53.4, 61.1, 69.2, 67.9, 82.0, 69.0, 64.2, 69.7, 59.7, 65.5, 61.4, 59.1, 65.3, 78.4, 64.9, 63.4, 70.4, 62.1, 65.2, 62.8, 71.3, 70.3, 66.6, 66.5, 61.9, 73.4, 74.3, 65.4, 76.0, 65.2, 73.9, 69.2, 63.4, 67.4, 66.7, 67.4, 74.7, 60.9, 77.8, 69.2, 67.6, 52.1, 60.3, 75.2, 55.8, 63.5, 72.3, 58.3, 56.8, 72.2, 68.1, 69.0, 79.1, 70.8, 69.6, 67.9, 67.6, 66.6, 70.2, 65.3, 67.3, 74.3, 49.9, 56.8, 62.3, 73.5, 65.9, 52.4, 60.2, 65.7, 69.6, 66.1, 71.5, 64.2, 62.7, 66.4]}
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k1__sigma_0 is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k1__sigma_0 is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k1__sigma_0 is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
