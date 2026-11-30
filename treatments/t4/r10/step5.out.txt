@@ -1,0 +1,14 @@
+Labelled 50 players; 250 players count as low-rated (estimated OVR+ <= 61.4), ridge alpha=5.74
+Rating gap to average: -8.1 OVR+ points
+                stat  lag (sd)   weight  OVR+ lost
+           Reactions     -1.28     2.97       3.80
+                 PAS     -0.85     1.34       1.14
+           Composure     -0.93     1.11       1.03
+                 DRI     -0.82     1.23       1.01
+             Jumping     -0.72     0.93       0.67
+       Short Passing     -0.71     0.85       0.60
+                 PHY     -0.73     0.62       0.45
+                 SHO     -0.61     0.70       0.43
+    Heading Accuracy     -0.48     0.84       0.40
+               Curve     -0.57     0.35       0.20
+{"stats": ["Reactions", "PAS", "Composure"]}
