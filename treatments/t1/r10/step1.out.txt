@@ -1,0 +1,23 @@
+Loaded 1000 players with 42 free columns.
+Seed labels: 20
+  labelled 25 (fit resid sd: OVR 0.79, Age 1.03)
+  labelled 30 (fit resid sd: OVR 0.98, Age 1.61)
+  labelled 35 (fit resid sd: OVR 1.04, Age 1.78)
+  labelled 40 (fit resid sd: OVR 1.08, Age 1.93)
+  labelled 45 (fit resid sd: OVR 1.07, Age 2.02)
+  labelled 50 (fit resid sd: OVR 1.06, Age 2.06)
+Oracle spent: 50 labels
+
+Unusually good young players (best first):
+rank   row    OVR   Age  front   score
+   1   294   82.0  22.0      0    1.61
+   2   432   74.0  19.0      0    1.50
+   3   231   85.0  24.0      0    1.45
+   4   724   85.0  24.0      0    1.45
+   5   588   77.0  21.0      0    1.33
+   6    96   88.0  26.0      0    1.28
+   7   417   89.0  32.0      0   -0.03
+   8   753   80.0  22.0      1    1.41
+   9   698   74.0  20.0      1    1.26
+  10   743   74.0  20.0      1    1.26
+{"picks": [294, 432, 231, 724, 588, 96, 417, 753, 698, 743]}
