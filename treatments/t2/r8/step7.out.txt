@@ -1,0 +1,14 @@
+Labelled 50 of 1000 players.
+Best trade-offs found: no other labelled player is both at least as good and at least as young (and better in one).
+
+ row  age  OVR
+ 515   17   63
+ 698   20   74
+ 753   22   80
+ 231   24   85
+  96   26   88
+ 417   32   89
+
+Reading down the list, each step accepts an older player for a higher rating.
+Only labelled players are compared, so an unlabelled player could still beat these.
+{"front": [515, 698, 753, 231, 96, 417]}
