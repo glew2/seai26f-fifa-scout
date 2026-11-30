@@ -1,0 +1,10 @@
+Labelled 50 outfield players (skill moves 1, mainly goalkeepers, left out).
+skill moves  players in file  labelled  mean OVR
+          2              470        17      63.6
+          3              341        16      69.2
+          4               62        16      71.9
+          5                1         1      86.0
+Correlation between skill moves and OVR: 0.55 (one-sided permutation p = 0.0001)
+Yes: players with more skill moves tend to be rated higher.
+This is an association only; it does not show that learning tricks raises a rating.
+{"verdict": "yes"}

@@ -1,3 +1,4 @@
 treatment,run,step,ask,new_loc,total_loc,runs_ok,json_ok,out_lines,imports_earlier,labels_used,budget_hit,in_tokens,out_tokens,cost_usd,llm_secs,run_secs,model,round_order,who,finished_at
 t4,6,1,1,64,64,1,1,15,0,50,0,1704,1811,0.0249,13.0,5.6,claude-sonnet-5-5,4,Arav Khullar,2026-11-29T20:19:06
 t4,6,2,3,43,107,1,1,31,1,50,0,3085,1791,0.0302,14.1,5.2,claude-sonnet-5-5,4,Arav Khullar,2026-11-29T20:19:26
+t4,6,3,6,35,142,1,1,10,1,50,0,4012,1663,0.0327,13.6,2.3,claude-sonnet-5-5,4,Arav Khullar,2026-11-29T20:19:42
