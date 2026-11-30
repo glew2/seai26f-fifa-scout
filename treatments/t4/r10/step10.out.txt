@@ -1,0 +1,9 @@
+Labelled 50 players: 25 at random, 26 by the method.
+Distance to ideal (good AND young); lower is better.
+  method top-10 picks mean:            0.352
+  10 random players mean:              0.499  (p = 0.0002)
+  best 10 of 25 random labels mean:     0.371
+  all method labels vs all random labels: 0.489 vs 0.499 (Mann-Whitney one-sided p = 0.5113)
+  method picks mean OVR+ 71.8, Age- 24.5; random mean OVR+ 68.6, Age- 27.0
+No clear evidence our method beats random picking.
+{"verdict": "no", "picks": [294, 838, 178, 965, 16, 251, 126, 205, 239, 999]}
