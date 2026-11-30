@@ -1,0 +1,19 @@
+Labels bought: 50 of 1000 players.
+Best trade-offs found, youngest first. Each step older buys a higher rating.
+  row  age  OVR  compared with the line above
+  890   17   55  youngest on the list
+  471   18   57  +2 OVR for +1 years (2.0 per year)
+  795   19   74  +17 OVR for +1 years (17.0 per year)
+  926   22   81  +7 OVR for +3 years (2.3 per year)
+  724   24   85  +4 OVR for +2 years (2.0 per year)
+   96   26   88  +3 OVR for +2 years (1.5 per year)
+  417   32   89  +1 OVR for +6 years (0.2 per year)
+
+How to read it: pick the line whose balance of age and rating suits you. Among the labelled players, nobody is both younger and better than anyone listed.
+All ages and ratings above are verified. The list comes from only the labelled players, so unlabelled players in the file may still beat some of these.
+
+Worth checking next if more labels become available (ESTIMATES, not on the list):
+  row 913: age about 22, OVR about 59
+  row 871: age about 21, OVR about 57
+  row 596: age about 20, OVR about 54
+{"front": [890, 471, 795, 926, 724, 96, 417]}
