@@ -1,0 +1,25 @@
+Pool: 1000 players, 42 free columns. Suspect reports: 100.
+  outfield model: 209 clean pool rows, pool 99.5th pct score 5.51
+  GK model: 711 clean pool rows, pool 99.5th pct score 11.29
+Flag line (max scaled residual): 11.10
+
+ row   score     type               column   value expected  notes
+  1*  841.43       GK                  PAS   670.0     67.7  PAS = 670 (valid 0-99)
+ 27*  356.63       GK                  PAC    69.0    364.1  Sprint Speed = 690 (valid 0-99)
+  4*  241.09       GK       Sliding Tackle   760.0     74.1  Sliding Tackle = 760 (valid 0-99)
+ 94*  214.52       GK                  PHY   -76.0     75.6  PHY = -76 (valid 0-99)
+  7*  118.00       GK            Composure   580.0     53.7  Composure = 580 (valid 0-99)
+ 74*   68.20       GK              Balance   -82.0     75.8  Balance = -82 (valid 0-99)
+ 73*   61.10       GK                  PAC    52.0     60.1  Heading Accuracy = -11 (valid 0-99)
+ 49*   60.24       GK                  DRI     5.0     59.3  DRI = 5 far outside pool range 32-91
+ 83*   22.34       GK                  PHY    64.0     79.8  residual -22.3
+ 76*   18.05       GK                  PHY    64.0     76.8  residual -18.1
+ 86    16.01       GK                  PHY    65.0     53.7  residual +16.0
+ 61    15.39       GK            Finishing    47.0      6.8  residual +15.4
+ 81    15.10       GK                  DEF    40.0     28.4  residual +15.1
+ 11    12.42       GK                  PAC    72.0     61.7  residual +12.4
+ 36     9.02       GK             Crossing     4.0     46.2  residual -9.0
+
+10 report(s) look like data entry errors (* above).
+Most suspicious: row 1 - PAS is 670, but the rest of the row suggests about 68.
+{"suspects": [1, 27, 4, 94, 7, 74, 73, 49, 83, 76]}
