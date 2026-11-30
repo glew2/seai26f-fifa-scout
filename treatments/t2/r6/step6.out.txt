@@ -1,0 +1,16 @@
+Labelled 50 players.
+Rule of thumb: take a closer look if ALL of these hold:
+  Acceleration >= 70
+  Dribbling >= 71
+  Shot Power >= 59
+
+Across 1000 players the rule selects 117. 53 of them are stars (45%, against 10% of all players).
+It catches 53 of 100 stars (53%).
+Most star statuses above are model estimates, not true labels.
+
+True labels of the players bought:
+group          players  average OVR  average age  stars
+rule matches         8         76.2         29.1      4
+all labelled        50         67.1         26.0     10
+The same labels helped build the rule, so this check is optimistic. Use it to shortlist players, not to judge them.
+{"rule": [["Acceleration", ">=", 70], ["Dribbling", ">=", 71], ["Shot Power", ">=", 59]]}
