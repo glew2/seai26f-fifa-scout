@@ -1,0 +1,35 @@
+Why are the low-rated players low-rated?
+Bought 50 of 1000 ratings; the rest are estimated (typical error 0.5 points).
+Low-rated = bottom 25% of outfield players: 218 players, mean rating 58.2 against 69.6 for the others.
+
+Biggest shortfalls of low-rated outfield players:
+stat                 low-rated  others  points  gap (sd)
+Reactions                 53.4    66.4    13.0      1.49
+Composure                 50.5    64.1    13.6      1.37
+Short Passing             55.2    66.9    11.7      1.27
+Ball Control              55.6    67.2    11.6      1.23
+Stamina                   58.7    71.1    12.4      1.14
+Jumping                   58.0    71.1    13.1      1.11
+Long Passing              49.3    60.7    11.4      1.01
+Shot Power                50.1    62.7    12.6      0.97
+Heading Accuracy          49.7    60.4    10.7      0.92
+Long Shots                41.9    54.8    12.9      0.84
+
+Check using verified ratings only (46 outfield players):
+  Reactions: +13.9 points behind (1.53 sd)
+  Composure: +13.8 points behind (1.41 sd)
+  Short Passing: +14.2 points behind (1.56 sd)
+
+Goalkeepers, judged separately (126 players, less certain):
+stat                 low-rated  others  points  gap (sd)
+Reactions                 43.6    62.1    18.5      1.74
+GK Positioning            53.8    66.9    13.1      1.65
+GK Reflexes               56.5    68.8    12.3      1.63
+
+Answer: low-rated outfield players trail most in Reactions, Composure, Short Passing.
+How often each stays in the top three when players are resampled:
+  Reactions: 100%
+  Composure: 100%
+  Short Passing: 82%
+These are associations, not proof that training one stat raises a rating.
+{"stats": ["Reactions", "Composure", "Short Passing"]}
