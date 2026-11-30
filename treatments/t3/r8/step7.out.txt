@@ -1,0 +1,53 @@
+Checked 50 of 1000 players.
+BEST TRADE-OFFS: among checked players, nobody is both as young and as good as these
+(and better on one of the two).
+
+ row  age  OVR  compared with the line above
+ 828   18   60  youngest option
+ 203   21   66  3 year(s) older, +6 OVR
+ 926   22   81  1 year(s) older, +15 OVR
+ 724   24   85  2 year(s) older, +4 OVR
+  96   26   88  2 year(s) older, +3 OVR
+
+How to use it: pick the oldest age you will accept, then take the last line within it.
+
+Unchecked players who might improve the list (model guesses, not verified):
+  row 154: roughly 26% chance
+  row 842: roughly 25% chance
+  row 840: roughly 25% chance
+  row 169: roughly 24% chance
+  row 388: roughly 24% chance
+
+This list covers only the checked players. Better trade-offs may exist among the rest.
+OVR is today's rating; it says nothing certain about future growth.
+{"front": [828, 203, 926, 724, 96]}
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
