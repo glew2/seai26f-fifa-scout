@@ -1,0 +1,18 @@
+Labels bought: 50 (22 random, 28 targeted).
+Goal: young players (age <= 23) rated well above similar-aged players.
+
+10 picks by        above peers  mean OVR  mean age
+our method               +10.8      72.7      21.0
+random, blind             +0.8      63.0      21.2
+random, checked           +6.1      68.8      21.7
+Our picks score higher than 'random, blind' in 100.0% of simulated draws.
+Our picks score higher than 'random, checked' in 93.1% of simulated draws.
+
+Labels that found a young player more than +2.0 above peers:
+  random    2 of 22
+  targeted  14 of 28
+
+Our picks (verified 10 of 10): 753, 698, 743, 838, 314, 141, 84, 738, 668, 645
+Answer: no, this test does not show that the method clearly beats random picking.
+Limits: this is one run of the method. Random picking is simulated by resampling only 22 random players, so it cannot include rare stars missing from that sample. That may flatter our method.
+{"verdict": "no", "picks": [753, 698, 743, 838, 314, 141, 84, 738, 668, 645]}
