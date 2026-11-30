@@ -1,0 +1,18 @@
+Players: 1000. Labels bought: 50 of 50.
+Typical player (random sample of 20): OVR 67.0, age 24.6
+
+Best young players found (all ratings and ages verified):
+rank   row  age  OVR  vs.typical-for-age  d2h
+   1   432   19   74               +12.6  0.153
+   2   698   20   74               +11.6  0.174
+   3   743   20   74               +11.6  0.174
+   4   588   21   77               +13.6  0.178
+   5   753   22   80               +15.6  0.214
+   6   386   22   75               +10.6  0.232
+   7   141   22   73                +8.6  0.255
+   8   826   23   76               +10.6  0.274
+   9    84   21   70                +6.6  0.290
+  10   536   24   75                +8.6  0.333
+
+Note: only the labelled players were verified; others may be as good.
+{"picks": [432, 698, 743, 588, 753, 386, 141, 826, 84, 536]}
