@@ -1,0 +1,10 @@
+Labelled 50 players; modelled 'future star' = top 10% of pool (100 players) by predicted OVR-high, Age-low score.
+Rule of thumb (all must hold):
+  DRI >= 75
+  Acceleration >= 70
+  Penalties >= 46
+On the pool: rule flags 68 players, 58 of them stars (precision 0.85, recall 0.58, F1 0.69).
+On the 50 labelled players: rule flags 4, 3 of the 5 true top players.
+  flagged: n= 4 mean OVR 77.2, mean Age 23.0
+   others: n=46 mean OVR 65.9, mean Age 26.3
+{"rule": [["DRI", ">=", 75], ["Acceleration", ">=", 70], ["Penalties", ">=", 46]]}
