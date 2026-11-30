@@ -1,0 +1,32 @@
+A rule of thumb for spotting a future star (young and highly rated)
+Labels bought: 50 of 1000 players.
+
+Flag a player when ALL of these hold:
+  1. Sliding Tackle >= 68
+  2. Long Shots <= 54
+  3. PAC >= 60
+(A report missing one of these stats does not pass.)
+
+In the file, 60 of 1000 players pass the rule.
+Estimated stars among them: 46 (77%), against 10% of all players.
+The rule catches about 46% of the estimated stars.
+(These figures rest mostly on estimated OVR and age, so they are optimistic.)
+
+Check on random matching players not used to build the rule:
+   row  OVR  age  star?
+   301   69   25  yes
+   861   75   32  no
+   868   79   27  no
+   142   72   29  no
+   629   72   25  yes
+     5   70   31  no
+   197   74   24  yes
+   658   71   26  no
+   713   74   28  no
+   337   71   26  no
+Rule matches: mean OVR 72.7, mean age 27.3, stars 3 of 10.
+Spread-out sample for comparison: mean OVR 66.2, mean age 25.5, stars 5 of 28.
+This is a small check, so treat the rate as rough.
+
+Use the rule to decide whom to watch, not as proof a player will become a star.
+{"rule": [["Sliding Tackle", ">=", 68], ["Long Shots", "<=", 54], ["PAC", ">=", 60]]}
