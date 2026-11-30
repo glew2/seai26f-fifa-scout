@@ -1,0 +1,11 @@
+Labelled 50 players, picked at random within each skill-move level.
+1-star players (mostly goalkeepers) are left out.
+skill moves  in file  sampled  mean OVR  mean age
+          2      470       17      63.6      26.4
+          3      341       16      69.2      27.9
+          4       62       16      71.9      26.4
+          5        1        1      86.0      27.0
+Each extra skill-move star goes with +4.6 rating points (correlation 0.55, chance of a link this strong by luck 0.0001).
+Yes: on average, players with more skill moves are rated higher.
+This is an average pattern, not proof that learning tricks raises a rating.
+{"verdict": "yes"}
