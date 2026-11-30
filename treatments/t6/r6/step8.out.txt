@@ -1,0 +1,18 @@
+Which stat should each youngster work on? (50 labels spent)
+Typical error of the rating model: 1.7 OVR points.
+
+  row  OVR  work on               now  predicted rise  runner-up
+    8   59  Ball Control           59             3.0  Reactions
+  263   60  Ball Control           58             2.1  Stamina
+  311   75  Ball Control           75             2.9  Sprint Speed
+  398   59  Ball Control           60             2.6  Reactions
+  433   63  Ball Control           68             3.2  Reactions
+  443   54  Ball Control           33             2.0  Stamina
+  466   68  Ball Control           72             3.3  Sprint Speed
+  477   65  Ball Control           64             3.5  Reactions
+  501   55  Ball Control           44             1.8  Stamina
+  899   58  Ball Control           63             3.2  Reactions
+
+Rise = predicted OVR gain from up to 10 more points in that one stat.
+These come from patterns across similar players, not proof that training causes it.
+{"advice": {"8": "Ball Control", "263": "Ball Control", "311": "Ball Control", "398": "Ball Control", "433": "Ball Control", "443": "Ball Control", "466": "Ball Control", "477": "Ball Control", "501": "Ball Control", "899": "Ball Control"}}
