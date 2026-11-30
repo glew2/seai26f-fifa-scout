@@ -1,0 +1,16 @@
+Labelled 50 players: the youngsters and players with similar stats.
+Estimated OVR gain from raising one stat by up to 10 points (maximum 99):
+ row  OVR  work on               now  est. gain
+   8   59  Ball Control           59        3.5
+ 263   60  Ball Control           58        2.3
+ 311   75  Ball Control           75        3.1
+ 398   59  Ball Control           60        3.2
+ 433   63  Ball Control           68        3.3
+ 443   54  Ball Control           33        1.8
+ 466   68  Ball Control           72        3.8
+ 477   65  Ball Control           64        3.7
+ 501   55  Ball Control           44        2.0
+ 899   58  Ball Control           63        3.2
+These are model estimates from similar players, not proof that training a stat raises the rating.
+Equal point gains may not be equally easy to achieve in every stat.
+{"advice": {"8": "Ball Control", "263": "Ball Control", "311": "Ball Control", "398": "Ball Control", "433": "Ball Control", "443": "Ball Control", "466": "Ball Control", "477": "Ball Control", "501": "Ball Control", "899": "Ball Control"}}
