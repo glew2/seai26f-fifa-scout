@@ -1,0 +1,18 @@
+Labelled 50 players in the youngsters' positions.
+Model's typical miss (leave-one-out): 0.8 OVR points.
+Gain = estimated OVR points from adding 10 to that one stat.
+ row position     work on             now  gain  sure  next best (gain)
+   8 winger       Dribbling            68  +1.6  100%  Ball Control (+1.4)
+ 263 full_back    Sliding Tackle       54  +1.4  100%  Interceptions (+1.2)
+ 311 striker      Finishing            79  +1.8  100%  Positioning (+1.3)
+ 398 playmaker    Short Passing        61  +1.6  100%  Ball Control (+1.5)
+ 433 winger       Dribbling            69  +1.6  100%  Ball Control (+1.4)
+ 443 centre_back  Standing Tackle      63  +1.7  100%  Def Awareness (+1.4)
+ 466 playmaker    Short Passing        69  +1.6  100%  Ball Control (+1.5)
+ 477 winger       Dribbling            65  +1.6  100%  Ball Control (+1.4)
+ 501 centre_back  Standing Tackle      55  +1.7  100%  Def Awareness (+1.4)
+ 899 winger       Dribbling            64  +1.6  100%  Ball Control (+1.4)
+
+'sure' is the share of resamples that pick the same stat; it does not cover errors in the starting position weights.
+A low share or a close next best means either stat is a reasonable choice. These are estimates, not proof of what training will do, and they ignore how hard each stat is to improve.
+{"advice": {"8": "Dribbling", "263": "Sliding Tackle", "311": "Finishing", "398": "Short Passing", "433": "Dribbling", "443": "Standing Tackle", "466": "Short Passing", "477": "Dribbling", "501": "Standing Tackle", "899": "Dribbling"}}
