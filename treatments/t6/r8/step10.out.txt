@@ -1,0 +1,11 @@
+Labels bought: 48 of 50 (25 for our method, 25 for random picking)
+
+Average of each side's 10 best players (d2h: 0 = ideal young star)
+                   d2h    OVR    age
+our method       0.343   76.6   24.0
+random picking   0.503   69.4   24.8
+
+Is the difference more than noise? yes
+Answer: yes, our method found better young players than random picking.
+Caution: this is one trial, and our method ran on half its usual budget.
+{"verdict": "yes", "picks": [98, 14, 6, 21, 109, 15, 96, 1, 16, 748]}
