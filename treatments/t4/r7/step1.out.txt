@@ -1,0 +1,14 @@
+Labelled 50 players. 'Young' means age <= 23;
+'above typical' is OVR minus the usual OVR at that age (estimated from a small random sample).
+  row  age  OVR  above typical
+  294   22   82          +17.1
+  753   22   80          +15.1
+  743   20   74          +11.0
+  698   20   74          +11.0
+  838   20   73          +10.0
+  314   23   75           +9.3
+  971   18   70           +7.0
+  668   18   68           +5.0
+  938   23   68           +2.3
+  937   20   64           +1.0
+{"picks": [294, 753, 743, 698, 838, 314, 971, 668, 938, 937]}
