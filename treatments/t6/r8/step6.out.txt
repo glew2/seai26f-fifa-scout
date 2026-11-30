@@ -1,0 +1,18 @@
+Labels bought: 50 of 50 (all via step 1, none extra)
+
+Rule of thumb: look for a future star when ALL of these hold:
+  Short Passing >= 72
+  Reactions >= 67
+  Sprint Speed >= 67
+
+Against the model's guesses for all 1000 players:
+  the rule flags 98 players; 70 of them are in the model's top 100
+  precision 71%, stars found 70%
+
+Real labels (players bought in step 1):
+  match the rule  11 players, average OVR 80.7, age 25.9
+  do not match    39 players, average OVR 67.1, age 25.7
+
+Caution: this is a screening aid, fitted to model guesses from a small,
+non-random set of labels. It is not an independent test of the rule.
+{"rule": [["Short Passing", ">=", 72], ["Reactions", ">=", 67], ["Sprint Speed", ">=", 67]]}
