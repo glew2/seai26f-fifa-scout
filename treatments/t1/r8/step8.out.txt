@@ -1,0 +1,22 @@
+Which one stat should each youngster work on to raise his rating most?
+Bought 49 ratings (the youngsters plus typical players); model error about 0.5 points (leave-one-out).
+Each stat was raised by 5 points (capped at 99); summary columns follow their detailed stats.
+Summary columns rebuilt from detailed stats: PAC R2 1.00, SHO R2 1.00, PAS R2 1.00, DRI R2 1.00, DEF R2 1.00, PHY R2 1.00
+
+  row  OVR type     work on               gain next best             gain  stable
+    8   59 outfield Dribbling             +0.8 Ball Control          +0.7     99%
+  263   60 outfield Sliding Tackle        +0.7 Interceptions         +0.6     95%
+  311   75 outfield Finishing             +0.9 Positioning           +0.7     99%
+  398   59 outfield Ball Control          +0.7 Short Passing         +0.7     40%
+  433   63 outfield Dribbling             +0.8 Ball Control          +0.7     99%
+  443   54 outfield Standing Tackle       +0.8 Def Awareness         +0.7     99%
+  466   68 outfield Ball Control          +0.8 Short Passing         +0.7     52%
+  477   65 outfield Dribbling             +0.8 Ball Control          +0.7     99%
+  501   55 outfield Standing Tackle       +0.8 Def Awareness         +0.7     99%
+  899   58 outfield Dribbling             +0.8 Ball Control          +0.7     99%
+
+'gain' is the estimated rating rise from that stat alone; 'stable' is
+how often it stays the best choice when the model is refitted on
+resampled labels. Gains are model estimates of an association, not a
+promise; stats already near 99 have little room left to grow.
+{"advice": {"8": "Dribbling", "263": "Sliding Tackle", "311": "Finishing", "398": "Ball Control", "433": "Dribbling", "443": "Standing Tackle", "466": "Ball Control", "477": "Dribbling", "501": "Standing Tackle", "899": "Dribbling"}}
