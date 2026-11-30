@@ -1,0 +1,210 @@
+Which new scouting reports are worth a closer look? (high OVR, young)
+Labels bought: 50 of 1000 pool players.
+Typical miss, leave-one-out: 0.4 OVR points, 2.9 years of age (a bit optimistic).
+Rule: flag a report ranking in the best 10% of everyone seen so far.
+
+ row  type      est.OVR  est.age  score(0=best)  decision
+   0  outfield     60.5     22.3          0.571  pass
+   1  outfield     70.9     26.8          0.487  pass
+   2  outfield     59.5     23.5          0.617  pass
+   3  outfield     53.6     22.4          0.684  pass
+   4  outfield     62.8     22.9          0.521  pass
+   5  outfield     61.8     24.3          0.584  pass
+   6  outfield     65.7     23.3          0.444  pass
+   7  outfield     64.7     25.1          0.533  pass
+   8  outfield     48.8     23.2          0.725  pass
+   9  outfield     67.9     26.3          0.508  pass
+  10  keeper       60.8     25.2          0.637  pass
+  11  outfield     63.6     29.5          0.730  pass
+  12  outfield     56.9     21.2          0.632  pass
+  13  outfield     66.6     26.0          0.525  pass
+  14  keeper       64.1     25.2          0.553  pass
+  15  outfield     75.4     25.4          0.372  LOOK CLOSER
+  16  outfield     67.6     22.0          0.349  LOOK CLOSER
+  17  outfield     66.5     24.7          0.470  pass
+  18  outfield     69.8     29.2          0.609  pass
+  19  outfield     69.2     25.8          0.460  pass
+  20  outfield     67.2     24.2          0.432  LOOK CLOSER
+  21  outfield     69.3     24.9          0.413  LOOK CLOSER
+  22  outfield     67.5     25.4          0.472  pass
+  23  outfield     61.5     26.9          0.684  pass
+  24  outfield     67.6     26.2          0.511  pass
+  25  outfield     64.7     28.6          0.676  pass
+  26  outfield     67.6     26.0          0.501  pass
+  27  outfield     59.8     22.9          0.598  pass
+  28  keeper       68.4     26.9          0.530  pass
+  29  keeper       65.2     24.0          0.479  pass
+  30  outfield     70.9     25.1          0.391  LOOK CLOSER
+  31  keeper       61.2     22.8          0.563  pass
+  32  outfield     69.8     28.1          0.563  pass
+  33  keeper       70.7     26.4          0.467  pass
+  34  outfield     55.7     21.1          0.649  pass
+  35  outfield     64.4     24.5          0.519  pass
+  36  outfield     70.9     27.4          0.516  pass
+  37  outfield     65.4     27.1          0.600  pass
+  38  outfield     70.9     30.5          0.641  pass
+  39  outfield     58.7     26.0          0.704  pass
+  40  keeper       73.5     25.1          0.363  LOOK CLOSER
+  41  outfield     60.7     21.7          0.559  pass
+  42  keeper       55.0     23.7          0.692  pass
+  43  keeper       50.8     20.7          0.689  pass
+  44  outfield     80.3     31.3          0.630  pass
+  45  outfield     70.8     27.3          0.513  pass
+  46  outfield     81.7     28.8          0.546  pass
+  47  keeper       74.4     28.9          0.562  pass
+  48  outfield     77.3     35.1          0.688  pass
+  49  outfield     73.5     28.0          0.524  pass
+  50  outfield     64.5     24.7          0.526  pass
+  51  outfield     70.5     26.3          0.465  pass
+  52  outfield     68.5     30.3          0.662  pass
+  53  outfield     53.6     22.3          0.684  pass
+  54  outfield     71.8     27.8          0.525  pass
+  55  outfield     57.1     19.2          0.618  pass
+  56  outfield     75.5     27.7          0.501  pass
+  57  outfield     68.1     26.6          0.522  pass
+  58  outfield     68.0     23.4          0.378  LOOK CLOSER
+  59  outfield     60.8     28.3          0.748  pass
+  60  keeper       81.8     30.1          0.597  pass
+  61  outfield     72.3     33.3          0.685  pass
+  62  outfield     64.2     26.8          0.614  pass
+  63  outfield     62.0     24.2          0.577  pass
+  64  outfield     75.4     28.0          0.518  pass
+  65  outfield     72.5     28.5          0.555  pass
+  66  outfield     66.0     24.6          0.479  pass
+  67  outfield     67.6     28.3          0.606  pass
+  68  keeper       78.1     26.0          0.396  LOOK CLOSER
+  69  outfield     63.9     24.9          0.546  pass
+  70  outfield     67.5     29.3          0.647  pass
+  71  outfield     62.4     24.4          0.572  pass
+  72  outfield     67.9     28.2          0.598  pass
+  73  outfield     60.5     22.0          0.568  pass
+  74  outfield     46.0     22.9          0.728  pass
+  75  outfield     72.8     25.9          0.415  LOOK CLOSER
+  76  outfield     80.1     28.3          0.521  pass
+  77  outfield     72.0     26.2          0.441  LOOK CLOSER
+  78  keeper       67.1     25.8          0.503  pass
+  79  outfield     70.9     26.3          0.459  pass
+  80  outfield     67.3     23.0          0.383  LOOK CLOSER
+  81  outfield     67.8     27.4          0.564  pass
+  82  outfield     67.8     33.1          0.730  pass
+  83  outfield     74.8     30.2          0.607  pass
+  84  outfield     59.8     27.3          0.731  pass
+  85  outfield     74.8     25.6          0.384  LOOK CLOSER
+  86  outfield     71.6     31.5          0.660  pass
+  87  outfield     74.1     31.3          0.641  pass
+  88  outfield     63.8     21.4          0.464  pass
+  89  outfield     76.6     28.6          0.544  pass
+  90  outfield     72.4     30.3          0.622  pass
+  91  outfield     68.0     29.4          0.642  pass
+  92  outfield     66.2     28.9          0.654  pass
+  93  outfield     64.1     25.0          0.544  pass
+  94  outfield     65.0     25.4          0.539  pass
+  95  outfield     59.0     24.1          0.644  pass
+  96  outfield     66.9     23.0          0.397  LOOK CLOSER
+  97  outfield     66.3     23.9          0.442  LOOK CLOSER
+  98  outfield     62.3     23.6          0.551  pass
+  99  outfield     71.8     28.6          0.566  pass
+ 100  outfield     57.3     22.3          0.637  pass
+ 101  keeper       59.1     24.3          0.644  pass
+ 102  outfield     63.3     26.8          0.635  pass
+ 103  outfield     47.3     21.1          0.705  pass
+ 104  outfield     63.5     25.9          0.597  pass
+ 105  outfield     67.3     25.5          0.483  pass
+ 106  outfield     56.8     19.8          0.625  pass
+ 107  outfield     54.8     20.3          0.655  pass
+ 108  outfield     72.3     24.5          0.342  LOOK CLOSER
+ 109  keeper       78.7     27.4          0.480  pass
+ 110  outfield     67.8     29.4          0.645  pass
+ 111  outfield     54.2     23.2          0.692  pass
+ 112  outfield     76.2     26.2          0.417  LOOK CLOSER
+ 113  outfield     67.4     24.9          0.453  pass
+ 114  outfield     70.6     26.4          0.467  pass
+ 115  outfield     73.3     25.4          0.385  LOOK CLOSER
+ 116  outfield     55.9     20.6          0.643  pass
+ 117  outfield     71.4     24.5          0.353  LOOK CLOSER
+ 118  outfield     50.3     22.2          0.704  pass
+ 119  outfield     70.4     28.3          0.566  pass
+ 120  outfield     69.8     23.5          0.339  LOOK CLOSER
+ 121  outfield     78.7     31.5          0.636  pass
+ 122  outfield     65.0     19.9          0.414  LOOK CLOSER
+ 123  outfield     67.6     25.5          0.475  pass
+ 124  outfield     58.0     22.0          0.622  pass
+ 125  outfield     65.6     24.3          0.478  pass
+ 126  outfield     68.6     26.7          0.516  pass
+ 127  keeper       80.6     25.7          0.377  LOOK CLOSER
+ 128  outfield     64.9     24.4          0.502  pass
+ 129  outfield     63.4     23.5          0.519  pass
+ 130  outfield     60.9     25.2          0.635  pass
+ 131  outfield     70.4     27.0          0.502  pass
+ 132  outfield     59.6     22.3          0.593  pass
+ 133  outfield     71.5     27.7          0.527  pass
+ 134  outfield     71.6     28.6          0.564  pass
+ 135  keeper       80.7     29.0          0.555  pass
+ 136  outfield     73.3     32.6          0.669  pass
+ 137  outfield     71.5     31.4          0.657  pass
+ 138  outfield     55.9     20.7          0.642  pass
+ 139  outfield     76.5     34.2          0.681  pass
+ 140  outfield     71.8     26.3          0.447  pass
+ 141  outfield     66.9     23.6          0.415  LOOK CLOSER
+ 142  outfield     71.3     27.0          0.493  pass
+ 143  outfield     53.6     23.5          0.701  pass
+ 144  outfield     58.0     22.3          0.624  pass
+ 145  outfield     77.4     32.4          0.656  pass
+ 146  outfield     60.0     19.5          0.561  pass
+ 147  outfield     61.5     24.7          0.605  pass
+ 148  outfield     60.6     25.4          0.648  pass
+ 149  outfield     61.8     27.1          0.683  pass
+ 150  outfield     57.0     20.0          0.623  pass
+ 151  outfield     79.5     28.0          0.510  pass
+ 152  outfield     56.6     22.9          0.658  pass
+ 153  outfield     72.5     28.7          0.564  pass
+ 154  outfield     75.1     28.2          0.525  pass
+ 155  outfield     78.9     34.4          0.681  pass
+ 156  outfield     73.0     28.3          0.541  pass
+ 157  outfield     78.1     26.4          0.423  LOOK CLOSER
+ 158  outfield     57.2     20.7          0.624  pass
+ 159  outfield     64.4     25.7          0.565  pass
+ 160  outfield     62.7     22.5          0.515  pass
+ 161  outfield     61.9     24.0          0.571  pass
+ 162  outfield     78.2     34.9          0.685  pass
+ 163  outfield     61.4     24.1          0.586  pass
+ 164  outfield     52.9     24.2          0.722  pass
+ 165  outfield     61.8     23.0          0.552  pass
+ 166  outfield     76.0     26.6          0.440  LOOK CLOSER
+ 167  outfield     68.3     28.2          0.592  pass
+ 168  outfield     58.3     22.1          0.618  pass
+ 169  outfield     64.4     22.7          0.469  pass
+ 170  outfield     63.1     21.0          0.485  pass
+ 171  outfield     72.0     25.6          0.409  LOOK CLOSER
+ 172  outfield     61.8     22.6          0.543  pass
+ 173  outfield     74.8     29.9          0.599  pass
+ 174  outfield     67.1     25.0          0.468  pass
+ 175  outfield     69.9     25.7          0.441  LOOK CLOSER
+ 176  outfield     58.8     22.1          0.607  pass
+ 177  outfield     62.2     23.9          0.563  pass
+ 178  outfield     61.5     20.3          0.525  pass
+ 179  keeper       52.6     22.9          0.700  pass
+ 180  outfield     65.8     24.2          0.468  pass
+ 181  keeper       70.7     27.3          0.511  pass
+ 182  keeper       70.2     27.3          0.520  pass
+ 183  outfield     62.4     20.4          0.500  pass
+ 184  keeper       67.3     26.1          0.511  pass
+ 185  outfield     67.8     25.9          0.489  pass
+ 186  outfield     69.5     24.0          0.364  LOOK CLOSER
+ 187  keeper       53.3     22.6          0.689  pass
+ 188  outfield     57.2     22.4          0.640  pass
+ 189  outfield     55.7     23.1          0.673  pass
+ 190  outfield     76.8     29.9          0.592  pass
+ 191  outfield     68.1     27.2          0.550  pass
+ 192  outfield     64.0     21.9          0.465  pass
+ 193  outfield     64.5     25.6          0.558  pass
+ 194  keeper       65.1     25.3          0.528  pass
+ 195  outfield     68.8     27.6          0.553  pass
+ 196  keeper       59.1     24.7          0.658  pass
+ 197  keeper       71.1     26.4          0.460  pass
+ 198  outfield     63.3     24.3          0.543  pass
+ 199  outfield     61.4     22.9          0.560  pass
+
+Flagged 27 of 200 reports.
+These rest on estimated OVR and age; the new players' true values are unknown.
+{"flagged": [15, 16, 20, 21, 30, 40, 58, 68, 75, 77, 80, 85, 96, 97, 108, 112, 115, 117, 120, 122, 127, 141, 157, 166, 171, 175, 186]}
