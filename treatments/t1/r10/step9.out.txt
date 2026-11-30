@@ -1,0 +1,55 @@
+Loaded 1000 pool players and 100 suspect reports (42 free columns).
+  fit pass 1: trained on 1000 pool rows; 99 pool rows look odd
+  fit pass 2: trained on 901 pool rows; 126 pool rows look odd
+  fit pass 3: trained on 874 pool rows; 130 pool rows look odd
+
+Most unusual reports:
+ row    score  reason
+   4    761.0  Sliding Tackle=760 outside possible range 0-99
+              Sliding Tackle=760 but stats imply ~74 (z=221.0)
+              DEF=77 but stats imply ~192 (z=158.3)
+   1    693.0  PAS=670 but stats imply ~69 (z=693.0)
+              PAS=670 outside possible range 0-99
+              DRI=76 but stats imply ~286 (z=166.5)
+  27    691.0  Sprint Speed=690 outside possible range 0-99
+              PAC=69 but stats imply ~365 (z=360.2)
+              Sprint Speed=690 but stats imply ~68 (z=320.9)
+   7    581.0  Composure=580 outside possible range 0-99
+              Composure=580 but stats imply ~53 (z=111.1)
+              Composure=580 far outside pool range 15-87
+  94    212.3  PHY=-76 but stats imply ~75 (z=212.3)
+              PHY=-76 outside possible range 0-99
+              Strength=74 but stats imply ~-84 (z=76.1)
+  74    182.0  Balance=-82 outside possible range 0-99
+              Balance=-82 far outside pool range 20-93
+              Balance=-82 but stats imply ~75 (z=23.9)
+  73    111.0  Heading Accuracy=-11 outside possible range 0-99
+              PAC=52 but stats imply ~60 (z=9.9)
+              GK Diving=52 but stats imply ~56 (z=7.7)
+  49     50.0  DRI=5 far outside pool range 32-91
+              DRI=5 but stats imply ~60 (z=43.3)
+              PAS=49 but stats imply ~32 (z=20.1)
+  11     19.2  PAC=72 but stats imply ~56 (z=19.2)
+              DEF=27 but stats imply ~36 (z=12.1)
+              Sprint Speed=22 but stats imply ~45 (z=11.8)
+  76     18.3  DEF=21 but stats imply ~34 (z=18.3)
+              PHY=64 but stats imply ~74 (z=14.1)
+              PAC=62 but stats imply ~52 (z=12.2)
+  83     17.0  GK Kicking=55 but stats imply ~63 (z=17.0)
+              PHY=64 but stats imply ~74 (z=14.4)
+              GK Reflexes=71 but stats imply ~65 (z=12.8)
+  81     16.7  DEF=40 but stats imply ~28 (z=16.7)
+              PAC=58 but stats imply ~68 (z=12.5)
+              GK Kicking=52 but stats imply ~57 (z=9.8)
+  86     12.7  PHY=65 but stats imply ~56 (z=12.7)
+              GK Kicking=68 but stats imply ~63 (z=10.1)
+              Strength=42 but stats imply ~57 (z=7.4)
+  61     12.7  Finishing=47 but stats imply ~8 (z=12.7)
+              PAC=60 but stats imply ~52 (z=9.9)
+              DEF=23 but stats imply ~30 (z=9.6)
+  59     11.3  PAC=61 but stats imply ~52 (z=11.3)
+              DEF=22 but stats imply ~30 (z=10.5)
+              GK Handling=55 but stats imply ~59 (z=8.8)
+
+Suspected data entry errors (score >= 5): [4, 1, 27, 7, 94, 74, 73, 49, 11, 76]
+{"suspects": [4, 1, 27, 7, 94, 74, 73, 49, 11, 76]}
