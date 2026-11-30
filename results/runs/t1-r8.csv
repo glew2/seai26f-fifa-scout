@@ -1,0 +1,2 @@
+treatment,run,step,ask,new_loc,total_loc,runs_ok,json_ok,out_lines,imports_earlier,labels_used,budget_hit,in_tokens,out_tokens,cost_usd,llm_secs,run_secs,model,round_order,who,finished_at
+t1,8,1,1,140,140,1,1,16,0,50,0,1657,3257,0.0392,21.0,1.5,claude-sonnet-5-5,6,Arav Khullar,2026-11-29T21:39:57

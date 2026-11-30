@@ -1,0 +1,16 @@
+Unusually good young players (high rating and low age, equal weight)
+Labelled 50 of 1000 players; values below are verified.
+This is the best of those checked, not proof of the best in the file.
+
+rank   row   OVR   age  score
+   1   294    82    22  0.808
+   2   926    81    22  0.793
+   3   919    82    24  0.756
+   4   990    80    24  0.732
+   5    21    82    25  0.727
+   6   109    80    25  0.705
+   7   743    74    20  0.698
+   8   393    86    27  0.691
+   9   784    84    27  0.681
+  10   314    75    23  0.678
+{"picks": [294, 926, 919, 990, 21, 109, 743, 393, 784, 314]}
