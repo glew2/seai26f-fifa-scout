@@ -1,0 +1,31 @@
+RULE OF THUMB: take a closer look at a player if ALL of these hold:
+  - DEF is at most 49
+  - PHY is at most 69
+  - Ball Control is at least 68
+
+Built from 38 labelled players; oracle count in total: 50.
+'Star' here means roughly the top 10% for being both highly rated and young.
+The rule selects 81 of 1000 players.
+Model estimates (not true labels, and optimistic since the rule was fitted to them):
+  chance that a selected player is a star: 55% (any player: 10%)
+  share of all stars that the rule catches: 44%
+
+Fresh check on 12 random selected players (true labels):
+  row   OVR  age  star?
+  984    70   33     no
+   44    68   28     no
+  345    77   25    yes
+   86    70   26     no
+  145    68   23    yes
+  814    66   27     no
+  938    68   23    yes
+  433    63   20     no
+   47    67   27     no
+  780    71   33     no
+  349    66   21    yes
+  280    73   35     no
+4 of 12 reached the star bar; average OVR 68.9, average age 26.8.
+This is a small check, so the true hit rate could differ a lot.
+
+Use it to decide whom to watch, not whom to sign. 'Future star' is judged from current rating and age; the data cannot show how a player will develop.
+{"rule": [["DEF", "<=", 49], ["PHY", "<=", 69], ["Ball Control", ">=", 68]]}
