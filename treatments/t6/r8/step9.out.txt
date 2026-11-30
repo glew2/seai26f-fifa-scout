@@ -1,0 +1,17 @@
+Labels bought: 0 of 50 (only the free columns are needed)
+Checked 100 reports. Suspicion bar: 5.20
+
+rank  row  score  odd stat              value  why
+   1    1  653.2  Crossing                 60  expected about 1928
+   2   27  339.0  PAC                      69  expected about 408
+   3   94  237.6  Strength                 74  expected about -164
+   4    4  109.1  Sliding Tackle          760  normal range is 9 to 87
+   5    7  107.3  Composure               580  normal range is 15 to 87
+   6   74  101.9  Balance                 -82  normal range is 20 to 93
+   7   49  101.0  DRI                       5  normal range is 32 to 91
+   8   73  100.7  Heading Accuracy        -11  normal range is 8 to 89
+   9   61   17.6  Finishing                47  expected about 10
+  10   36   14.1  Crossing                  4  expected about 44
+
+These are suspects, not proven errors: please check the original reports.
+{"suspects": [1, 27, 94, 4, 7, 74, 49, 73, 61, 36]}
