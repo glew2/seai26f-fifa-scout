@@ -1,0 +1,14 @@
+Loaded 1000 players with 42 free columns.
+Labels used: 50 / 50
+OVR model: features=all, lambda=3.0, 5-fold CV RMSE=1.90 (label sd 10.54)
+Age model: features=all, lambda=10.0, 5-fold CV RMSE=3.58 (label sd 4.84)
+Star target: score >= 1.15 and OVR > 67.5: 91 players (12 of them labelled).
+
+Rule of thumb (all must hold):
+  Ball Control >= 75
+  Reactions >= 74
+  Crossing >= 66
+Pool (stars from labels + model): matches 49 players, precision 0.73, recall 0.40, F0.5 0.63 (base rate 0.09).
+Labelled players (true values): rule matches 6, 6 are stars; 12 labelled stars in total.
+  Matched labelled players: mean OVR 83.5, mean age 26.2 (all labelled: OVR 70.5, age 27.7).
+{"rule": [["Ball Control", ">=", 75], ["Reactions", ">=", 74], ["Crossing", ">=", 66]]}
