@@ -1,0 +1,14 @@
+Labelled 50 players (spread over skill level); ridge lambda=3.0
+Local model per youngster (25 most similar labelled players); train one stat by up to 10 points (1 star for weak foot / skill moves).
+  row  pred OVR                 stat   now    +  OVR gain
+    8      60.4            Reactions    62   10      2.57
+  263      59.8            Reactions    55   10      2.68
+  311      73.2            Reactions    75   10      1.93
+  398      63.3            Reactions    61   10      1.92
+  433      61.6            Reactions    62   10      2.19
+  443      55.8            Reactions    45   10      2.69
+  466      67.9            Reactions    69   10      2.20
+  477      66.8            Reactions    65   10      1.96
+  501      59.6            Reactions    55   10      2.55
+  899      56.5            Reactions    41   10      2.39
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
