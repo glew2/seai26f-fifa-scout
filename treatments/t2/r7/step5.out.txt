@@ -1,0 +1,9 @@
+Why are the low-rated players low-rated? (outfield players only)
+Model learned from 50 labels; 'low-rated' = bottom quarter by predicted OVR
+They are predicted 7.6 rating points below the average outfield player.
+  Reactions        low group 53 vs others 66  -> about 2.7 points of the gap
+  Composure        low group 50 vs others 64  -> about 1.4 points of the gap
+  Ball Control     low group 55 vs others 67  -> about 1.3 points of the gap
+These are estimated associations, not proof of cause. Related skills share credit,
+so the exact order could change with a different sample of labels.
+{"stats": ["Reactions", "Composure", "Ball Control"]}
