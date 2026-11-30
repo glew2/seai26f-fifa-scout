@@ -1,0 +1,13 @@
+Rule of thumb for spotting a future star (all conditions must hold):
+  Acceleration >= 78
+  DRI >= 69
+  Finishing >= 53
+'Star' here means: top 10% of the pool for high rating at a low age, as PREDICTED
+by a model from free columns. It does not show how a player will actually develop.
+The rule matches 80 of 1000 players; 57% of them are predicted stars,
+and it catches 46% of all predicted stars.
+Check with real labels:
+  10 random matches of the rule  mean OVR 77.1, mean age 25.4, both better than typical: 60%
+  20 random players              mean OVR 69.5, mean age 26.1, both better than typical: 20%
+Labels used: 47. The check is small, so treat its figures as rough.
+{"rule": [["Acceleration", ">=", 78], ["DRI", ">=", 69], ["Finishing", ">=", 53]]}
