@@ -1,0 +1,19 @@
+labels spent: 50 (25 method + 25 random)
+
+picker      n  med d2h   mu d2h   OVR+   Age-
+method     10    0.439    0.405   74.8   24.2
+random     10    0.486    0.444   68.7   23.3
+cohen d=0.52  cliffs delta=0.29  ks=0.89  statistically same? false
+
+  row   OVR+   Age-    d2h
+   14     78     23  0.229
+   21     82     25  0.353
+    9     77     25  0.364
+   13     67     22  0.408
+   96     88     26  0.422
+  735     66     22  0.439
+  916     68     24  0.441
+  748     70     25  0.445
+  480     66     23  0.462
+  393     86     27  0.489
+{"verdict": "yes", "picks": [14, 21, 9, 13, 96, 735, 916, 748, 480, 393]}
