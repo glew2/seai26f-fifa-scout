@@ -1,0 +1,14 @@
+Possible data entry errors among 100 new reports (most suspicious first)
+  row   1: impossible value: PAS = '670'
+  row  27: impossible value: Sprint Speed = '690'
+  row  94: impossible value: PHY = '-76'
+  row   4: impossible value: Sliding Tackle = '760'
+  row   7: impossible value: Composure = '580'
+  row  74: impossible value: Balance = '-82'
+  row  73: impossible value: Heading Accuracy = '-11'
+  row  49: Dribbling is 59, other stats suggest about -41 (96.3 times the usual miss)
+  row  36: Crossing is 4, other stats suggest about 44 (17.2 times the usual miss)
+  row  61: Finishing is 47, other stats suggest about 10 (11.9 times the usual miss)
+Unusualness bar: 4.7 times the usual miss. No labels were needed.
+These are suspects to check against the source, not confirmed errors.
+{"suspects": [1, 27, 94, 4, 7, 74, 73, 49, 36, 61]}
