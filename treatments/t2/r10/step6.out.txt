@@ -1,0 +1,10 @@
+Labelled 50 players (spread over skill level).
+Future star = predicted top 10% of the pool on OVR up / age down.
+Rule of thumb (all must hold):
+  Acceleration >= 80
+  Strength <= 76
+  PAC >= 80
+Pool: rule picks 81 players, 55 of 100 predicted stars (precision 0.68, recall 0.55, F1 0.61)
+Labelled players matching rule: n=1, mean OVR 68.0, mean age 27.0
+Labelled players not matching: n=49, mean OVR 67.2, mean age 26.3
+{"rule": [["Acceleration", ">=", 80], ["Strength", "<=", 76], ["PAC", ">=", 80]]}
