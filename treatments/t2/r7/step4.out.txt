@@ -1,0 +1,204 @@
+Learned from 50 labels. Flagging reports with predicted score >= 1.01
+(high rating for a low age; the bar is the top 10% of the scout pool)
+  report   0: predicted OVR 69, age 23, score +0.55 -> pass
+  report   1: predicted OVR 74, age 26, score +0.59 -> pass
+  report   2: predicted OVR 70, age 27, score -0.03 -> pass
+  report   3: predicted OVR 63, age 24, score -0.45 -> pass
+  report   4: predicted OVR 73, age 25, score +0.66 -> pass
+  report   5: predicted OVR 72, age 25, score +0.53 -> pass
+  report   6: predicted OVR 72, age 25, score +0.74 -> pass
+  report   7: predicted OVR 72, age 25, score +0.46 -> pass
+  report   8: predicted OVR 67, age 25, score -0.10 -> pass
+  report   9: predicted OVR 77, age 29, score +0.28 -> pass
+  report  10: predicted OVR 65, age 26, score -0.66 -> pass
+  report  11: predicted OVR 76, age 29, score +0.33 -> pass
+  report  12: predicted OVR 66, age 22, score +0.50 -> pass
+  report  13: predicted OVR 73, age 25, score +0.71 -> pass
+  report  14: predicted OVR 71, age 29, score -0.47 -> pass
+  report  15: predicted OVR 74, age 24, score +1.09 -> LOOK CLOSER
+  report  16: predicted OVR 69, age 21, score +1.02 -> LOOK CLOSER
+  report  17: predicted OVR 73, age 26, score +0.57 -> pass
+  report  18: predicted OVR 78, age 29, score +0.59 -> pass
+  report  19: predicted OVR 72, age 22, score +1.25 -> LOOK CLOSER
+  report  20: predicted OVR 72, age 23, score +0.99 -> pass
+  report  21: predicted OVR 73, age 25, score +0.77 -> pass
+  report  22: predicted OVR 73, age 26, score +0.56 -> pass
+  report  23: predicted OVR 71, age 26, score +0.38 -> pass
+  report  24: predicted OVR 73, age 26, score +0.60 -> pass
+  report  25: predicted OVR 78, age 32, score -0.15 -> pass
+  report  26: predicted OVR 75, age 25, score +1.00 -> pass
+  report  27: predicted OVR 70, age 25, score +0.41 -> pass
+  report  28: predicted OVR 72, age 29, score -0.33 -> pass
+  report  29: predicted OVR 70, age 28, score -0.40 -> pass
+  report  30: predicted OVR 73, age 25, score +0.72 -> pass
+  report  31: predicted OVR 65, age 25, score -0.28 -> pass
+  report  32: predicted OVR 73, age 27, score +0.24 -> pass
+  report  33: predicted OVR 73, age 30, score -0.27 -> pass
+  report  34: predicted OVR 66, age 22, score +0.38 -> pass
+  report  35: predicted OVR 72, age 26, score +0.29 -> pass
+  report  36: predicted OVR 76, age 26, score +0.97 -> pass
+  report  37: predicted OVR 72, age 28, score +0.04 -> pass
+  report  38: predicted OVR 79, age 33, score -0.10 -> pass
+  report  39: predicted OVR 72, age 28, score -0.01 -> pass
+  report  40: predicted OVR 76, age 28, score +0.35 -> pass
+  report  41: predicted OVR 68, age 23, score +0.45 -> pass
+  report  42: predicted OVR 62, age 24, score -0.68 -> pass
+  report  43: predicted OVR 58, age 19, score -0.01 -> pass
+  report  44: predicted OVR 83, age 28, score +1.37 -> LOOK CLOSER
+  report  45: predicted OVR 74, age 25, score +0.88 -> pass
+  report  46: predicted OVR 83, age 28, score +1.40 -> LOOK CLOSER
+  report  47: predicted OVR 72, age 33, score -1.19 -> pass
+  report  48: predicted OVR 85, age 31, score +0.95 -> pass
+  report  49: predicted OVR 77, age 27, score +0.90 -> pass
+  report  50: predicted OVR 72, age 24, score +0.78 -> pass
+  report  51: predicted OVR 74, age 24, score +0.97 -> pass
+  report  52: predicted OVR 77, age 28, score +0.64 -> pass
+  report  53: predicted OVR 69, age 25, score +0.26 -> pass
+  report  54: predicted OVR 76, age 26, score +0.85 -> pass
+  report  55: predicted OVR 63, age 21, score +0.13 -> pass
+  report  56: predicted OVR 71, age 23, score +0.95 -> pass
+  report  57: predicted OVR 75, age 25, score +0.84 -> pass
+  report  58: predicted OVR 69, age 23, score +0.69 -> pass
+  report  59: predicted OVR 75, age 31, score -0.31 -> pass
+  report  60: predicted OVR 80, age 32, score +0.22 -> pass
+  report  61: predicted OVR 80, age 31, score +0.50 -> pass
+  report  62: predicted OVR 71, age 25, score +0.41 -> pass
+  report  63: predicted OVR 72, age 25, score +0.72 -> pass
+  report  64: predicted OVR 79, age 27, score +1.04 -> LOOK CLOSER
+  report  65: predicted OVR 78, age 28, score +0.84 -> pass
+  report  66: predicted OVR 74, age 25, score +0.91 -> pass
+  report  67: predicted OVR 76, age 29, score +0.20 -> pass
+  report  68: predicted OVR 81, age 28, score +1.01 -> pass
+  report  69: predicted OVR 74, age 26, score +0.58 -> pass
+  report  70: predicted OVR 78, age 28, score +0.74 -> pass
+  report  71: predicted OVR 73, age 26, score +0.52 -> pass
+  report  72: predicted OVR 77, age 28, score +0.53 -> pass
+  report  73: predicted OVR 68, age 21, score +0.88 -> pass
+  report  74: predicted OVR 65, age 23, score +0.11 -> pass
+  report  75: predicted OVR 75, age 23, score +1.42 -> LOOK CLOSER
+  report  76: predicted OVR 80, age 27, score +1.29 -> LOOK CLOSER
+  report  77: predicted OVR 77, age 26, score +1.10 -> LOOK CLOSER
+  report  78: predicted OVR 71, age 27, score +0.01 -> pass
+  report  79: predicted OVR 79, age 28, score +0.80 -> pass
+  report  80: predicted OVR 70, age 22, score +0.92 -> pass
+  report  81: predicted OVR 76, age 27, score +0.65 -> pass
+  report  82: predicted OVR 82, age 35, score -0.21 -> pass
+  report  83: predicted OVR 80, age 30, score +0.53 -> pass
+  report  84: predicted OVR 75, age 29, score +0.03 -> pass
+  report  85: predicted OVR 73, age 26, score +0.60 -> pass
+  report  86: predicted OVR 79, age 29, score +0.76 -> pass
+  report  87: predicted OVR 80, age 28, score +1.01 -> pass
+  report  88: predicted OVR 65, age 20, score +0.69 -> pass
+  report  89: predicted OVR 80, age 27, score +1.19 -> LOOK CLOSER
+  report  90: predicted OVR 80, age 31, score +0.41 -> pass
+  report  91: predicted OVR 75, age 26, score +0.86 -> pass
+  report  92: predicted OVR 78, age 30, score +0.34 -> pass
+  report  93: predicted OVR 71, age 25, score +0.45 -> pass
+  report  94: predicted OVR 76, age 28, score +0.47 -> pass
+  report  95: predicted OVR 74, age 26, score +0.73 -> pass
+  report  96: predicted OVR 71, age 22, score +0.98 -> pass
+  report  97: predicted OVR 70, age 26, score +0.03 -> pass
+  report  98: predicted OVR 71, age 23, score +0.93 -> pass
+  report  99: predicted OVR 76, age 27, score +0.82 -> pass
+  report 100: predicted OVR 68, age 23, score +0.55 -> pass
+  report 101: predicted OVR 67, age 27, score -0.42 -> pass
+  report 102: predicted OVR 74, age 28, score +0.31 -> pass
+  report 103: predicted OVR 61, age 23, score -0.37 -> pass
+  report 104: predicted OVR 69, age 23, score +0.51 -> pass
+  report 105: predicted OVR 71, age 24, score +0.76 -> pass
+  report 106: predicted OVR 63, age 20, score +0.51 -> pass
+  report 107: predicted OVR 66, age 21, score +0.63 -> pass
+  report 108: predicted OVR 72, age 24, score +0.79 -> pass
+  report 109: predicted OVR 78, age 28, score +0.75 -> pass
+  report 110: predicted OVR 79, age 29, score +0.67 -> pass
+  report 111: predicted OVR 66, age 25, score -0.17 -> pass
+  report 112: predicted OVR 80, age 26, score +1.33 -> LOOK CLOSER
+  report 113: predicted OVR 70, age 24, score +0.60 -> pass
+  report 114: predicted OVR 75, age 27, score +0.46 -> pass
+  report 115: predicted OVR 78, age 26, score +1.24 -> LOOK CLOSER
+  report 116: predicted OVR 66, age 22, score +0.50 -> pass
+  report 117: predicted OVR 73, age 22, score +1.37 -> LOOK CLOSER
+  report 118: predicted OVR 66, age 23, score +0.27 -> pass
+  report 119: predicted OVR 76, age 25, score +1.02 -> LOOK CLOSER
+  report 120: predicted OVR 72, age 23, score +1.04 -> LOOK CLOSER
+  report 121: predicted OVR 79, age 27, score +0.98 -> pass
+  report 122: predicted OVR 69, age 18, score +1.69 -> LOOK CLOSER
+  report 123: predicted OVR 74, age 25, score +0.91 -> pass
+  report 124: predicted OVR 67, age 24, score +0.24 -> pass
+  report 125: predicted OVR 71, age 24, score +0.77 -> pass
+  report 126: predicted OVR 75, age 26, score +0.79 -> pass
+  report 127: predicted OVR 78, age 28, score +0.66 -> pass
+  report 128: predicted OVR 74, age 26, score +0.58 -> pass
+  report 129: predicted OVR 73, age 26, score +0.56 -> pass
+  report 130: predicted OVR 72, age 25, score +0.48 -> pass
+  report 131: predicted OVR 79, age 29, score +0.63 -> pass
+  report 132: predicted OVR 71, age 24, score +0.56 -> pass
+  report 133: predicted OVR 75, age 28, score +0.46 -> pass
+  report 134: predicted OVR 76, age 25, score +1.08 -> LOOK CLOSER
+  report 135: predicted OVR 80, age 30, score +0.43 -> pass
+  report 136: predicted OVR 80, age 30, score +0.60 -> pass
+  report 137: predicted OVR 83, age 31, score +0.84 -> pass
+  report 138: predicted OVR 66, age 22, score +0.45 -> pass
+  report 139: predicted OVR 85, age 33, score +0.60 -> pass
+  report 140: predicted OVR 77, age 26, score +0.93 -> pass
+  report 141: predicted OVR 70, age 24, score +0.59 -> pass
+  report 142: predicted OVR 77, age 27, score +0.90 -> pass
+  report 143: predicted OVR 65, age 25, score -0.40 -> pass
+  report 144: predicted OVR 70, age 25, score +0.32 -> pass
+  report 145: predicted OVR 80, age 31, score +0.33 -> pass
+  report 146: predicted OVR 67, age 24, score +0.28 -> pass
+  report 147: predicted OVR 71, age 25, score +0.58 -> pass
+  report 148: predicted OVR 70, age 28, score -0.28 -> pass
+  report 149: predicted OVR 73, age 28, score +0.10 -> pass
+  report 150: predicted OVR 65, age 22, score +0.22 -> pass
+  report 151: predicted OVR 84, age 29, score +1.28 -> LOOK CLOSER
+  report 152: predicted OVR 70, age 25, score +0.26 -> pass
+  report 153: predicted OVR 76, age 27, score +0.66 -> pass
+  report 154: predicted OVR 77, age 27, score +0.76 -> pass
+  report 155: predicted OVR 84, age 30, score +1.03 -> LOOK CLOSER
+  report 156: predicted OVR 75, age 27, score +0.61 -> pass
+  report 157: predicted OVR 78, age 27, score +1.08 -> LOOK CLOSER
+  report 158: predicted OVR 66, age 22, score +0.52 -> pass
+  report 159: predicted OVR 74, age 25, score +0.76 -> pass
+  report 160: predicted OVR 68, age 23, score +0.45 -> pass
+  report 161: predicted OVR 74, age 27, score +0.50 -> pass
+  report 162: predicted OVR 82, age 31, score +0.64 -> pass
+  report 163: predicted OVR 73, age 26, score +0.47 -> pass
+  report 164: predicted OVR 71, age 25, score +0.42 -> pass
+  report 165: predicted OVR 71, age 25, score +0.35 -> pass
+  report 166: predicted OVR 73, age 24, score +0.97 -> pass
+  report 167: predicted OVR 74, age 27, score +0.39 -> pass
+  report 168: predicted OVR 68, age 23, score +0.45 -> pass
+  report 169: predicted OVR 69, age 22, score +0.90 -> pass
+  report 170: predicted OVR 66, age 23, score +0.34 -> pass
+  report 171: predicted OVR 74, age 24, score +1.15 -> LOOK CLOSER
+  report 172: predicted OVR 69, age 23, score +0.56 -> pass
+  report 173: predicted OVR 78, age 28, score +0.76 -> pass
+  report 174: predicted OVR 72, age 24, score +0.90 -> pass
+  report 175: predicted OVR 76, age 27, score +0.61 -> pass
+  report 176: predicted OVR 66, age 24, score -0.17 -> pass
+  report 177: predicted OVR 72, age 24, score +0.86 -> pass
+  report 178: predicted OVR 67, age 21, score +0.85 -> pass
+  report 179: predicted OVR 61, age 25, score -1.00 -> pass
+  report 180: predicted OVR 71, age 22, score +1.06 -> LOOK CLOSER
+  report 181: predicted OVR 76, age 28, score +0.35 -> pass
+  report 182: predicted OVR 73, age 30, score -0.39 -> pass
+  report 183: predicted OVR 66, age 21, score +0.67 -> pass
+  report 184: predicted OVR 69, age 29, score -0.76 -> pass
+  report 185: predicted OVR 76, age 28, score +0.44 -> pass
+  report 186: predicted OVR 72, age 23, score +0.92 -> pass
+  report 187: predicted OVR 59, age 25, score -1.28 -> pass
+  report 188: predicted OVR 68, age 25, score +0.08 -> pass
+  report 189: predicted OVR 69, age 26, score -0.01 -> pass
+  report 190: predicted OVR 78, age 28, score +0.74 -> pass
+  report 191: predicted OVR 74, age 27, score +0.31 -> pass
+  report 192: predicted OVR 62, age 22, score -0.11 -> pass
+  report 193: predicted OVR 73, age 26, score +0.36 -> pass
+  report 194: predicted OVR 70, age 27, score -0.09 -> pass
+  report 195: predicted OVR 74, age 26, score +0.64 -> pass
+  report 196: predicted OVR 65, age 25, score -0.38 -> pass
+  report 197: predicted OVR 73, age 27, score +0.38 -> pass
+  report 198: predicted OVR 73, age 25, score +0.60 -> pass
+  report 199: predicted OVR 70, age 22, score +0.87 -> pass
+Flagged 22 reports. These are estimates from free columns, not confirmed ratings.
+{"flagged": [15, 16, 19, 44, 46, 64, 75, 76, 77, 89, 112, 115, 117, 119, 120, 122, 134, 151, 155, 157, 171, 180]}
