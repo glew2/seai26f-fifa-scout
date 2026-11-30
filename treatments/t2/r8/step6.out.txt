@@ -1,0 +1,14 @@
+Rule of thumb: look for a player where ALL of these hold:
+  Composure >= 67
+  Sprint Speed >= 66
+  Stamina <= 79
+
+A 'future star' here means the top 10% for being both highly rated and young, mostly estimated from the labelled players.
+The rule matches 111 of 1000 players; 51 of them are stars (46%), covering 51% of all stars.
+
+Check on 10 newly labelled players who match the rule:
+  mean OVR: 72.1 (estimated average of all players: 68.0)
+  mean age: 29.1 (estimated average of all players: 27.7)
+
+Labelled 50 players in total. The rule is a first filter, not a guarantee; age is not part of it, so check it separately.
+{"rule": [["Composure", ">=", 67], ["Sprint Speed", ">=", 66], ["Stamina", "<=", 79]]}
