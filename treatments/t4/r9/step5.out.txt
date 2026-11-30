@@ -1,0 +1,15 @@
+Labelled 50 players; OVR model CV mean abs error 1.89.
+Low-rated group: 250 players with the lowest predicted OVR+.
+                stat  OVR pull  stat gap vs rest
+           Reactions     -2.91             -14.5
+                 DRI     -1.46             -10.0
+                 PAS     -1.30             -11.0
+             Jumping     -0.85             -15.0
+                 PHY     -0.77             -11.7
+                 SHO     -0.35             -10.6
+         GK Handling     -0.30              -1.7
+            Strength     -0.25             -11.4
+                 PAC     -0.23              -5.0
+           Composure     -0.23             -15.4
+Low-rated players are low-rated mostly because of weak Reactions, DRI, PAS.
+{"stats": ["Reactions", "DRI", "PAS"]}
