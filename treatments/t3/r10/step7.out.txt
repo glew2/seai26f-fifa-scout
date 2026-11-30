@@ -1,0 +1,21 @@
+Loaded 1000 players, 42 free columns from C:\Users\glewi\development\CSC491\fifa-scout\data\scout1000.csv
+Seed labels bought: 20
+Active iter 1: labelled [294, 392, 913, 559, 659] -> (OVR 82, Age 22), (OVR 58, Age 18), (OVR 60, Age 20), (OVR 78, Age 32), (OVR 66, Age 27)
+Active iter 2: labelled [668, 943, 879, 843, 8] -> (OVR 68, Age 18), (OVR 61, Age 18), (OVR 73, Age 37), (OVR 85, Age 28), (OVR 59, Age 20)
+Active iter 3: labelled [433, 838, 796, 238, 591] -> (OVR 63, Age 20), (OVR 73, Age 20), (OVR 87, Age 30), (OVR 69, Age 27), (OVR 59, Age 20)
+Active iter 4: labelled [393, 588, 864, 449, 866] -> (OVR 86, Age 27), (OVR 77, Age 21), (OVR 61, Age 21), (OVR 85, Age 32), (OVR 84, Age 32)
+Active iter 5: labelled [755, 109, 738, 251, 386] -> (OVR 87, Age 29), (OVR 80, Age 25), (OVR 71, Age 22), (OVR 74, Age 28), (OVR 75, Age 22)
+Active iter 6: labelled [510, 89, 314, 15, 345] -> (OVR 82, Age 32), (OVR 66, Age 21), (OVR 75, Age 23), (OVR 77, Age 25), (OVR 77, Age 25)
+
+Labels spent: 50 / 50; labelled OVR 54-87, Age 18-37
+Best trade-offs between rating and youth (Pareto front, true labels).
+Going down the list, each player is younger but rated lower:
+  #   row   OVR   Age
+  1   755    87    29
+  2   393    86    27
+  3   294    82    22
+  4   588    77    21
+  5   838    73    20
+  6   668    68    18
+6 players on the front; no other labelled player is both better and younger than any of them.
+{"front": [755, 393, 294, 588, 838, 668]}
