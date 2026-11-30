@@ -1,0 +1,19 @@
+Best trade-offs between how good a player is (OVR) and how young he is
+Labels bought: 50 of 1000 players.
+Nobody we bought is both at least as young and at least as good as a
+player on this list (and better on one of the two).
+
+   row  age  OVR  type      compared with the line above
+   668   18   68  outfield  youngest end of the list
+   600   19   72  outfield  1 year(s) older, 4 OVR points better
+   698   20   74  outfield  1 year(s) older, 2 OVR points better
+   743   20   74  outfield  same age and rating
+   219   22   79  outfield  2 year(s) older, 5 OVR points better
+   231   24   85  outfield  2 year(s) older, 6 OVR points better
+    96   26   88  outfield  2 year(s) older, 3 OVR points better
+   417   32   89  keeper    6 year(s) older, 1 OVR points better
+
+Read down the list: each step gives up some youth to gain rating.
+These are the best trade-offs among the bought players. Others were only
+screened by estimate, so a better player may still be hiding among them.
+{"front": [668, 600, 698, 743, 219, 231, 96, 417]}
