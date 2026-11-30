@@ -1,0 +1,26 @@
+Question: why are the low-rated players low-rated?
+
+Bought 50 OVR labels from 874 outfield players (126 goalkeepers left out).
+Low-rated = the 218 outfield players with the lowest estimated rating (bottom 25%).
+Bought labels: lowest 12 average 59.5 OVR, the other 38 average 70.0.
+
+short by  = stat points below the average of players in the same role
+cost      = estimated OVR points lost through that shortfall
+top-3     = how often the stat is in the top 3 when labels are resampled
+check     = gap between the other and lowest labelled players (no model)
+
+stat                 short by  cost  top-3  check
+Short Passing             9.5  1.64    94%   10.9
+Reactions                 9.5  1.22    86%   14.6
+Ball Control              9.1  1.05    69%   11.7
+Heading Accuracy          8.2  0.72    19%   12.2
+Composure                10.5  0.67    22%   13.1
+Penalties                 7.1  0.46     1%    6.0
+Volleys                   8.2  0.43     4%    9.6
+Stamina                   8.8  0.27     3%   11.2
+
+Answer: the biggest culprits are Short Passing, then Reactions, then Ball Control.
+Low-rated players are usually weaker in many related skills at once, so
+these are the strongest signals, not proof that training one of them
+alone would raise a rating.
+{"stats": ["Short Passing", "Reactions", "Ball Control"]}
