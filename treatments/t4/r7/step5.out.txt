@@ -1,0 +1,14 @@
+Labelled 50 players (goalkeepers mostly left out).
+'Low-rated' means OVR <= 65: 17 players, compared with the other 33.
+column               low-rated  others  gap (sd)  top 3 on redraw
+Ball Control              59.8    72.2      1.30              85%
+Composure                 56.9    69.1      1.28              71%
+Short Passing             58.5    69.1      1.25              63%
+Reactions                 58.9    68.6      1.14              28%
+DRI                       59.2    70.8      1.13              26%
+PAS                       54.1    64.1      1.05               2%
+Dribbling                 57.1    69.8      1.04              11%
+Stamina                   62.1    70.5      0.89               9%
+Low-rated players fall furthest behind in: Ball Control, Composure, Short Passing.
+These are the biggest differences seen, not proof that they cause the low rating. Close columns could swap places with another sample.
+{"stats": ["Ball Control", "Composure", "Short Passing"]}
