@@ -1,0 +1,47 @@
+Checked 100 new reports against 1000 scouting-file players. No labels bought.
+A report is flagged if a value is impossible, or misses what the other stats suggest by more than 4.5 times the typical miss.
+
+1. row 4 (outfield): impossible value
+     Sliding Tackle: 760 is outside 1-99
+     Interceptions: 75, but other stats suggest about 86
+     Def Awareness: 77, but other stats suggest about 85
+
+2. row 27 (outfield): impossible value
+     Sprint Speed: 690 is outside 1-99
+
+3. row 1 (outfield): impossible value
+     PAS: 670 is outside 1-99
+     Crossing: 60, but other stats suggest about 19
+     Vision: 65, but other stats suggest about 26
+
+4. row 7 (outfield): impossible value
+     Composure: 580 is outside 1-99
+
+5. row 74 (outfield): impossible value
+     Balance: -82 is outside 1-99
+
+6. row 94 (outfield): impossible value
+     PHY: -76 is outside 1-99
+     Stamina: 89, but other stats suggest about 48
+     Aggression: 66, but other stats suggest about 17
+
+7. row 73 (goalkeeper): impossible value
+     Heading Accuracy: -11 is outside 1-99
+     Jumping: 45, but other stats suggest about 39
+
+8. row 49 (outfield): 159.2 times the typical miss
+     Ball Control: 61, but other stats suggest about -98
+     Agility: 55, but other stats suggest about -339
+     Dribbling: 59, but other stats suggest about -57
+
+9. row 36 (outfield): 26.2 times the typical miss
+     Crossing: 4, but other stats suggest about 42
+     Vision: 55, but other stats suggest about 89
+     Long Passing: 47, but other stats suggest about 87
+
+10. row 61 (goalkeeper): 12.6 times the typical miss
+     Finishing: 47, but other stats suggest about 10
+     Curve: 34, but other stats suggest about 11
+
+These are leads to verify against the original report. An unusual player can look like a typo, and small typos can go unnoticed. One wrong value can also make related columns look odd.
+{"suspects": [4, 27, 1, 7, 74, 94, 73, 49, 36, 61]}
