@@ -1,0 +1,9 @@
+Labelled 50 outfield players (goalkeepers excluded).
+skill moves  labelled  average OVR
+          2        17         65.1
+          3        16         67.4
+          4        16         72.1
+          5         1         86.0
+Each extra skill move goes with +4.10 OVR points (one-sided permutation p = 0.0005).
+This is an association: it does not show that learning tricks raises a rating.
+{"verdict": "yes"}
