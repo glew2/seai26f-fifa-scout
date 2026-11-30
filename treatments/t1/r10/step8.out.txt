@@ -1,0 +1,85 @@
+Loaded 1000 players with 42 free columns.
+Oracle spent: 50 labels
+
+Row 8 (GK, OVR 59):
+                  stat   now  OVR/pt  room   gain
+             Reactions    62   0.191    10   1.91
+             GK Diving    66   0.000    10   0.00
+           GK Handling    64   0.000    10   0.00
+  -> work on Reactions (chosen in 100% of bootstrap refits)
+
+Row 263 (GK, OVR 60):
+                  stat   now  OVR/pt  room   gain
+             Reactions    55   0.171    10   1.71
+           GK Reflexes    67   0.000    10   0.00
+        GK Positioning    64   0.000    10   0.00
+  -> work on Reactions (chosen in 100% of bootstrap refits)
+
+Row 311 (outfield, OVR 75):
+                  stat   now  OVR/pt  room   gain
+             Reactions    75   0.112    10   1.12
+               Jumping    85   0.051    10   0.51
+            Shot Power    76   0.051    10   0.51
+  -> work on Reactions (chosen in 100% of bootstrap refits)
+
+Row 398 (GK, OVR 59):
+                  stat   now  OVR/pt  room   gain
+             Reactions    61   0.203    10   2.03
+           GK Reflexes    67   0.000    10   0.00
+             GK Diving    66   0.000    10   0.00
+  -> work on Reactions (chosen in 100% of bootstrap refits)
+
+Row 433 (GK, OVR 63):
+                  stat   now  OVR/pt  room   gain
+             Reactions    62   0.184    10   1.84
+             GK Diving    66   0.000    10   0.00
+           GK Handling    64   0.000    10   0.00
+  -> work on Reactions (chosen in 100% of bootstrap refits)
+
+Row 443 (GK, OVR 54):
+                  stat   now  OVR/pt  room   gain
+             Reactions    45   0.123    10   1.23
+           GK Handling    64   0.000    10   0.00
+             GK Diving    66   0.000    10   0.00
+  -> work on Reactions (chosen in 98% of bootstrap refits)
+
+Row 466 (outfield, OVR 68):
+                  stat   now  OVR/pt  room   gain
+             Reactions    69   0.101    10   1.01
+            Shot Power    65   0.049    10   0.49
+      Heading Accuracy    54   0.042    10   0.42
+  -> work on Reactions (chosen in 87% of bootstrap refits)
+
+Row 477 (outfield, OVR 65):
+                  stat   now  OVR/pt  room   gain
+             Reactions    65   0.085    10   0.85
+            Shot Power    59   0.045    10   0.45
+               Volleys    51   0.038    10   0.38
+  -> work on Reactions (chosen in 68% of bootstrap refits)
+
+Row 501 (GK, OVR 55):
+                  stat   now  OVR/pt  room   gain
+             Reactions    55   0.103    10   1.03
+             GK Diving    66   0.000    10   0.00
+           GK Handling    64   0.000    10   0.00
+  -> work on Reactions (chosen in 98% of bootstrap refits)
+
+Row 899 (GK, OVR 58):
+                  stat   now  OVR/pt  room   gain
+             Reactions    41   0.162    10   1.62
+             GK Diving    66   0.000    10   0.00
+           GK Handling    64   0.000    10   0.00
+  -> work on Reactions (chosen in 100% of bootstrap refits)
+
+Advice: the one stat each youngster should train to raise his rating the most:
+  row 8: Reactions
+  row 263: Reactions
+  row 311: Reactions
+  row 398: Reactions
+  row 433: Reactions
+  row 443: Reactions
+  row 466: Reactions
+  row 477: Reactions
+  row 501: Reactions
+  row 899: Reactions
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
