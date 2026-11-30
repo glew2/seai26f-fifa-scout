@@ -1,0 +1,10 @@
+Learned from 50 labelled players; the other players' status is estimated.
+Rule of thumb: take a closer look when ALL of these hold:
+  Sprint Speed >= 73
+  PHY <= 62
+  Volleys >= 40
+In the file the rule picks 82 of 1000 players; 61 of them (74%) look like future stars, against 12% overall.
+It catches 61 of the 122 likely stars.
+Bought labels: 9 of 20 matching players are age 23 or under and rated above typical for their age.
+Caution: the rule was built from these same players and from model guesses, so it is likely to do worse on new reports. Use it to shortlist, not to decide.
+{"rule": [["Sprint Speed", ">=", 73], ["PHY", "<=", 62], ["Volleys", ">=", 40]]}
