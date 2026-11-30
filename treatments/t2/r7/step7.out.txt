@@ -1,0 +1,12 @@
+Best trade-offs between rating and youth (youngest first)
+No labelled player is both at least as good and at least as young as one listed,
+while being strictly better on one of the two.
+  row  971  age 18  OVR 70
+  row  432  age 19  OVR 74
+  row  926  age 22  OVR 81
+  row  919  age 24  OVR 82
+  row   96  age 26  OVR 88
+  row  417  age 32  OVR 89
+Based on 50 labelled players out of 1000; unlabelled players
+could still improve on this list, so treat it as the best found, not proven best.
+{"front": [971, 432, 926, 919, 96, 417]}
