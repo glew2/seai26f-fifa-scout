@@ -1,0 +1,33 @@
+Ask: a simple rule of thumb for spotting a future star.
+
+Future star = top 10% on OVR - 1.5 x Age (score of at least 34.7).
+
+RULE OF THUMB: take a closer look if ALL of these hold
+  - Reactions is at least 74
+
+On the 1000 known players (mostly ESTIMATED scores):
+  101 pass the rule; about 70 of them are stars (69%).
+  It catches about 70 of 100 stars (70%).
+
+Fresh test on 12 random players who pass (real labels):
+  row   OVR  Age  score  star?
+  824    82   36   28.0  no
+  134    78   33   28.5  no
+  702    72   34   21.0  no
+  345    77   25   39.5  yes
+   21    82   25   44.5  yes
+    1    77   26   38.0  yes
+  256    73   25   35.5  yes
+  949    82   28   40.0  yes
+  867    76   31   29.5  no
+  677    75   24   39.0  yes
+  510    82   32   34.0  no
+  440    78   33   28.5  no
+6 of 12 really are stars (50%); their average score is 33.8,
+against an estimated 29.2 for all players.
+
+Labels bought: 50.
+Use it to decide whom to watch, not whom to sign: it will pass some
+non-stars and miss some stars. 'Star' means good for his age today,
+as this data cannot show how a player develops later.
+{"rule": [["Reactions", ">=", 74]]}
