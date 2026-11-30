@@ -1,0 +1,15 @@
+Best trade-offs between player quality and youth
+Labelled 50 of 1000 players; values below are verified.
+No listed player is beaten on both rating and age by any player checked.
+Unchecked players might still beat some of them.
+
+  row   age   OVR   compared with the next younger step
+  519    18    65   youngest option on the list
+  588    21    77   +12 rating for +3 years of age
+  231    24    85   +8 rating for +3 years of age
+   96    26    88   +3 rating for +2 years of age
+  417    32    89   +1 rating for +6 years of age
+
+How to use it: start at the top for the youngest player, and move down
+only if the extra rating is worth the extra years to you.
+{"front": [519, 588, 231, 96, 417]}
