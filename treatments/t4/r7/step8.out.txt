@@ -1,0 +1,16 @@
+Learned from 50 labelled players. Model's typical miss on a cross-check: 1.3 rating points.
+Each stat is raised by 10 points in turn; the one with the biggest guessed rating gain wins.
+ row type     work on               now guessed gain  runner-up
+   8 outfield Reactions              62         +3.0  Dribbling (+0.8)
+ 263 outfield Reactions              55         +3.2  Strength (+1.5)
+ 311 outfield Reactions              75         +2.3  Dribbling (+0.9)
+ 398 outfield Reactions              61         +3.0  Strength (+1.1)
+ 433 outfield Reactions              62         +2.7  Dribbling (+1.0)
+ 443 outfield Reactions              45         +1.8  Strength (+1.1)
+ 466 outfield Reactions              69         +3.1  Dribbling (+1.1)
+ 477 outfield Reactions              65         +3.5  Dribbling (+1.1)
+ 501 outfield Reactions              55         +3.6  Strength (+1.4)
+ 899 outfield Reactions              41         +1.5  Dribbling (+0.8)
+Caution: these are model estimates from how players differ, not proof of what training does.
+Where the gain is close to the runner-up's, or far below the typical miss, treat it as a tip only.
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}
