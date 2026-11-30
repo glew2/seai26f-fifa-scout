@@ -1,0 +1,11 @@
+Labelled 50 players. Best trade-offs found between rating and youth:
+ row  age  OVR
+  18   18   67
+   6   22   71
+  14   23   78
+  21   25   82
+No other labelled player is both at least as young and at least as highly rated
+(and better on one of the two) as any player listed. Going down the list, you
+give up youth to gain rating.
+Caution: only 50 of 1000 players were checked, so better ones may exist.
+{"front": [18, 6, 14, 21]}
