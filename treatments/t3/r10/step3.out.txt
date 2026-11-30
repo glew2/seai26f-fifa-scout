@@ -1,0 +1,18 @@
+Loaded 1000 players from C:\Users\glewi\development\CSC491\fifa-scout\data\scout1000.csv
+Players per skill-move level: 1*: 126, 2*: 470, 3*: 341, 4*: 62, 5*: 1
+Labels allocated per level:   1*: 13, 2*: 12, 3*: 12, 4*: 12, 5*: 1
+Labels spent: 50 / 50
+
+stars   n  mean OVR   s.e.   min   max
+    1  13      64.5    1.6    55    72
+    2  12      63.3    1.7    51    70
+    3  12      67.7    1.6    60    78
+    4  12      72.1    2.5    58    85
+    5   1      86.0    nan    86    86
+
+Spearman rho (skill moves vs OVR): +0.395
+One-sided permutation p-value (rho > 0): 0.0021
+Slope: +3.11 OVR points per extra skill-move star (95% bootstrap CI +1.25 to +4.90)
+
+Answer: YES - players with more skill moves have clearly higher overall ratings in this data.
+{"verdict": "yes"}
