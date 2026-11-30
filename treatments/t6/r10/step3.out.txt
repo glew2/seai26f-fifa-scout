@@ -1,0 +1,7 @@
+labels spent: 50
+group              n    mean  median      sd
+skill 1-2         25   64.48      66    6.35
+skill 4-5         25   72.68      72    7.34
+cohen d = 1.195   cliffs delta = 0.579   ks = 1.556
+statistically same? false
+{"verdict": "yes"}
