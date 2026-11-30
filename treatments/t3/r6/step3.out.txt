@@ -1,0 +1,19 @@
+Labelled players used: 50 (oracle count: 50).
+
+Rating by skill moves (random sample within each group):
+group        stars  players  labelled  mean OVR  min  max
+keeper         any      126         6      69.0   62   74
+outfield         2      470        15      64.8   51   72
+outfield         3      341        14      68.3   58   80
+outfield         4       62        14      73.7   63   84
+outfield         5        1         1      86.0   86   86
+
+Rating points per extra skill-move star (approximate 95% range):
+  outfield players (decides the answer)     +4.1  (+1.4 to +7.0)
+  all players, keepers included             +1.7  (-0.1 to +3.6)
+  outfield, similar core ability            +0.4  (-1.2 to +1.8)
+
+Answer: YES. Among outfield players, those with more skill moves tend to be rated higher.
+At similar core ability there is no clear extra rating for more tricks, so do not read the tricks themselves as the reason.
+This is a tendency, not a rule for each player, and it does not prove cause.
+{"verdict": "yes"}
