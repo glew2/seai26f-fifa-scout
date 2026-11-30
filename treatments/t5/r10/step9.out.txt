@@ -1,0 +1,29 @@
+pool: 1000 players; reports to check: 100
+
+consistency models (each column predicted from the others):
+  outfield model:  874 players, 42 columns
+  keeper   model:  126 players, 42 columns
+
+pool baseline: median score 2.43, 99.5th pct 5.71 -> suspect line 6.00
+
+most suspicious reports:
+   row   score   type  why
+*    1  1530.2    out  PAS = 670 (outside 1..99)
+*   27  1054.5    out  Sprint Speed = 690 (outside 1..99)
+*   94   442.1    out  PHY = -76 (outside 1..99)
+*    4   281.5    out  Sliding Tackle = 760 (outside 1..99)
+*   49   162.8    out  DRI = 5 (pool range 32..91)
+*    7   142.0    out  Composure = 580 (outside 1..99)
+*   74    51.2    out  Balance = -82 (outside 1..99)
+*   73    36.5     GK  Heading Accuracy = -11 (outside 1..99)
+*   36    22.5    out  Crossing = 4, expected about 43 (robust z 22.5)
+*   61    18.3     GK  Finishing = 47, expected about 10 (robust z 18.3)
+    40    10.5    out  Positioning = 4, expected about 49 (robust z 10.5)
+     2     5.5    out  Sliding Tackle = 40, expected about 54 (robust z 5.5)
+    97     5.1    out  Jumping = 74, expected about 82 (robust z 5.1)
+    86     5.1     GK  Def Awareness = 25, expected about 8 (robust z 5.1)
+    22     5.0    out  Jumping = 81, expected about 89 (robust z 5.0)
+
+answer: 10 report(s) look like data entry errors (marked *)
+labels spent: 0
+{"suspects": [1, 27, 94, 4, 49, 7, 74, 73, 36, 61]}
