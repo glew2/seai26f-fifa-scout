@@ -1,0 +1,30 @@
+Does our scouting method beat picking players at random?
+Labels bought: 50 of 1000 players (20 at random, 30 by our method)
+d2h = distance to the ideal young star (0 is best)
+
+group                                  mean OVR mean age     d2h
+players picked at random (20)              67.0     24.6   0.553
+players our method chose to check (30)     70.1     23.9   0.419
+random scouting, top fifth (estimate)      69.5     21.8   0.352
+our final 10 picks                         73.0     20.8   0.247
+
+Chance our method's group is this much better by luck: 0.0003
+10 random players matched our 10 picks in 0.00% of 10000 tries.
+
+rank   row  OVR  age    d2h  found by
+   1   432   74   19  0.153  random
+   2   698   74   20  0.174  our method
+   3   588   77   21  0.178  our method
+   4   386   75   22  0.232  our method
+   5   971   70   18  0.248  our method
+   6   950   75   23  0.280  our method
+   7   293   69   18  0.285  our method
+   8    84   70   21  0.290  our method
+   9   738   71   22  0.293  our method
+  10   536   75   24  0.333  our method
+
+Answer: yes. Our method finds better young players than random picking.
+Caution: this is one run with a small random group, and the top-fifth
+figure is a rough estimate from only a few players. Our method also
+learned from the random group, which is counted in its 50 labels.
+{"verdict": "yes", "picks": [432, 698, 588, 386, 971, 950, 293, 84, 738, 536]}
