@@ -48,6 +48,9 @@ exists, someone has started that run.
    - Mac/Linux: install Lua 5.1 so `lua5.1` or `lua` is on the PATH.
    - If the interpreter is somewhere else, set `LUA` to its full path.
    - Check it: `lua -v` (or the full path) should print `Lua 5.1...`.
+   - The runner checks this itself and will not run t5/t6 on any other Lua.
+     A newer Lua (5.2 to 5.4) breaks code that is valid in 5.1: rounds 6 to 8
+     first ran on Lua 5.4 and had to be re-executed under 5.1.
    - If you cannot get Lua 5.1 working, tell teammate 1 and use the "No Lua"
      command below. Do not swap in another Lua version.
 4. **Claude Code CLI**, logged in to your Claude Pro account (`claude` on the

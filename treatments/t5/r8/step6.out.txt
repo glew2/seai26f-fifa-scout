@@ -5,7 +5,7 @@ Rule of thumb: look closer at a player when ALL of these hold:
   2. Aggression <= 64
   3. Long Shots <= 68
 
-The rule picks 65 of 1000 players (6%).
+The rule picks 65 of 1000 players (7%).
 
 Fresh check on 10 picked players (not used to build the rule):
   picked by rule : average rating 68.3, age 26.3; stars 6 of 10

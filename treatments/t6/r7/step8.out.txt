@@ -1,6 +1,17 @@
-C:\Users\khull\AppData\Local\Programs\Lua\bin\lua.EXE: step2.lua:105: attempt to call a nil value (global 'unpack')
-stack traceback:
-	step2.lua:105: in main chunk
-	[C]: in function 'require'
-	step8.lua:15: in main chunk
-	[C]: in ?
+Labels bought: 50.
+
+ row  est.OVR  work on               now  est.gain for +5
+   8     62.4  Reactions              62  +1.32
+ 263     61.8  Reactions              55  +1.49
+ 311     73.0  Reactions              75  +0.91
+ 398     62.7  Reactions              61  +1.73
+ 433     62.0  Reactions              62  +0.87
+ 443     53.8  Reactions              45  +1.08
+ 466     68.9  Reactions              69  +1.56
+ 477     69.3  Reactions              65  +1.71
+ 501     58.4  Reactions              55  +1.29
+ 899     58.1  Reactions              41  +1.02
+
+These are estimates from a small sample of similar and typical players.
+They show which stats go with a higher rating, not a proven effect of training.
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}

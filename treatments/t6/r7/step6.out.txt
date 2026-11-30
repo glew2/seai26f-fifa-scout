@@ -1,7 +1,17 @@
-C:\Users\khull\AppData\Local\Programs\Lua\bin\lua.EXE: step4.lua:81: attempt to call a nil value (global 'unpack')
-stack traceback:
-	step4.lua:81: in local 'model'
-	step4.lua:85: in main chunk
-	[C]: in function 'require'
-	step6.lua:15: in main chunk
-	[C]: in ?
+Labels bought: 50.
+
+Rule of thumb: look closer at a player if ALL of these hold:
+  Sprint Speed >= 73
+  Aggression >= 60
+  Reactions >= 66
+
+107 of all 1000 players pass the rule.
+
+How it looks on the labelled players:
+all labelled            50   mean OVR 67.3   mean Age 25.5
+labelled, pass rule      9   mean OVR 77.2   mean Age 25.8
+
+Caution: the rule was fitted and checked on the same small sample, which leans
+toward promising players, so expect it to do worse on new reports.
+"Star" here means young and highly rated now; the data cannot show future growth.
+{"rule": [["Sprint Speed", ">=", 73], ["Aggression", ">=", 60], ["Reactions", ">=", 66]]}

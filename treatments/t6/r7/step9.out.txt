@@ -1,6 +1,18 @@
-C:\Users\khull\AppData\Local\Programs\Lua\bin\lua.EXE: step2.lua:105: attempt to call a nil value (global 'unpack')
-stack traceback:
-	step2.lua:105: in main chunk
-	[C]: in function 'require'
-	step9.lua:18: in main chunk
-	[C]: in ?
+Checked 100 new reports. Labels bought: 0.
+13 look odder than 99% of known players; showing up to 10.
+
+ row  stat                  entered  expected  oddness
+   1  Crossing                   60    2792.2   1882.0
+  27  Acceleration               69    -604.5    673.5
+  94  Stamina                    89    -486.6    498.9
+   4  Sliding Tackle            760      75.2    233.8
+  49  Ball Control               61     -84.6    145.6
+   7  Composure                 580      56.3    126.9
+  74  Balance                   -82      80.7     32.9
+  36  Crossing                    4      42.5     26.5
+  61  Finishing                  47       9.5     17.7
+  73  Heading Accuracy          -11      16.8     15.6
+
+Oddness is the miss in typical misses (the bar is 4.4).
+These are leads to double-check against the source, not proven errors.
+{"suspects": [1, 27, 94, 4, 49, 7, 74, 36, 61, 73]}

@@ -75,8 +75,25 @@ T = {  # treatment: (language, background, told to reuse?)
   "t5": ("lua", EZR_BG, False), "t6": ("lua", EZR_BG, True)}
 
 def lua_exe():
-  return (os.environ.get("LUA") or shutil.which("lua") or shutil.which("lua5.1")
-          or r"C:\Program Files (x86)\Lua\5.1\lua.exe")
+  "LUA if set, else a Lua 5.1 install, else whatever `lua` is (check_lua vets it)."
+  win51 = r"C:\Program Files (x86)\Lua\5.1\lua.exe"
+  return (os.environ.get("LUA") or shutil.which("lua5.1")
+          or (win51 if os.path.exists(win51) else None) or shutil.which("lua") or win51)
+
+def check_lua():
+  """T5/T6 prompts promise Lua 5.1. Another Lua (5.2+ dropped `unpack`, 5.3+
+  changed integer math) breaks valid 5.1 code, so refuse to run on one."""
+  exe = lua_exe()
+  try:
+    p = subprocess.run([exe, "-v"], capture_output=True, text=True, timeout=10)
+    ver = (p.stdout + p.stderr).strip()
+  except OSError:
+    ver = "none found"
+  if not ver.startswith("Lua 5.1"):
+    sys.exit(f"t5/t6 need Lua 5.1, but the Lua found is: {ver} ({exe}).\n"
+             "Install Lua 5.1 and set LUA to its lua.exe (see docs/running-rounds.md), "
+             "or run without t5,t6 for now: --treatments t1,t2,t3,t4")
+  return ver
 
 def asks():
   "The numbered asks from docs/requirements.md, as {number: text}."
@@ -387,6 +404,7 @@ def main():
   ts = a.treatments.split(",")
   for t in ts:
     if t not in T: sys.exit(f"unknown treatment {t}; choose from {', '.join(T)}")
+  if any(T[t][0] == "lua" for t in ts if t in T): print(f"using {check_lua()}", flush=True)
   if a.stop_at:
     global STOP_AT
     h, m = map(int, a.stop_at.split(":"))

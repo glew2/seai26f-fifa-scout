@@ -7,7 +7,7 @@ Row 8 (winger, rating 59, 19 peers of this position checked)
   1. Ball Control       now  59  add  7.0 points  rating gain +1.07
   2. Dribbling          now  68  add  6.1 points  rating gain +1.03
   3. Finishing          now  56  add  7.3 points  rating gain +0.80
-  Work on: Ball Control (stays first in 78% of resamples)
+  Work on: Ball Control (stays first in 79% of resamples)
 
 Row 263 (fullback, rating 60, 4 peers of this position checked)
   1. Sliding Tackle     now  54  add  7.5 points  rating gain +1.08

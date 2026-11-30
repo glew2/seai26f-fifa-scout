@@ -14,9 +14,9 @@ Curve                     44.5      56.0      0.84
 Stamina                   63.0      71.2      0.81
 Penalties                 46.4      55.6      0.77
 PHY                       61.8      69.0      0.72
-C:\Users\khull\AppData\Local\Programs\Lua\bin\lua.EXE: C:/Users/khull/seai26f-fifa-scout/lib/ezr/ezr-lib.lua:127: attempt to call a string value (field '?')
+C:\Program Files (x86)\Lua\5.1\lua.exe: ...wi/development/CSC491/fifa-scout/lib/ezr/ezr-lib.lua:127: attempt to call field '?' (a string value)
 stack traceback:
-	C:/Users/khull/seai26f-fifa-scout/lib/ezr/ezr-lib.lua:127: in local 'f'
-	C:/Users/khull/seai26f-fifa-scout/lib/ezr/ezr-lib.lua:135: in function 'ezr-lib.map'
+	...wi/development/CSC491/fifa-scout/lib/ezr/ezr-lib.lua:127: in function 'f'
+	...wi/development/CSC491/fifa-scout/lib/ezr/ezr-lib.lua:135: in function 'map'
 	step5.lua:54: in main chunk
-	[C]: in ?
+	[C]: ?
