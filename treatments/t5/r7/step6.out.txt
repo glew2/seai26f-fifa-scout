@@ -1,0 +1,20 @@
+A rule of thumb for spotting a future star (good AND young)
+Labels bought: 50 of 1000 players
+
+Look closer when ALL of these are true:
+  1. PHY <= 69
+  2. Sprint Speed >= 78
+  3. Interceptions <= 47
+
+The rule picks 57 of 1000 known players (6%).
+
+                                   mean OVR mean age
+typical players (30 labels)            66.3     24.3
+rule picks, fresh check (10 labels)     69.3     23.0
+8 of those 10 fresh picks reach the estimated best-10% score.
+
+Caution: this is a shortcut, not a verdict. It will miss some stars and
+flag some ordinary players. It was built from estimates based on a few
+labels, and the fresh check is small. It shows who is good for his age
+now, not who is certain to improve. Always confirm age and watch him play.
+{"rule": [["PHY", "<=", 69], ["Sprint Speed", ">=", 78], ["Interceptions", "<=", 47]]}
