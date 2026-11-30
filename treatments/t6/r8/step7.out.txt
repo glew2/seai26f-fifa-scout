@@ -1,0 +1,14 @@
+Labels bought: 50 of 50
+
+Best trade-offs found, youngest first:
+ row  age  OVR
+ 602   19   63
+ 588   21   77
+ 926   22   81
+  96   26   88
+ 417   32   89
+
+Reading the list: each step to an older player buys a higher rating.
+No labelled player beats any of these on both age and rating.
+Only 50 of the players were labelled, so better trade-offs may exist.
+{"front": [602, 588, 926, 96, 417]}
