@@ -1,0 +1,23 @@
+Labelled 50 players (the youngsters and similar players).
+Typical error of the rating model (leave-one-out): 0.4 OVR points.
+Advice compares +5 points in one stat at a time.
+
+ row  age  OVR  role         work on              now  est. gain  steady  next best
+   8   20   59  winger       Dribbling             68       +0.8    100%  Ball Control (+0.7)
+ 263   19   60  full_back    Sliding Tackle        54       +0.7    100%  Interceptions (+0.6)
+ 311   20   75  striker      Finishing             79       +1.0    100%  Positioning (+0.7)
+ 398   20   59  midfield     Short Passing         61       +0.8    100%  Ball Control (+0.7)
+ 433   20   63  winger       Dribbling             69       +0.8    100%  Ball Control (+0.7)
+ 443   20   54  centre_back  Standing Tackle       63       +0.9    100%  Def Awareness (+0.7)
+ 466   20   68  midfield     Short Passing         69       +0.8    100%  Ball Control (+0.7)
+ 477   20   65  winger       Dribbling             65       +0.8    100%  Ball Control (+0.7)
+ 501   18   55  centre_back  Standing Tackle       55       +0.9    100%  Def Awareness (+0.7)
+ 899   20   58  winger       Dribbling             64       +0.8    100%  Ball Control (+0.7)
+
+'steady' = how often the same stat wins when the labelled players are resampled.
+Where it is low, or the next best gain is close, either stat is a reasonable choice.
+The estimates lean on the hand-set role weights from step 2, so 'steady' does not
+test whether those weights or the assigned role are right.
+We assume 5 points are equally easy to gain in every stat; the data cannot show
+that, nor that training causes the estimated rise. A coach should check this.
+{"advice": {"8": "Dribbling", "263": "Sliding Tackle", "311": "Finishing", "398": "Short Passing", "433": "Dribbling", "443": "Standing Tackle", "466": "Short Passing", "477": "Dribbling", "501": "Standing Tackle", "899": "Dribbling"}}
