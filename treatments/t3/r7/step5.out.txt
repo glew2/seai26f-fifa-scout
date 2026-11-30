@@ -1,0 +1,21 @@
+Labels bought: 50.
+Low-rated = outfield OVR of 62.3 or less (219 players, estimated). They average 11.0 OVR points below the other outfield players.
+
+stat                 low peers lack  blame  in top 3
+Reactions           53.6       12.5   3.48     100%
+Composure           50.6       13.1   1.84      90%
+Heading Accuracy    50.2        9.6   1.54      87%
+Short Passing       55.3       11.3   0.57      10%
+Ball Control        55.3       11.7   0.55       9%
+Def Awareness       45.3        9.8   0.33       1%
+Dribbling           54.1        9.9   0.29       1%
+Strength            59.7        8.4   0.27       0%
+'peers lack' = stat points short of higher-rated players in the same position.
+'blame' = rough OVR points linked to that shortfall; 'in top 3' = how often it stays there when the labels are resampled.
+
+Context from bought labels: median age 21 for 13 low-rated players, 26 for 31 others.
+Goalkeepers (126) are rated on different stats and are not part of this answer.
+
+Answer: low-rated outfield players are mainly held back by Reactions, Composure, Heading Accuracy.
+Their weaknesses are usually spread over many stats, and these are associations from few labels, not proof that training one stat would raise a rating.
+{"stats": ["Reactions", "Composure", "Heading Accuracy"]}
