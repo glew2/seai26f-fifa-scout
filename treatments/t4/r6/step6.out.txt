@@ -1,0 +1,11 @@
+Rule of thumb: take a closer look if ALL of these hold:
+  DRI >= 73
+  Heading Accuracy <= 69
+  Def Awareness <= 66
+On the 1000 players, 97 match the rule. 'Star' here is a model estimate.
+70% of matches are estimated stars; the rule catches 68% of all estimated stars.
+Fresh check on players not used to build the rule:
+  match the rule  n=10  mean OVR 73.3  mean age 26.8
+  random players  n=10  mean OVR 67.7  mean age 27.6
+Labelled 50 players. The check is small, so treat the rule as a first filter, not a verdict.
+{"rule": [["DRI", ">=", 73], ["Heading Accuracy", "<=", 69], ["Def Awareness", "<=", 66]]}
