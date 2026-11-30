@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\glewi\development\CSC491\fifa-scout\treatments\t4\r10\step4.py", line 54, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\glewi\development\CSC491\fifa-scout\treatments\t4\r10\step4.py", line 24, in main
+    rows = list(lab.cache)
+                ^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'cache'
