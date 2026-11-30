@@ -1,0 +1,8 @@
+Each way got 25 labels and kept its best 10 (50 different players labelled).
+picked by   mean OVR  mean age  mean score
+our method      74.3      23.5        0.61
+random          71.8      25.7        0.50
+Our lead in mean score: +0.10 (one-sided permutation p = 0.0193).
+Yes: in this trial our method found better young players than random picking.
+This is one trial with 25 labels each, not the full 50, so treat it as indicative.
+{"verdict": "yes", "picks": [294, 41, 683, 109, 15, 551, 18, 11, 965, 310]}
