@@ -1,0 +1,13 @@
+Labelled 50 players: 20 at random, 30 chosen by the method.
+A standout is age 23 or under and rated above typical for that age.
+  Random labels      2 of 20 are standouts (10%)
+  Method's choices   9 of 30 are standouts (30%)
+Score of 10 picks = average points above typical, minus 3 per year over the age limit.
+  Our 10 picks:                       +8.9
+  Random scout's 10 picks (simulated): -0.5 typical, +1.5 in a lucky run (1 in 20)
+Our picks score higher than 100.0% of simulated random runs.
+Yes: the method beats random picking on this evidence.
+Caution: this is one run of the method. The random scout is simulated from only 20 players,
+so it cannot find anyone better than those, and may be underrated. The 'typical rating' curve
+also comes from those 20 players.
+{"verdict": "yes", "picks": [294, 753, 743, 698, 838, 314, 971, 668, 938, 937]}
