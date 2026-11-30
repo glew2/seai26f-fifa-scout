@@ -1,0 +1,8 @@
+labels spent: 50   trade-off front: 4 of 50 labelled players
+
+  row   OVR+   Age-    d2h
+   96     88     26  0.375
+  354     76     23  0.184
+   84     70     21  0.258
+  602     63     19  0.522
+{"front": [96, 354, 84, 602]}

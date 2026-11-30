@@ -1,0 +1,14 @@
+Labelled 0 players (no labels needed). Checked 100 reports.
+  row  suspicion             odd stat   value    pool range
+    1      799.4                  PAS   670.0     27-89     <- suspect
+   27      612.1         Sprint Speed   690.0     15-95     <- suspect
+    7      394.6            Composure   580.0     15-87     <- suspect
+    4      323.0       Sliding Tackle   760.0      9-87     <- suspect
+   94      178.4                  PHY   -76.0     35-87     <- suspect
+   49      101.2                  DRI     5.0     32-91     <- suspect
+   74       70.1              Balance   -82.0     20-93     <- suspect
+   61       35.0            Finishing    47.0      4-90     <- suspect
+   73       18.4       GK Positioning    52.0     46-86     <- suspect
+   76       17.8       GK Positioning    64.0     46-86     <- suspect
+10 report(s) have a stat that their other stats (or the real data range) can't explain.
+{"suspects": [1, 27, 7, 4, 94, 49, 74, 61, 73, 76]}

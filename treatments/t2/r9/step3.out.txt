@@ -1,0 +1,10 @@
+Labelled 41 players, spread across skill-move levels.
+skill   n  mean OVR
+    1  10     64.40
+    2  10     63.40
+    3  10     70.60
+    4  10     74.10
+    5   1     86.00
+Correlation of skill moves with OVR: r = 0.545, one-sided permutation p = 0.0002
+More skill moves go with clearly higher ratings.
+{"verdict": "yes"}

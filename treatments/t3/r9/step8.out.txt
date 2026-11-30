@@ -1,0 +1,55 @@
+Labelled 50 players (budget 50); OVR range 51-75.
+Ridge alpha 5.74; 34 trainable stats considered.
+
+Best stat to train (+5 points, capped at 99) per youngster:
+
+  row 8 (true OVR 59): work on Reactions
+     Reactions            now    62  gain ~+0.87 OVR  (top in 92% of bootstraps)
+     Jumping              now    53  gain ~+0.41 OVR  (top in 0% of bootstraps)
+     Stamina              now    66  gain ~+0.30 OVR  (top in 0% of bootstraps)
+
+  row 263 (true OVR 60): work on Reactions
+     Reactions            now    55  gain ~+0.78 OVR  (top in 89% of bootstraps)
+     Jumping              now    60  gain ~+0.43 OVR  (top in 1% of bootstraps)
+     Stamina              now    58  gain ~+0.32 OVR  (top in 0% of bootstraps)
+
+  row 311 (true OVR 75): work on Reactions
+     Reactions            now    75  gain ~+0.85 OVR  (top in 92% of bootstraps)
+     Jumping              now    85  gain ~+0.44 OVR  (top in 0% of bootstraps)
+     Shot Power           now    76  gain ~+0.27 OVR  (top in 0% of bootstraps)
+
+  row 398 (true OVR 59): work on Reactions
+     Reactions            now    61  gain ~+0.87 OVR  (top in 91% of bootstraps)
+     Jumping              now    64  gain ~+0.44 OVR  (top in 0% of bootstraps)
+     Stamina              now    62  gain ~+0.32 OVR  (top in 0% of bootstraps)
+
+  row 433 (true OVR 63): work on Reactions
+     Reactions            now    62  gain ~+0.83 OVR  (top in 92% of bootstraps)
+     Jumping              now    39  gain ~+0.38 OVR  (top in 0% of bootstraps)
+     GK Handling          now    64  gain ~+0.28 OVR  (top in 0% of bootstraps)
+
+  row 443 (true OVR 54): work on Reactions
+     Reactions            now    45  gain ~+0.70 OVR  (top in 88% of bootstraps)
+     Jumping              now    59  gain ~+0.36 OVR  (top in 0% of bootstraps)
+     GK Handling          now    64  gain ~+0.28 OVR  (top in 0% of bootstraps)
+
+  row 466 (true OVR 68): work on Reactions
+     Reactions            now    69  gain ~+0.87 OVR  (top in 93% of bootstraps)
+     Jumping              now    58  gain ~+0.41 OVR  (top in 0% of bootstraps)
+     Stamina              now    65  gain ~+0.28 OVR  (top in 0% of bootstraps)
+
+  row 477 (true OVR 65): work on Reactions
+     Reactions            now    65  gain ~+0.86 OVR  (top in 93% of bootstraps)
+     Jumping              now    71  gain ~+0.42 OVR  (top in 0% of bootstraps)
+     Stamina              now    68  gain ~+0.30 OVR  (top in 0% of bootstraps)
+
+  row 501 (true OVR 55): work on Reactions
+     Reactions            now    55  gain ~+0.74 OVR  (top in 88% of bootstraps)
+     Jumping              now    56  gain ~+0.40 OVR  (top in 1% of bootstraps)
+     GK Handling          now    64  gain ~+0.29 OVR  (top in 0% of bootstraps)
+
+  row 899 (true OVR 58): work on Reactions
+     Reactions            now    41  gain ~+0.82 OVR  (top in 91% of bootstraps)
+     Jumping              now    43  gain ~+0.38 OVR  (top in 0% of bootstraps)
+     GK Handling          now    64  gain ~+0.28 OVR  (top in 0% of bootstraps)
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}

@@ -1,0 +1,10 @@
+Labelled 50 candidates chosen from the top proxy trade-off layers.
+Best trade-offs (no other labelled player is both better and younger):
+  row    OVR   Age
+  417   89.0  32.0
+   96   88.0  26.0
+  231   85.0  24.0
+  753   80.0  22.0
+   98   75.0  21.0
+  432   74.0  19.0
+{"front": [417, 96, 231, 753, 98, 432]}

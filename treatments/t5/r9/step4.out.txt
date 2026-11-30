@@ -1,0 +1,41 @@
+labelled 50 scout players (spent=50)
+
+models:
+  OVR+: ridge lambda=3 LOO MAE=1.337  (guess-the-mean MAE=6.020)
+  Age-: ridge lambda=30 LOO MAE=3.277  (guess-the-mean MAE=3.938)
+
+streaming reports (flag if predicted d2h is in the best 10% seen so far):
+report    OVR~   Age~    d2h  cutoff
+     6   67.89  22.03  0.419   0.479  <- worth a closer look
+    15   71.85  24.05  0.420   0.479  <- worth a closer look
+    16   66.43  22.09  0.440   0.478  <- worth a closer look
+    33   70.80  25.39  0.475   0.479  <- worth a closer look
+    40   77.04  26.19  0.445   0.479  <- worth a closer look
+    50   65.33  22.87  0.471   0.479  <- worth a closer look
+    56   71.09  25.01  0.459   0.478  <- worth a closer look
+    68   79.48  26.71  0.448   0.478  <- worth a closer look
+    75   70.33  23.14  0.413   0.478  <- worth a closer look
+    76   81.47  26.47  0.425   0.478  <- worth a closer look
+    78   69.12  24.49  0.465   0.478  <- worth a closer look
+    85   72.53  25.67  0.467   0.478  <- worth a closer look
+    98   64.89  22.86  0.476   0.478  <- worth a closer look
+   108   70.24  23.82  0.433   0.478  <- worth a closer look
+   109   82.03  26.51  0.423   0.478  <- worth a closer look
+   112   76.63  26.90  0.476   0.477  <- worth a closer look
+   115   75.44  25.03  0.415   0.477  <- worth a closer look
+   117   70.08  24.64  0.459   0.477  <- worth a closer look
+   122   64.95  22.34  0.465   0.477  <- worth a closer look
+   127   79.32  26.25  0.430   0.477  <- worth a closer look
+   134   73.96  25.39  0.443   0.477  <- worth a closer look
+   135   81.32  27.10  0.453   0.477  <- worth a closer look
+   160   62.61  20.23  0.467   0.477  <- worth a closer look
+   166   71.08  25.37  0.471   0.477  <- worth a closer look
+   169   64.84  21.36  0.449   0.477  <- worth a closer look
+   181   70.80  25.40  0.475   0.477  <- worth a closer look
+   186   68.99  23.73  0.445   0.477  <- worth a closer look
+   195   70.42  24.98  0.466   0.477  <- worth a closer look
+   197   72.45  24.94  0.442   0.477  <- worth a closer look
+   199   64.78  21.70  0.456   0.477  <- worth a closer look
+
+30 of 200 reports flagged (labels spent=50)
+{"flagged": [6, 15, 16, 33, 40, 50, 56, 68, 75, 76, 78, 85, 98, 108, 109, 112, 115, 117, 122, 127, 134, 135, 160, 166, 169, 181, 186, 195, 197, 199]}

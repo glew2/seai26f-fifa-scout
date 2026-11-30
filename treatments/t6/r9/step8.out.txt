@@ -1,0 +1,14 @@
+labels spent: 50
+
+  row   OVR+?  work on                 now     to    gain
+    8    59.3  Long Passing             44  58.88    2.22
+  263    60.9  Short Passing            57  72.02    0.28
+  311    67.8  Composure                56   68.5    0.12
+  398    63.2  PHY                      62  71.77    0.47
+  433    62.6  Reactions                62  71.17    0.18
+  443    56.4  Jumping                  59  71.25    0.27
+  466    67.5  Jumping                  58  70.25    0.74
+  477    67.5  PHY                      65  74.77    2.74
+  501    55.5  PHY                      56  65.77    3.74
+  899    59.8  Balance                  62  76.57    0.59
+{"advice": {"8": "Long Passing", "263": "Short Passing", "311": "Composure", "398": "PHY", "433": "Reactions", "443": "Jumping", "466": "Jumping", "477": "PHY", "501": "PHY", "899": "Balance"}}

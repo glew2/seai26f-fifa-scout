@@ -1,0 +1,19 @@
+Labelled 50 players (budget 50); OVR range 48-80.
+Ridge alpha 0.0149; leave-one-out MAE 1.50 OVR
+Low-rated group: bottom 25% of the pool (OVR <= 59.7), 250 players (24 with true labels).
+
+Stats that drag the low-rated players down most (OVR points lost on average):
+rank stat                  blame  top3%  gap(SD)   corr
+   1 DRI                    2.48    69%    -1.22  +0.81
+   2 Heading Accuracy       2.25    30%    -1.13  +0.47
+   3 Short Passing          1.91    12%    -1.41  +0.53
+   4 DEF                    1.51     6%    -1.42  +0.69
+   5 Reactions              1.51    42%    -2.27  +0.93
+   6 PAC                    1.49     0%    -0.68  +0.42
+   7 Standing Tackle        1.38     0%    -1.09  +0.45
+   8 PHY                    1.37    36%    -1.84  +0.87
+   9 Curve                  1.34     6%    -0.84  +0.39
+  10 SHO                    1.32    20%    -0.34  +0.49
+
+Answer: low-rated players are low-rated mainly because of weak DRI, then Heading Accuracy and Short Passing.
+{"stats": ["DRI", "Heading Accuracy", "Short Passing"]}

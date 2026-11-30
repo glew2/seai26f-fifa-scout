@@ -1,0 +1,8 @@
+Labelled 50 players: 25 chosen by our method, 25 at random.
+   group   n  mean OVR  mean Age  mean score
+  method  25      82.5      27.1        0.64
+  random  25      65.7      25.3       -0.64
+Of the 10 best labelled players, 9 came from our method, 1 from random picks.
+Method minus random mean score: +1.28, one-sided permutation p = 0.0002
+Our scouting method clearly beats random picking.
+{"verdict": "yes", "picks": [294, 753, 231, 96, 98, 14, 990, 21, 393, 109]}

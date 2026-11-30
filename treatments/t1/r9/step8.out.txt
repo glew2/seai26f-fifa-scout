@@ -1,0 +1,66 @@
+Loaded 1000 players with 42 free columns.
+Labels used: 50 / 50
+
+Row 8 (GK): OVR 59 (model 63.5), lambda=30.0, weighted CV RMSE=2.80
+              Reactions: now  62.0, +0.522 OVR/pt, +10 pts -> +5.22 OVR
+              GK Diving: now  65.9, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+            GK Handling: now  63.9, -0.000 OVR/pt, +10 pts -> +0.00 OVR
+   -> work on Reactions
+Row 263 (GK): OVR 60 (model 59.6), lambda=30.0, weighted CV RMSE=2.70
+              Reactions: now  55.0, +0.532 OVR/pt, +10 pts -> +5.32 OVR
+              GK Diving: now  65.9, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+            GK Handling: now  63.9, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+   -> work on Reactions
+Row 311 (GK): OVR 75 (model 73.0), lambda=30.0, weighted CV RMSE=2.96
+              Reactions: now  75.0, +0.635 OVR/pt, +10 pts -> +6.35 OVR
+              GK Diving: now  65.9, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+            GK Handling: now  63.9, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+   -> work on Reactions
+Row 398 (GK): OVR 59 (model 62.8), lambda=30.0, weighted CV RMSE=2.63
+              Reactions: now  61.0, +0.549 OVR/pt, +10 pts -> +5.49 OVR
+              GK Diving: now  65.9, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+            GK Handling: now  63.9, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+   -> work on Reactions
+Row 433 (GK): OVR 63 (model 64.0), lambda=30.0, weighted CV RMSE=2.72
+              Reactions: now  62.0, +0.524 OVR/pt, +10 pts -> +5.24 OVR
+         GK Positioning: now  64.4, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+            GK Handling: now  63.9, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+   -> work on Reactions
+Row 443 (GK): OVR 54 (model 54.2), lambda=30.0, weighted CV RMSE=2.89
+              Reactions: now  45.0, +0.521 OVR/pt, +10 pts -> +5.21 OVR
+              GK Diving: now  65.9, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+            GK Handling: now  63.9, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+   -> work on Reactions
+Row 466 (GK): OVR 68 (model 67.6), lambda=30.0, weighted CV RMSE=2.65
+              Reactions: now  69.0, +0.556 OVR/pt, +10 pts -> +5.56 OVR
+         GK Positioning: now  64.4, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+            GK Reflexes: now  66.7, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+   -> work on Reactions
+Row 477 (outfield): OVR 65 (model 65.4), lambda=300.0, weighted CV RMSE=2.50
+              Reactions: now  65.0, +0.159 OVR/pt, +10 pts -> +1.59 OVR
+                Stamina: now  68.0, +0.125 OVR/pt, +10 pts -> +1.25 OVR
+           Ball Control: now  64.0, +0.096 OVR/pt, +10 pts -> +0.96 OVR
+   -> work on Reactions
+Row 501 (GK): OVR 55 (model 59.3), lambda=30.0, weighted CV RMSE=2.85
+              Reactions: now  55.0, +0.534 OVR/pt, +10 pts -> +5.34 OVR
+              GK Diving: now  65.9, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+            GK Handling: now  63.9, -0.000 OVR/pt, +10 pts -> +0.00 OVR
+   -> work on Reactions
+Row 899 (GK): OVR 58 (model 53.9), lambda=100.0, weighted CV RMSE=2.81
+              Reactions: now  41.0, +0.458 OVR/pt, +10 pts -> +4.58 OVR
+             GK Kicking: now  63.0, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+              GK Diving: now  65.9, +0.000 OVR/pt, +10 pts -> +0.00 OVR
+   -> work on Reactions
+
+Advice (one stat per youngster):
+  row 8: Reactions
+  row 263: Reactions
+  row 311: Reactions
+  row 398: Reactions
+  row 433: Reactions
+  row 443: Reactions
+  row 466: Reactions
+  row 477: Reactions
+  row 501: Reactions
+  row 899: Reactions
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}

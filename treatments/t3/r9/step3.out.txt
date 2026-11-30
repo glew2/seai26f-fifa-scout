@@ -1,0 +1,28 @@
+Skill-move levels in the pool (free column):
+  1 star(s): 126 players
+  2 star(s): 470 players
+  3 star(s): 341 players
+  4 star(s): 62 players
+  5 star(s): 1 players
+Labels allocated per level: {1: 13, 2: 12, 3: 12, 4: 12, 5: 1}
+
+Labelled 50 players (budget 50).
+
+Mean OVR by skill-move level (labelled sample):
+stars   n   mean    sd  min  max
+    1  13   66.8   6.7   50   74
+    2  12   65.4   4.7   56   73
+    3  12   69.2   6.7   54   77
+    4  12   76.2   6.0   65   85
+    5   1   86.0   0.0   86   86
+
+Spearman rho (skill moves vs OVR): +0.523
+  permutation p (one-sided, rho>0): 0.0002; two-sided: 0.0002
+  bootstrap 95% CI for rho: [+0.314, +0.695]
+Mean OVR, 4-5 stars minus 1-2 stars: +10.9 points (95% CI [+7.2, +14.6])
+
+Side check: OVR on skill moves + face stats, standardized skill-moves coefficient = +1.49 OVR per SD
+  (descriptive only; it shows how much of the link is general ability)
+
+Answer: YES - players with more skill moves have higher ratings, and the trend is statistically reliable.
+{"verdict": "yes"}

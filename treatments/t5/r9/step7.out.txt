@@ -1,0 +1,28 @@
+seed labels from k-means: 25 (spent=25)
+
+models (on seed labels):
+  OVR+: ridge lambda=1 LOO MAE=1.413 (guess-the-mean MAE=5.050)
+  Age-: ridge lambda=3 LOO MAE=3.479 (guess-the-mean MAE=3.783)
+
+front-directed labelling:
+  round 1: bought 5 labels (spent=30)
+  round 2: bought 5 labels (spent=35)
+  round 3: bought 5 labels (spent=40)
+  round 4: bought 1 labels (spent=41)
+  round 5: bought 2 labels (spent=43)
+  round 6: bought 1 labels (spent=44)
+  round 7: bought 5 labels (spent=49)
+  round 8: bought 1 labels (spent=50)
+
+Best trade-offs between rating and youth (50 labelled players, spent=50):
+no listed player is beaten on both OVR and Age by any other labelled player
+   row   OVR   Age
+   417    89    32
+    96    88    26
+   109    80    25
+    14    78    23
+   386    75    22
+   698    74    20
+   293    69    18
+   890    55    17
+{"front": [417, 96, 109, 14, 386, 698, 293, 890]}

@@ -1,0 +1,7 @@
+Labelled 50 players (40 for our method, 10 for random picks).
+   group  mean OVR  mean Age  mean score
+  method      78.7      24.1        1.40
+  random      68.9      24.6        0.09
+One-sided Mann-Whitney p = 0.0050
+Our method beats random picking.
+{"verdict": "yes", "picks": [294, 728, 253, 393, 363, 109, 536, 246, 843, 15]}

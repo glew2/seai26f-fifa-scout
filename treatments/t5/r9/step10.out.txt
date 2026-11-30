@@ -1,0 +1,37 @@
+random baseline: labelled 20 random players (spent=20)
+
+scouting method (model-guided labelling):
+  round 1: OVR model ridge 3 (MAE 2.07 vs mean 5.64), Age model ridge 1 (MAE 2.75 vs mean 4.48)
+           bought 10 labels (spent=30)
+  round 2: OVR model ridge 3 (MAE 1.78 vs mean 4.95), Age model ridge 3 (MAE 2.58 vs mean 3.83)
+           bought 10 labels (spent=40)
+  round 3: OVR model ridge 3 (MAE 1.99 vs mean 4.57), Age model ridge 10 (MAE 2.61 vs mean 3.44)
+           bought 10 labels (spent=50)
+
+our method's 10 picks (best by true d2h; lower is better):
+rank    row   OVR   Age    d2h  found by
+   1    588    77    21  0.167  method
+   2    432    74    19  0.193  random
+   3    698    74    20  0.204  method
+   4    743    74    20  0.204  method
+   5     14    78    23  0.218  method
+   6    386    75    22  0.228  method
+   7    826    76    23  0.242  method
+   8    950    75    23  0.257  method
+   9    141    73    22  0.264  method
+  10    971    70    18  0.283  method
+
+head to head (true labels):
+  random players         n=20  d2h median 0.463 mean 0.494 | OVR mean  67.0 | Age mean 24.6
+                         vs random: cohen 0.00 cliffs 0.00 ks 0.00 -> same (noise)
+  players method looked at n=30  d2h median 0.382 mean 0.365 | OVR mean  71.1 | Age mean 24.1
+                         vs random: cohen 1.12 cliffs 0.57 ks 1.73 -> a real difference
+  method's 10 picks      n=10  d2h median 0.223 mean 0.226 | OVR mean  74.6 | Age mean 21.1
+                         vs random: cohen 2.51 cliffs 0.92 ks 2.45 -> a real difference
+
+random teams of 10 matching our picks' mean d2h: 0 of 2000 (p = 0.0005)
+
+looked-at players better than random? yes
+Answer: yes - our method finds clearly better (higher rated, younger) players than random picking.
+(labels spent=50: 20 random, 30 by the method)
+{"verdict": "yes", "picks": [588, 432, 698, 743, 14, 386, 826, 950, 141, 971]}

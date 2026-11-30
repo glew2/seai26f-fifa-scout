@@ -1,0 +1,22 @@
+fitted 42 column models on 1000 scout rows (labels spent=0)
+cutoff = 14.02 (99th percentile of scout-row inconsistency, min 5)
+
+10 of 100 reports look like data entry errors (most suspicious first):
+report    score  why
+    27   721.56  Sprint Speed=690 (want 0..100)
+     1   702.41  PAS=670 (want 0..100)
+     4   363.11  Sliding Tackle=760 (want 0..100)
+    94   291.13  PHY=-76 (want 0..100)
+     7   201.91  Composure=580 (want 0..100)
+    74   125.18  Balance=-82 (want 0..100)
+    73   116.92  Heading Accuracy=-11 (want 0..100)
+    49    97.09  Dribbling=59 but the other stats suggest about -39 (97.1 sd off)
+    61    37.02  Finishing=47 but the other stats suggest about 8 (37.0 sd off)
+    86    16.93  Finishing=5 but the other stats suggest about 23 (16.9 sd off)
+
+next most unusual reports (below the cutoff, for reference):
+    83    15.76  Strength=78, expected ~60
+    76    15.25  Strength=80, expected ~63
+    11    14.38  Short Passing=44, expected ~21
+(labels spent=0)
+{"suspects": [27, 1, 4, 94, 7, 74, 73, 49, 61, 86]}

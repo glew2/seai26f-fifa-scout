@@ -1,0 +1,14 @@
+Labelled 50 players; OVR model CV mean abs error 1.89.
+Train the stat whose realistic gain (up to +1 SD, capped at the best seen) lifts predicted OVR+ most.
+  row  pred OVR              work on  +points  OVR gain
+    8      62.5            Reactions      9.0      2.39
+  263      60.7            Reactions      9.0      2.39
+  311      73.3            Reactions      9.0      2.39
+  398      63.8            Reactions      9.0      2.39
+  433      60.0            Reactions      9.0      2.39
+  443      52.0            Reactions      9.0      2.39
+  466      66.6            Reactions      9.0      2.39
+  477      68.3            Reactions      9.0      2.39
+  501      57.1            Reactions      9.0      2.39
+  899      56.4            Reactions      9.0      2.39
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Reactions"}}

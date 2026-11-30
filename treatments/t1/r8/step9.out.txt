@@ -1,0 +1,38 @@
+Which new reports look like data entry errors?
+Checked 100 reports against 1000 players from scout1000.csv (no labels bought).
+Each column is predicted from the rest of the row; 'units' measure the
+miss against normal misses in the known file. Bar: 6.5 units (rarely reached by known players).
+
+ row  units compared with why
+   1  592.4 keeper        PAS = 670 (stats run 1-99)
+                          PAS = 670, expected about 78 (592.4 units off)
+                          GK Kicking = 63.0215, expected about 356 (293.2 units off)
+   4  249.0 outfield      Sliding Tackle = 760 (stats run 1-99)
+                          Sliding Tackle = 760, expected about 75 (249.0 units off)
+                          Standing Tackle = 78, expected about 229 (95.4 units off)
+  27  247.3 keeper        Sprint Speed = 690 (stats run 1-99)
+                          DEF = 65, expected about 312 (247.3 units off)
+                          Sprint Speed = 690, expected about 96 (239.7 units off)
+  94  139.2 keeper        PHY = -76 (stats run 1-99)
+                          PHY = -76, expected about 63 (139.2 units off)
+                          GK Positioning = 64.3932, expected about -38 (102.7 units off)
+  49   60.9 keeper        DRI = 5, expected about 66 (60.9 units off)
+                          DEF = 17, expected about 65 (47.6 units off)
+   7   58.3 keeper        Composure = 580 (stats run 1-99)
+                          Composure = 580, expected about 66 (58.3 units off)
+                          SHO = 38, expected about 65 (27.4 units off)
+  74   27.8 outfield      Balance = -82 (stats run 1-99)
+                          Balance = -82, expected about 77 (27.8 units off)
+                          Dribbling = 77, expected about 93 (16.1 units off)
+  36   19.4 outfield      Crossing = 4, expected about 44 (19.4 units off)
+                          Short Passing = 58, expected about 71 (12.2 units off)
+  61   18.6 keeper        Finishing = 47, expected about 10 (18.6 units off)
+                          Curve = 34, expected about 10 (10.8 units off)
+  73   12.9 keeper        Heading Accuracy = -11 (stats run 1-99)
+                          Jumping = 45, expected about 32 (12.9 units off)
+                          Heading Accuracy = -11, expected about 14 (12.2 units off)
+
+Flagged 10 of 100 reports. These are checks, not
+proof: a truly unusual player can look like a typo, so confirm each one
+against the original scouting notes before correcting anything.
+{"suspects": [1, 4, 27, 94, 49, 7, 74, 36, 61, 73]}

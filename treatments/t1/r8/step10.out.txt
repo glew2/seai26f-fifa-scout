@@ -1,0 +1,30 @@
+Does the scouting method beat picking players at random?
+Bought 50 labels: 20 chosen at random, 30 chosen by the method.
+Score: high rating and young age, equal weight, 0..1 (higher is better).
+
+group                   players  mean OVR  mean age   score
+random picks                 20      65.4      25.4   0.413
+method picks                 30      78.3      26.5   0.605
+
+Method minus random, mean score: +0.191 (95% interval +0.117 to +0.260)
+Method buys scoring above the best random pick: 15 of 30
+Method's top 10: mean score 0.717; random teams of 10 reach that 0.0% of the time.
+
+The method's 10 best picks (verified values):
+rank   row   OVR   age  score
+   1   926    81    22  0.792
+   2   588    77    21  0.745
+   3    14    78    23  0.721
+   4   763    78    23  0.721
+   5    21    82    25  0.711
+   6   432    74    19  0.706
+   7   698    74    20  0.699
+   8   469    78    24  0.695
+   9   109    80    25  0.691
+  10   826    76    23  0.689
+
+Answer: yes. Players chosen by the method score clearly higher than
+players chosen at random (the whole 95% interval is above zero).
+Both groups come from one run with small samples; the method also learned
+from the random picks, so it is 'random start + model', not model alone.
+{"verdict": "yes", "picks": [926, 588, 14, 763, 21, 432, 698, 469, 109, 826]}

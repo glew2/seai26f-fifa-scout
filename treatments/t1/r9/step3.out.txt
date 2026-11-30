@@ -1,0 +1,27 @@
+Loaded 1000 players.
+
+Pool size per skill-move level:
+  1 stars: 126
+  2 stars: 470
+  3 stars: 341
+  4 stars: 62
+  5 stars: 1
+
+(Free context) Spearman(skill moves, face-stat mean) over pool: 0.368
+
+Labels used: 50 / 50
+
+stars  pool labelled  mean OVR     sd
+    1   126       13     62.69   7.73
+    2   470       12     62.50   6.71
+    3   341       12     65.58   5.32
+    4    62       12     76.17   7.03
+    5     1        1     86.00   0.00
+
+Spearman rho (skill moves vs OVR): 0.557
+Permutation p-value (one-sided, 5000 perms): 0.0002
+Weighted slope: +3.50 OVR per extra star (95% bootstrap CI +1.65 to +5.45)
+Pool-weighted mean OVR: <=2 stars 62.54, >=4 stars 76.32
+
+Answer: Yes - players with more skill moves have clearly higher ratings.
+{"verdict": "yes"}

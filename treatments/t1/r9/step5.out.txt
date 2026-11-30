@@ -1,0 +1,21 @@
+Loaded 1000 players with 42 free columns.
+Labels used: 50 / 50
+OVR model: lambda=10.0, 5-fold CV RMSE=2.85 (label sd 7.76)
+Low-rated group: 250 players with predicted OVR <= 62.5; 14 labelled players with OVR <= 61.0 (their mean OVR 56.9 vs overall 66.2).
+
+                stat  gap(sd)  labGap    rho  ridgeDef   blame
+           Reactions    -1.55   -1.14   0.92     -2.19   1.432
+           Composure    -1.37   -1.02   0.81     -1.42   1.113
+                 DRI    -1.14   -0.99   0.79     -1.15   0.907
+                 PAS    -1.15   -0.88   0.78     -0.87   0.897
+       Short Passing    -1.11   -0.64   0.69     -0.37   0.769
+          Shot Power    -1.09   -0.77   0.63     -0.40   0.688
+        Long Passing    -1.08   -0.66   0.60     -0.00   0.646
+              Vision    -0.98   -0.74   0.65      0.35   0.635
+        Ball Control    -0.99   -0.53   0.62     -0.38   0.614
+             Jumping    -1.17   -0.64   0.49     -0.70   0.572
+                 SHO    -0.75   -0.70   0.67     -0.32   0.502
+          Long Shots    -0.91   -0.48   0.49      0.31   0.447
+
+Low-rated players are mainly held back by weak Reactions, Composure, DRI: they sit well below the rest of the pool on these stats, and these stats track OVR most closely among labelled players.
+{"stats": ["Reactions", "Composure", "DRI"]}
