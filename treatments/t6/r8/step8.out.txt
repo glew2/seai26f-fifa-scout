@@ -1,0 +1,47 @@
+Labels bought: 50 of 50 (all via step 2)
+Each stat is raised by up to 10 points, one at a time.
+
+Player 8 (outfield, guessed OVR 60.7): work on Reactions
+    Reactions            62 -> 72  guessed OVR +1.82
+    Ball Control         59 -> 69  guessed OVR +1.51
+    Stamina              66 -> 76  guessed OVR +0.87
+Player 263 (outfield, guessed OVR 59.6): work on Reactions
+    Reactions            55 -> 65  guessed OVR +1.84
+    Ball Control         58 -> 68  guessed OVR +1.13
+    Stamina              58 -> 68  guessed OVR +0.71
+Player 311 (outfield, guessed OVR 71.4): work on Reactions
+    Reactions            75 -> 85  guessed OVR +1.29
+    Ball Control         75 -> 85  guessed OVR +1.01
+    Composure            56 -> 66  guessed OVR +0.75
+Player 398 (outfield, guessed OVR 62.2): work on Reactions
+    Reactions            61 -> 71  guessed OVR +2.12
+    Ball Control         60 -> 70  guessed OVR +1.42
+    Stamina              62 -> 72  guessed OVR +1.06
+Player 433 (outfield, guessed OVR 63.9): work on Reactions
+    Reactions            62 -> 72  guessed OVR +1.54
+    Ball Control         68 -> 78  guessed OVR +1.36
+    Sprint Speed         69 -> 79  guessed OVR +0.81
+Player 443 (outfield, guessed OVR 52.6): work on Reactions
+    Reactions            45 -> 55  guessed OVR +1.36
+    Ball Control         33 -> 43  guessed OVR +0.80
+    Heading Accuracy     53 -> 63  guessed OVR +0.70
+Player 466 (outfield, guessed OVR 66.4): work on Reactions
+    Reactions            69 -> 79  guessed OVR +1.60
+    Ball Control         72 -> 82  guessed OVR +1.27
+    Short Passing        69 -> 79  guessed OVR +0.91
+Player 477 (outfield, guessed OVR 65.0): work on Reactions
+    Reactions            65 -> 75  guessed OVR +1.71
+    Ball Control         64 -> 74  guessed OVR +1.61
+    Short Passing        64 -> 74  guessed OVR +0.95
+Player 501 (outfield, guessed OVR 56.1): work on Reactions
+    Reactions            55 -> 65  guessed OVR +1.82
+    Ball Control         44 -> 54  guessed OVR +0.79
+    Heading Accuracy     52 -> 62  guessed OVR +0.71
+Player 899 (outfield, guessed OVR 59.1): work on Ball Control
+    Ball Control         63 -> 73  guessed OVR +1.59
+    Reactions            41 -> 51  guessed OVR +1.27
+    Dribbling            64 -> 74  guessed OVR +0.82
+
+These are model estimates from 50 labelled players. They show which
+stats go with higher ratings, not proof of what training will do.
+{"advice": {"8": "Reactions", "263": "Reactions", "311": "Reactions", "398": "Reactions", "433": "Reactions", "443": "Reactions", "466": "Reactions", "477": "Reactions", "501": "Reactions", "899": "Ball Control"}}
