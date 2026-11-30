@@ -1,0 +1,206 @@
+Labels bought: 50 of 50 (all from scout1000, via step 1)
+Flag a report if its guessed d2h <= 0.499 (0 = ideal young star)
+
+report   0  guessed d2h 0.612  pass
+report   1  guessed d2h 0.647  pass
+report   2  guessed d2h 0.687  pass
+report   3  guessed d2h 0.619  pass
+report   4  guessed d2h 0.626  pass
+report   5  guessed d2h 0.658  pass
+report   6  guessed d2h 0.552  pass
+report   7  guessed d2h 0.605  pass
+report   8  guessed d2h 0.645  pass
+report   9  guessed d2h 0.610  pass
+report  10  guessed d2h 0.607  pass
+report  11  guessed d2h 0.694  pass
+report  12  guessed d2h 0.650  pass
+report  13  guessed d2h 0.624  pass
+report  14  guessed d2h 0.599  pass
+report  15  guessed d2h 0.529  pass
+report  16  guessed d2h 0.594  pass
+report  17  guessed d2h 0.681  pass
+report  18  guessed d2h 0.585  pass
+report  19  guessed d2h 0.581  pass
+report  20  guessed d2h 0.606  pass
+report  21  guessed d2h 0.590  pass
+report  22  guessed d2h 0.620  pass
+report  23  guessed d2h 0.607  pass
+report  24  guessed d2h 0.652  pass
+report  25  guessed d2h 0.607  pass
+report  26  guessed d2h 0.581  pass
+report  27  guessed d2h 0.653  pass
+report  28  guessed d2h 0.595  pass
+report  29  guessed d2h 0.614  pass
+report  30  guessed d2h 0.615  pass
+report  31  guessed d2h 0.602  pass
+report  32  guessed d2h 0.588  pass
+report  33  guessed d2h 0.522  pass
+report  34  guessed d2h 0.603  pass
+report  35  guessed d2h 0.582  pass
+report  36  guessed d2h 0.566  pass
+report  37  guessed d2h 0.618  pass
+report  38  guessed d2h 0.601  pass
+report  39  guessed d2h 0.685  pass
+report  40  guessed d2h 0.521  pass
+report  41  guessed d2h 0.592  pass
+report  42  guessed d2h 0.620  pass
+report  43  guessed d2h 0.622  pass
+report  44  guessed d2h 0.467  LOOK CLOSER
+report  45  guessed d2h 0.550  pass
+report  46  guessed d2h 0.400  LOOK CLOSER
+report  47  guessed d2h 0.522  pass
+report  48  guessed d2h 0.502  pass
+report  49  guessed d2h 0.601  pass
+report  50  guessed d2h 0.655  pass
+report  51  guessed d2h 0.475  LOOK CLOSER
+report  52  guessed d2h 0.581  pass
+report  53  guessed d2h 0.636  pass
+report  54  guessed d2h 0.543  pass
+report  55  guessed d2h 0.616  pass
+report  56  guessed d2h 0.526  pass
+report  57  guessed d2h 0.651  pass
+report  58  guessed d2h 0.654  pass
+report  59  guessed d2h 0.667  pass
+report  60  guessed d2h 0.516  pass
+report  61  guessed d2h 0.558  pass
+report  62  guessed d2h 0.592  pass
+report  63  guessed d2h 0.683  pass
+report  64  guessed d2h 0.518  pass
+report  65  guessed d2h 0.536  pass
+report  66  guessed d2h 0.650  pass
+report  67  guessed d2h 0.572  pass
+report  68  guessed d2h 0.524  pass
+report  69  guessed d2h 0.683  pass
+report  70  guessed d2h 0.598  pass
+report  71  guessed d2h 0.627  pass
+report  72  guessed d2h 0.593  pass
+report  73  guessed d2h 0.595  pass
+report  74  guessed d2h 0.647  pass
+report  75  guessed d2h 0.544  pass
+report  76  guessed d2h 0.354  LOOK CLOSER
+report  77  guessed d2h 0.534  pass
+report  78  guessed d2h 0.539  pass
+report  79  guessed d2h 0.560  pass
+report  80  guessed d2h 0.560  pass
+report  81  guessed d2h 0.590  pass
+report  82  guessed d2h 0.585  pass
+report  83  guessed d2h 0.568  pass
+report  84  guessed d2h 0.667  pass
+report  85  guessed d2h 0.467  LOOK CLOSER
+report  86  guessed d2h 0.536  pass
+report  87  guessed d2h 0.466  LOOK CLOSER
+report  88  guessed d2h 0.563  pass
+report  89  guessed d2h 0.548  pass
+report  90  guessed d2h 0.574  pass
+report  91  guessed d2h 0.642  pass
+report  92  guessed d2h 0.685  pass
+report  93  guessed d2h 0.609  pass
+report  94  guessed d2h 0.667  pass
+report  95  guessed d2h 0.683  pass
+report  96  guessed d2h 0.564  pass
+report  97  guessed d2h 0.618  pass
+report  98  guessed d2h 0.604  pass
+report  99  guessed d2h 0.570  pass
+report 100  guessed d2h 0.640  pass
+report 101  guessed d2h 0.623  pass
+report 102  guessed d2h 0.634  pass
+report 103  guessed d2h 0.633  pass
+report 104  guessed d2h 0.650  pass
+report 105  guessed d2h 0.603  pass
+report 106  guessed d2h 0.656  pass
+report 107  guessed d2h 0.622  pass
+report 108  guessed d2h 0.570  pass
+report 109  guessed d2h 0.521  pass
+report 110  guessed d2h 0.610  pass
+report 111  guessed d2h 0.623  pass
+report 112  guessed d2h 0.496  LOOK CLOSER
+report 113  guessed d2h 0.573  pass
+report 114  guessed d2h 0.572  pass
+report 115  guessed d2h 0.442  LOOK CLOSER
+report 116  guessed d2h 0.633  pass
+report 117  guessed d2h 0.570  pass
+report 118  guessed d2h 0.659  pass
+report 119  guessed d2h 0.596  pass
+report 120  guessed d2h 0.524  pass
+report 121  guessed d2h 0.478  LOOK CLOSER
+report 122  guessed d2h 0.568  pass
+report 123  guessed d2h 0.592  pass
+report 124  guessed d2h 0.537  pass
+report 125  guessed d2h 0.601  pass
+report 126  guessed d2h 0.652  pass
+report 127  guessed d2h 0.525  pass
+report 128  guessed d2h 0.618  pass
+report 129  guessed d2h 0.647  pass
+report 130  guessed d2h 0.622  pass
+report 131  guessed d2h 0.683  pass
+report 132  guessed d2h 0.651  pass
+report 133  guessed d2h 0.553  pass
+report 134  guessed d2h 0.476  LOOK CLOSER
+report 135  guessed d2h 0.517  pass
+report 136  guessed d2h 0.536  pass
+report 137  guessed d2h 0.478  LOOK CLOSER
+report 138  guessed d2h 0.656  pass
+report 139  guessed d2h 0.520  pass
+report 140  guessed d2h 0.526  pass
+report 141  guessed d2h 0.558  pass
+report 142  guessed d2h 0.474  LOOK CLOSER
+report 143  guessed d2h 0.657  pass
+report 144  guessed d2h 0.688  pass
+report 145  guessed d2h 0.451  LOOK CLOSER
+report 146  guessed d2h 0.612  pass
+report 147  guessed d2h 0.636  pass
+report 148  guessed d2h 0.614  pass
+report 149  guessed d2h 0.722  pass
+report 150  guessed d2h 0.657  pass
+report 151  guessed d2h 0.457  LOOK CLOSER
+report 152  guessed d2h 0.657  pass
+report 153  guessed d2h 0.556  pass
+report 154  guessed d2h 0.463  LOOK CLOSER
+report 155  guessed d2h 0.484  LOOK CLOSER
+report 156  guessed d2h 0.488  LOOK CLOSER
+report 157  guessed d2h 0.453  LOOK CLOSER
+report 158  guessed d2h 0.706  pass
+report 159  guessed d2h 0.658  pass
+report 160  guessed d2h 0.632  pass
+report 161  guessed d2h 0.655  pass
+report 162  guessed d2h 0.489  LOOK CLOSER
+report 163  guessed d2h 0.662  pass
+report 164  guessed d2h 0.654  pass
+report 165  guessed d2h 0.610  pass
+report 166  guessed d2h 0.487  LOOK CLOSER
+report 167  guessed d2h 0.636  pass
+report 168  guessed d2h 0.647  pass
+report 169  guessed d2h 0.595  pass
+report 170  guessed d2h 0.592  pass
+report 171  guessed d2h 0.504  pass
+report 172  guessed d2h 0.617  pass
+report 173  guessed d2h 0.490  LOOK CLOSER
+report 174  guessed d2h 0.622  pass
+report 175  guessed d2h 0.520  pass
+report 176  guessed d2h 0.626  pass
+report 177  guessed d2h 0.650  pass
+report 178  guessed d2h 0.588  pass
+report 179  guessed d2h 0.619  pass
+report 180  guessed d2h 0.669  pass
+report 181  guessed d2h 0.515  pass
+report 182  guessed d2h 0.521  pass
+report 183  guessed d2h 0.586  pass
+report 184  guessed d2h 0.592  pass
+report 185  guessed d2h 0.645  pass
+report 186  guessed d2h 0.543  pass
+report 187  guessed d2h 0.622  pass
+report 188  guessed d2h 0.553  pass
+report 189  guessed d2h 0.632  pass
+report 190  guessed d2h 0.545  pass
+report 191  guessed d2h 0.556  pass
+report 192  guessed d2h 0.581  pass
+report 193  guessed d2h 0.660  pass
+report 194  guessed d2h 0.608  pass
+report 195  guessed d2h 0.534  pass
+report 196  guessed d2h 0.608  pass
+report 197  guessed d2h 0.530  pass
+report 198  guessed d2h 0.669  pass
+report 199  guessed d2h 0.546  pass
+
+Flagged 21 of 200 reports.
+{"flagged": [44, 46, 51, 76, 85, 87, 112, 115, 121, 134, 137, 142, 145, 151, 154, 155, 156, 157, 162, 166, 173]}
