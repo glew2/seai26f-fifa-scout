@@ -1,0 +1,30 @@
+Does our scouting method beat just picking players at random?
+Labels bought: 49 of 1000 players (25 per side; shared players cost once).
+
+Best 10 of each side    mean OVR  mean age  mean distance to ideal (0=best)
+our method                  62.1      21.2      0.569
+random picking              68.1      22.6      0.417
+
+All 25 of each side
+our method                  58.4      22.4      0.653
+random picking              66.3      24.8      0.556
+
+A player we chose beats a random one 29% of the time (50% = no better).
+Chance of a top-10 lead this large from luck alone: p = 0.9964.
+
+our picks:  row  OVR  age  distance
+            132   64   21     0.473
+            669   65   23     0.477
+            105   61   19     0.559
+            271   61   20     0.564
+            623   63   24     0.575
+            446   60   19     0.586
+            913   60   20     0.590
+            279   72   29     0.595
+            871   58   19     0.628
+            161   57   18     0.642
+
+Answer: no. This race does not show that our method is reliably better than random.
+This is one race with one random draw, on this file and for this goal
+(high OVR, young). It does not test the other tools built in earlier steps.
+{"verdict": "no", "picks": [132, 669, 105, 271, 623, 446, 913, 279, 871, 161]}
