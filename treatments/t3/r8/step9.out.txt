@@ -1,0 +1,19 @@
+Checked 100 reports against 1000 reference players (no labels used).
+Misfit = miss divided by the usual miss for that stat. Warning level: 5.5.
+
+rank  row  misfit      what looks wrong
+   1    1  impossible  impossible value: PAS = 670
+   2   94  impossible  impossible value: PHY = -76
+   3    4  impossible  impossible value: Sliding Tackle = 760
+   4    7  impossible  impossible value: Composure = 580
+   5   27  impossible  impossible value: Sprint Speed = 690
+   6   73  impossible  impossible value: Heading Accuracy = -11
+   7   74  impossible  impossible value: Balance = -82
+   8   49  60.8        Ball Control is 61, other stats suggest about -24
+   9   61  15.6        Finishing is 47, other stats suggest about 10
+  10   36  11.9        Crossing is 4, other stats suggest about 46
+
+Reports with at least one missing or unreadable stat: 0.
+These are suspects to verify against the source, not proven errors. A rare but real
+player can look odd, and small typos can go unnoticed. The named stat is a best guess.
+{"suspects": [1, 94, 4, 7, 27, 73, 74, 49, 61, 36]}
