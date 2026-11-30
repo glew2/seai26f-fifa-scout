@@ -1,0 +1,23 @@
+Loaded 1000 players, 42 free columns from C:\Users\glewi\development\CSC491\fifa-scout\data\scout1000.csv
+Seed labels bought: 25
+Active iter 1: labelled [427, 950, 124, 879, 873]
+Active iter 2: labelled [386, 430, 246, 891, 330]
+Active iter 3: labelled [838, 707, 380, 868, 813]
+Active iter 4: labelled [314, 251, 277, 917, 678]
+Active iter 5: labelled [724, 803, 683, 698, 974]
+Labels spent: 50 / 50; OVR 54-85, Age 19-37
+Future stars (best 10% of pool by d2h <= 0.394): 101 players; mean OVR 73.1, mean age 24.6
+Searching 1371 candidate conditions (rules up to 3 conditions, coverage >= 20)
+  best 1-condition rule: F0.5 = 0.335
+  best 2-condition rule: F0.5 = 0.476
+  best 3-condition rule: F0.5 = 0.586
+
+Rule of thumb - a player is a likely future star if ALL hold:
+  Sprint Speed >= 73
+  Reactions >= 70
+  Weak foot <= 3
+On the pool: flags 58 players, 39 are stars -> precision 67% (base rate 10%, lift 6.7x), recall 39%
+Flagged players: mean OVR 75.3, mean age 25.8 (pool: 66.7, 25.3)
+Check on bought labels: rule flags 8 of 50 labelled players; 7 of them are true stars (labelled stars: 20)
+  flagged labelled: true mean OVR 77.5, age 25.0; others: OVR 69.3, age 25.6
+{"rule": [["Sprint Speed", ">=", 73], ["Reactions", ">=", 70], ["Weak foot", "<=", 3]]}
