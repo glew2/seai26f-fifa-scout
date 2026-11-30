@@ -1,0 +1,321 @@
+Labelled 50 players from the pool.
+Worth a look = good chance of being age <= 23 with OVR at least 3 above typical for his age.
+Flag when that chance is at least 16% (the top 15% or so of the known pool).
+Typical guessing error (leave-one-out): OVR 0.7 points, age 3.5 years.
+Rough check on 50 labelled players: 3 really qualified; the rule flagged 8, of which 2 qualified.
+A flag means 'go and check', not 'confirmed'. Unflagged players can still be good.
+
+report  guessed age  guessed OVR  chance  decision
+     0           24           61      0%  pass
+     1           26           71     32%  LOOK
+     2           25           59      0%  pass
+     3           23           53      0%  pass
+     4           25           63      0%  pass
+     5           25           62      0%  pass
+     6           25           66      0%  pass
+     7           26           65      0%  pass
+     8           22           50      0%  pass
+     9           27           68      4%  pass
+    10           24           61      0%  pass
+    11           27           64      0%  pass
+    12           23           55      0%  pass
+    13           26           66      0%  pass
+    14           26           65      0%  pass
+    15           27           76     27%  LOOK
+    16           25           67      1%  pass
+    17           26           66      0%  pass
+    18           27           70     20%  LOOK
+    19           26           69     19%  LOOK
+    20           25           68      4%  pass
+    21           26           69     19%  LOOK
+    22           25           68      4%  pass
+    23           25           63      0%  pass
+    24           26           67      0%  pass
+    25           27           65      0%  pass
+    26           27           68      6%  pass
+    27           25           60      0%  pass
+    28           28           69      7%  pass
+    29           28           65      0%  pass
+    30           27           71     29%  LOOK
+    31           24           61      0%  pass
+    32           27           70     24%  LOOK
+    33           30           71      2%  pass
+    34           23           56      0%  pass
+    35           26           64      0%  pass
+    36           27           71     26%  LOOK
+    37           27           66      0%  pass
+    38           28           71     15%  pass
+    39           25           59      0%  pass
+    40           31           74      0%  pass
+    41           24           60      0%  pass
+    42           23           56      0%  pass
+    43           23           50      0%  pass
+    44           28           80     12%  pass
+    45           27           71     24%  LOOK
+    46           29           82      8%  pass
+    47           30           75      1%  pass
+    48           29           78      3%  pass
+    49           27           73     19%  LOOK
+    50           25           65      0%  pass
+    51           27           70     23%  LOOK
+    52           26           69     18%  LOOK
+    53           23           54      0%  pass
+    54           27           71     21%  LOOK
+    55           23           56      0%  pass
+    56           27           75     26%  LOOK
+    57           26           69     10%  pass
+    58           25           68      4%  pass
+    59           27           61      0%  pass
+    60           30           82      1%  pass
+    61           28           73     15%  pass
+    62           26           64      0%  pass
+    63           25           62      0%  pass
+    64           28           76     13%  pass
+    65           28           73     15%  pass
+    66           26           65      0%  pass
+    67           27           69     10%  pass
+    68           31           78      0%  pass
+    69           26           62      0%  pass
+    70           27           68      5%  pass
+    71           25           63      0%  pass
+    72           27           68      4%  pass
+    73           24           60      0%  pass
+    74           22           47      0%  pass
+    75           27           73     23%  LOOK
+    76           28           80     13%  pass
+    77           27           73     22%  LOOK
+    78           29           68      1%  pass
+    79           27           71     19%  LOOK
+    80           25           68      8%  pass
+    81           27           68      5%  pass
+    82           28           69      4%  pass
+    83           28           75     14%  pass
+    84           26           60      0%  pass
+    85           27           74     20%  LOOK
+    86           27           72     19%  LOOK
+    87           28           74     11%  pass
+    88           24           64      0%  pass
+    89           28           77     16%  pass
+    90           27           73     19%  LOOK
+    91           27           68      4%  pass
+    92           28           66      0%  pass
+    93           25           64      0%  pass
+    94           26           65      0%  pass
+    95           25           60      0%  pass
+    96           25           67      0%  pass
+    97           25           66      0%  pass
+    98           25           62      0%  pass
+    99           27           72     24%  LOOK
+   100           23           57      0%  pass
+   101           24           60      0%  pass
+   102           26           64      0%  pass
+   103           22           47      0%  pass
+   104           25           65      0%  pass
+   105           26           67      0%  pass
+   106           23           56      0%  pass
+   107           23           55      0%  pass
+   108           26           73     33%  LOOK
+   109           31           79      0%  pass
+   110           27           69     11%  pass
+   111           23           54      0%  pass
+   112           27           76     20%  LOOK
+   113           25           67      2%  pass
+   114           27           71     20%  LOOK
+   115           27           73     28%  LOOK
+   116           23           54      0%  pass
+   117           26           71     31%  LOOK
+   118           23           51      0%  pass
+   119           27           71     26%  LOOK
+   120           26           70     36%  LOOK
+   121           28           79      8%  pass
+   122           24           65      0%  pass
+   123           26           68      5%  pass
+   124           24           58      0%  pass
+   125           25           66      0%  pass
+   126           26           69     18%  LOOK
+   127           31           80      0%  pass
+   128           25           65      0%  pass
+   129           25           63      0%  pass
+   130           24           61      0%  pass
+   131           27           71     19%  LOOK
+   132           24           60      0%  pass
+   133           27           71     22%  LOOK
+   134           28           72     14%  pass
+   135           30           81      2%  pass
+   136           28           74     14%  pass
+   137           28           73      9%  pass
+   138           23           56      0%  pass
+   139           29           77      4%  pass
+   140           27           72     24%  LOOK
+   141           25           67      0%  pass
+   142           27           72     23%  LOOK
+   143           23           54      0%  pass
+   144           24           58      0%  pass
+   145           28           78      8%  pass
+   146           24           59      0%  pass
+   147           25           62      0%  pass
+   148           25           60      0%  pass
+   149           25           62      0%  pass
+   150           23           57      0%  pass
+   151           28           80     11%  pass
+   152           24           56      0%  pass
+   153           28           72     16%  pass
+   154           28           76     16%  pass
+   155           29           79      4%  pass
+   156           28           73     12%  pass
+   157           27           78     18%  LOOK
+   158           24           57      0%  pass
+   159           25           65      0%  pass
+   160           23           63      0%  pass
+   161           25           62      0%  pass
+   162           29           79      6%  pass
+   163           25           62      0%  pass
+   164           24           53      0%  pass
+   165           25           62      0%  pass
+   166           27           76     24%  LOOK
+   167           26           68      9%  pass
+   168           24           58      0%  pass
+   169           25           64      0%  pass
+   170           24           62      0%  pass
+   171           27           72     23%  LOOK
+   172           24           61      0%  pass
+   173           28           75     16%  pass
+   174           25           67      1%  pass
+   175           27           70     23%  LOOK
+   176           24           58      0%  pass
+   177           25           62      0%  pass
+   178           24           61      0%  pass
+   179           23           53      0%  pass
+   180           25           65      0%  pass
+   181           29           71      8%  pass
+   182           29           71      5%  pass
+   183           23           62      0%  pass
+   184           27           68      5%  pass
+   185           27           68      4%  pass
+   186           26           69     24%  LOOK
+   187           23           53      0%  pass
+   188           25           56      0%  pass
+   189           24           56      0%  pass
+   190           27           77     19%  LOOK
+   191           27           69      9%  pass
+   192           23           63      0%  pass
+   193           26           65      0%  pass
+   194           25           66      0%  pass
+   195           27           69     18%  LOOK
+   196           24           60      0%  pass
+   197           29           71      3%  pass
+   198           25           63      0%  pass
+   199           24           62      0%  pass
+
+Flagged 40 reports for a closer look.
+{"flagged": [1, 15, 18, 19, 21, 30, 32, 36, 45, 49, 51, 52, 54, 56, 75, 77, 79, 85, 86, 90, 99, 108, 112, 114, 115, 117, 119, 120, 126, 131, 133, 140, 142, 157, 166, 171, 175, 186, 190, 195]}
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:450: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k2__length_scale is close to the specified upper bound 100000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:450: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k2__length_scale is close to the specified upper bound 100000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k1__k2__sigma_0 is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k1__k2__sigma_0 is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k1__k2__sigma_0 is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\gaussian_process\kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k2__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+  warnings.warn(
