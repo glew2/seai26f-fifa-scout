@@ -1,0 +1,21 @@
+Labelled 50 players (oracle count: 50).
+Typical error guessing a left-out rating: 1.1 points.
+
+Which one stat to work on (gain from +5 points in that stat alone):
+ row position            work on            now  gain  agrees  next best
+   8 winger              Ball Control        59  +0.7     94%  Dribbling (+0.6)
+ 263 full back           Reactions           55  +0.5     47%  Ball Control (+0.5)
+ 311 striker             Finishing           79  +0.7    100%  Positioning (+0.5)
+ 398 central midfield    Short Passing       61  +0.7     79%  Ball Control (+0.7)
+ 433 winger              Ball Control        68  +0.7     94%  Dribbling (+0.6)
+ 443 centre back         Standing Tackle     63  +0.5     74%  Heading Accuracy (+0.5)
+ 466 playmaker           Short Passing       69  +0.7    100%  Ball Control (+0.6)
+ 477 winger              Ball Control        64  +0.7     95%  Dribbling (+0.6)
+ 501 centre back         Standing Tackle     55  +0.5     76%  Heading Accuracy (+0.5)
+ 899 winger              Ball Control        63  +0.7     94%  Dribbling (+0.6)
+
+'agrees' is how often the same stat won when the labels were resampled.
+Where gain and next best are close, either stat is a reasonable choice.
+Positions are inferred from the stats, and the starting stat weights are an assumption that 50 labels can only partly test.
+A gain assumes the other stats stay put. It does not say how hard a stat is to train (Reactions, for one, may be hard).
+{"advice": {"8": "Ball Control", "263": "Reactions", "311": "Finishing", "398": "Short Passing", "433": "Ball Control", "443": "Standing Tackle", "466": "Short Passing", "477": "Ball Control", "501": "Standing Tackle", "899": "Ball Control"}}
