@@ -1,0 +1,20 @@
+Which one stat should each youngster work on to raise his rating most?
+Labels bought: 50 of 1000 players.
+Gain = estimated OVR points from +5 in that stat (capped at 99).
+
+   row  position    OVR  work on (now, gain)           next best
+     8  winger       59  Dribbling          (68, +0.81)   Ball Control (+0.70)
+   263  full back    60  Sliding Tackle     (54, +0.72)   Interceptions (+0.63)
+   311  striker      75  Finishing          (79, +0.89)   Positioning (+0.64)
+   398  att. mid     59  Short Passing      (61, +0.85)   Ball Control (+0.79)
+   433  winger       63  Dribbling          (69, +0.81)   Ball Control (+0.70)
+   443  cen. back    54  Standing Tackle    (63, +0.85)   Def Awareness (+0.69)
+   466  att. mid     68  Short Passing      (69, +0.85)   Ball Control (+0.79)
+   477  wide mid     65  Dribbling          (65, +0.74)   Ball Control (+0.62)
+   501  cen. back    55  Standing Tackle    (55, +0.85)   Def Awareness (+0.69)
+   899  winger       58  Dribbling          (64, +0.81)   Ball Control (+0.70)
+
+These are estimates from a small sample: close calls between the first and
+next best stat should be left to the coach. The gains assume the other stats
+stay as they are, and do not say how hard each stat is to improve.
+{"advice": {"8": "Dribbling", "263": "Sliding Tackle", "311": "Finishing", "398": "Short Passing", "433": "Dribbling", "443": "Standing Tackle", "466": "Short Passing", "477": "Dribbling", "501": "Standing Tackle", "899": "Dribbling"}}
