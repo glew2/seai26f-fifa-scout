@@ -1,0 +1,9 @@
+Labelled 50 players. Best trade-offs found, youngest first:
+ row  age  OVR  compared with the line above
+ 668   18   68  
+ 231   24   85  6 years older, 17 OVR points better
+  96   26   88  2 years older, 3 OVR points better
+ 417   32   89  6 years older, 1 OVR points better
+No labelled player is both at least as young and at least as highly rated as one on this list (and better on one of the two).
+Only the labelled players were compared, so unlabelled players may offer better trade-offs.
+{"front": [668, 231, 96, 417]}
