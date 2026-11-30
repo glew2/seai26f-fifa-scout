@@ -1,0 +1,31 @@
+Labelled 50 players: 22 at random, 28 chosen by the method.
+Star = age <= 23 and OVR at least 3 above typical for his age.
+
+The method's 10 picks:
+ row  age  OVR  surplus
+ 753   22   80    +16.0
+  14   23   78    +12.8
+ 141   22   73     +9.0
+ 738   22   71     +7.0
+ 645   22   69     +5.0
+ 886   21   67     +4.4
+ 522   19   61     +1.5
+  85   23   66     +0.8
+  34   22   63     -1.0
+ 640   20   60     -1.1
+
+Same effort (check as many players, keep the best 10):
+                             our method   random scouting (95% range)
+points above typical/pick           5.7   5.6 (0.0 to 14.6)
+stars among the 10                  6.0   4.3 (0.0 to 10.0)
+Our list scored higher in 56% of 10000 simulated random searches (needed: 95%).
+10 players picked blind, with no checking: about 1.2 points per pick and 0.9 stars.
+
+Stars found per player checked: method's choices 4/28, random choices 2/22.
+A gap at least this large would arise by luck with probability about 46%.
+
+Answer: no, we cannot show that it beats random scouting with the same effort.
+That is not proof the two are equal.
+Limits: this is one run of the method; random scouting is simulated from only 22 players,
+so it cannot include rare talents they missed; 'typical' OVR is also estimated from them.
+{"verdict": "no", "picks": [753, 14, 141, 738, 645, 886, 522, 85, 34, 640]}
