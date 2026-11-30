@@ -1,0 +1,28 @@
+Labelled 50 of 1000 players.
+Future star (our stand-in) = age <= 23 and OVR at least 3 above typical for that age.
+
+RULE OF THUMB: take a closer look if ALL of these hold:
+  PHY <= 61
+  Volleys <= 61
+  Short Passing >= 67
+
+The rule flags 55 of 1000 players (6%).
+Estimated share of stars: 36% among flagged, 7% among all players (model estimates).
+On labelled players: 9 follow the rule, 8 of them are stars; it catches 8 of 12 labelled stars.
+Those figures are optimistic, as the same labels helped build the rule.
+Held-out check: rules built without a player flagged 7 labelled players, 4 of them stars.
+(Many labels were chosen as likely stars, so these are not pool rates.)
+Random players only: 0 of 0 flagged are stars; 1 of 24 are stars overall.
+
+Use it to decide whom to check, not as proof. It will miss some stars
+and flag some ordinary players. A missing value fails the condition.
+No future ratings are in the data, so real development is untested.
+{"rule": [["PHY", "<=", 61], ["Volleys", "<=", 61], ["Short Passing", ">=", 67]]}
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
+C:\Users\khull\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\ensemble\_forest.py:513: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  y_type = type_of_target(y)
