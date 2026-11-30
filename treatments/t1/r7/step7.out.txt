@@ -1,0 +1,18 @@
+Ask: the best trade-offs between how good a player is and how young he is.
+
+Bought 50 labels out of 1000 players.
+On this list, no other labelled player is both at least as good and at
+least as young (and better on one of the two). Youngest first.
+
+ row  Age   OVR  compared with the line above
+ 668   18    68  youngest option
+ 743   20    74  +6 OVR for 2 more year(s) (3.0 per year)
+ 294   22    82  +8 OVR for 2 more year(s) (4.0 per year)
+ 131   27    88  +6 OVR for 5 more year(s) (1.2 per year)
+ 417   32    89  +1 OVR for 5 more year(s) (0.2 per year)
+
+How to use it: start at the top and move down only while the extra rating
+is worth the extra years to you. None of these is best for every purpose.
+Caution: ratings and ages here are real, but this is the best list among
+the labelled players only. Some unlabelled players may beat these.
+{"front": [668, 743, 294, 131, 417]}
