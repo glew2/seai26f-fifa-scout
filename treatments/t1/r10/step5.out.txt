@@ -1,0 +1,20 @@
+Loaded 1000 players; 703 outfield, 297 goalkeepers left out.
+Oracle spent: 50 labels
+Labelled OVR range 48-84; 'low-rated' = bottom 17 (OVR <= 64)
+
+              column  blame  gap(sd)   corr  low z boot top3
+           Reactions   1.37     1.49   0.92  -1.38       83%
+       Short Passing   1.29     1.68   0.77  -1.41       78%
+           Composure   1.25     1.62   0.77  -1.41       61%
+        Ball Control   1.08     1.51   0.72  -1.26       13%
+             Stamina   1.03     1.55   0.66  -1.32       10%
+          Aggression   0.98     1.46   0.67  -1.29        8%
+    Heading Accuracy   0.97     1.39   0.70  -1.11        2%
+           Dribbling   0.95     1.38   0.69  -1.19        1%
+        Long Passing   0.94     1.41   0.66  -1.27        4%
+        Sprint Speed   0.87     1.30   0.66  -1.14        8%
+                 PHY   0.86     1.32   0.65  -1.09       14%
+             Volleys   0.86     1.31   0.66  -1.14        0%
+
+Answer: low-rated players are low-rated mostly because of weak Reactions, Short Passing, Composure (worst first). They sit furthest below the better players on these stats, and these stats track OVR most closely.
+{"stats": ["Reactions", "Short Passing", "Composure"]}
