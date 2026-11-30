@@ -1,0 +1,2 @@
+when,treatment,run,step,message
+2026-11-30T14:13:48,t6,9,8,"Command '['C:\\Users\\glewi\\AppData\\Roaming\\npm\\claude.CMD', '-p', '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands', '--system-prompt', 'You are a Lua programmer. Reply with one lua code block and not"
