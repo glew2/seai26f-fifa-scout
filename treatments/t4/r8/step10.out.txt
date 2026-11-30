@@ -1,0 +1,12 @@
+Young-star score: higher is better (high rating combined with young age).
+Group                     players  avg OVR  avg age  avg score
+random picks                   20     69.5     26.1      0.450
+chosen by the method           30     81.7     27.7      0.606
+method's final 10              10     82.4     24.3      0.725
+Simulated random scouting, best 10 of 50: average score 0.611 (95% of runs below 0.658).
+Method's best 10: 0.725. Share of random runs doing as well: 0.0001
+Yes: the method's 10 players are better than random picking would be expected to find.
+Caution: random scouting is simulated from only 20 random players, so it can never
+find anyone better than the best of those. This may flatter the method. It is also
+one run with one random seed, not a repeated head-to-head trial.
+{"verdict": "yes", "picks": [753, 724, 231, 919, 990, 14, 21, 96, 315, 683]}
