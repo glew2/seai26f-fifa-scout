@@ -1,0 +1,22 @@
+Labelled 50 of 1000 players (oracle count: 50).
+
+Best trade-offs found, from youngest to highest rated:
+  row  age   OVR  compared with the previous line
+  668   18    68  youngest on the list
+  311   20    75  +2 years of age buys +7 rating
+  588   21    77  +1 years of age buys +2 rating
+  294   22    82  +1 years of age buys +5 rating
+  231   24    85  +2 years of age buys +3 rating
+  131   27    88  +3 years of age buys +3 rating
+
+How to read it: each player listed is unbeaten among those labelled. No one labelled is both at least as good and at least as young, and better in one.
+Pick along the list according to how much youth you would give up for rating.
+
+Unlabelled players most worth checking next (predictions, not facts):
+  row  417: OVR ~79, age ~26
+  row  134: OVR ~78, age ~27
+  row  590: OVR ~78, age ~26
+  row  626: OVR ~77, age ~26
+  row  616: OVR ~80, age ~27
+Only 50 players have true labels, so an unlabelled player could beat someone on this list.
+{"front": [668, 311, 588, 294, 231, 131]}
