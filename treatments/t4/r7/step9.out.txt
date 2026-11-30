@@ -1,0 +1,17 @@
+Checked 100 new reports against 1000 players. No labels bought.
+Strangeness = distance from the expected value, in usual misses. Bar: 6.5.
+ row column                reported  expected  strangeness
+  73 Heading Accuracy           -11        13   impossible
+  74 Balance                    -82        75   impossible
+  94 PHY                        -76        74   impossible
+   4 Sliding Tackle             760        75   impossible
+  27 Sprint Speed               690        68   impossible
+   7 Composure                  580        52   impossible
+   1 PAS                        670        68   impossible
+  49 DRI                          5        60         42.2
+  61 Finishing                   47        12         14.6
+  40 Positioning                  4        48          7.9
+Most suspicious: row 73.
+Caution: these are reports to double-check, not proven errors. Unusual players can be flagged,
+small typos can slip through, and the named column may not be the wrong one.
+{"suspects": [73, 74, 94, 4, 27, 7, 1, 49, 61, 40]}
