@@ -1,0 +1,10 @@
+Labelled 50 outfield players, spread across skill-move levels.
+Skill moves  players in file  sampled  average OVR  (range)
+          2              470       17         63.5  (50-75)
+          3              341       16         69.4  (63-84)
+          4               62       16         74.7  (65-87)
+          5                1        1         86.0  (86-86)
+Correlation in sample: +0.59, one-sided permutation p = 0.0001
+Yes: outfield players with more skill moves tend to be rated higher.
+This is a tendency across players, not proof that skill moves raise a rating.
+{"verdict": "yes"}
