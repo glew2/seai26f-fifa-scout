@@ -1,0 +1,17 @@
+Players: 1000 (874 outfield, 126 keepers set aside).
+Ratings bought: 50 of 50.
+
+skill moves  players  checked  average rating  lowest  highest
+          2      470       17            64.5      54       72
+          3      341       16            68.2      59       75
+          4       62       16            73.2      60       85
+          5        1        1            86.0      86       86
+
+Trend: +4.1 rating points per extra skill move (95% range +2.0 to +6.2).
+Chance of a trend this strong if skill moves were unrelated: 0.0028
+Answer: YES. Outfield players with more skill moves tend to be rated higher.
+Caution: this is an average tendency, not proof that tricks cause a higher
+rating, and it says nothing certain about any one player. Check the lowest
+and highest columns to see how much the levels overlap.
+Levels with only a few players give rough averages.
+{"verdict": "yes"}
