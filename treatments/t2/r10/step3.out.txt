@@ -1,0 +1,10 @@
+Labelled 50 players (stratified random sample by skill moves).
+skill moves    n  mean OVR
+          1   13      62.2
+          2   12      63.3
+          3   12      67.2
+          4   12      73.2
+          5    1      86.0
+Pearson r = 0.596, one-sided permutation p = 0.0002
+Answer: Yes, more skill moves go with higher ratings.
+{"verdict": "yes"}
