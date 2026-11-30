@@ -1,0 +1,18 @@
+Labelled 50 players: the youngsters and players similar to them.
+Typical error of the rating model (leave-one-out): 1.17 OVR points.
+
+ row  OVR  work on              now  est. gain  runner-up
+   8   59  Ball Control          59      +1.63  Reactions (+1.05)
+ 263   60  Ball Control          58      +1.28  Crossing (+1.21)
+ 311   75  Ball Control          75      +0.79  Reactions (+0.56)
+ 398   59  Ball Control          60      +1.59  Stamina (+0.99)
+ 433   63  Ball Control          68      +1.36  Reactions (+0.97)
+ 443   54  Interceptions         53      +0.98  Standing Tackle (+0.94)
+ 466   68  Ball Control          72      +1.51  Shot Power (+0.95)
+ 477   65  Ball Control          64      +1.62  Stamina (+0.91)
+ 501   55  Interceptions         58      +1.12  Ball Control (+1.02)
+ 899   58  Ball Control          63      +1.48  Reactions (+0.91)
+
+Each gain is the model's estimate for adding up to 10 points to that stat alone.
+These come from associations in a small sample, not proof of what training will do; close runners-up may be just as good.
+{"advice": {"8": "Ball Control", "263": "Ball Control", "311": "Ball Control", "398": "Ball Control", "433": "Ball Control", "443": "Interceptions", "466": "Ball Control", "477": "Ball Control", "501": "Interceptions", "899": "Ball Control"}}
