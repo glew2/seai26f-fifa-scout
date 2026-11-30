@@ -1,0 +1,24 @@
+Loaded 1000 players.
+
+Players per skill-move level (free data):
+  1 stars:  126
+  2 stars:  470
+  3 stars:  341
+  4 stars:   62
+  5 stars:    1
+
+Oracle spent: 50 labels
+
+stars  N pop labelled  mean OVR     sd
+    1    126       12     64.50   6.80
+    2    470       13     65.62   6.23
+    3    341       12     68.08   7.03
+    4     62       12     73.67   7.84
+    5      1        1     86.00   0.00
+
+Weighted slope: +2.68 OVR per extra skill-move star
+95% bootstrap CI for slope: [+0.75, +4.87]
+Spearman rho (labelled sample): +0.427, permutation p = 0.0015
+
+Answer: YES - players with more skill moves have clearly higher overall ratings.
+{"verdict": "yes"}
