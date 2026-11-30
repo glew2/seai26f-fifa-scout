@@ -1,0 +1,15 @@
+Unusually good young players (age <= 23); 50 players labelled out of 1000.
+'Above peers' = OVR minus the estimated median OVR of players of similar age.
+rank   row   OVR  age  peers  above  source
+   1   753    80   22   61.8  +18.2  verified
+   2   698    74   20   59.3  +14.7  verified
+   3   743    74   20   59.3  +14.7  verified
+   4   838    73   20   59.3  +13.7  verified
+   5   314    75   23   63.4  +11.6  verified
+   6   141    73   22   61.8  +11.2  verified
+   7    84    70   21   60.1   +9.9  verified
+   8   738    71   22   61.8   +9.2  verified
+   9   668    68   18   59.3   +8.7  verified
+  10   645    69   22   61.8   +7.2  verified
+Note: these are the best found among the labelled players, not a proven top 10 of the whole file.
+{"picks": [753, 698, 743, 838, 314, 141, 84, 738, 668, 645]}
