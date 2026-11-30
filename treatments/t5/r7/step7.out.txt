@@ -1,0 +1,20 @@
+Best trade-offs between rating (higher) and age (younger)
+Labels bought: 50 of 1000 players
+Typical guessing error while searching: OVR 0.7, age 4.0 years
+
+Nobody we checked is both as good and as young as a player listed here
+(and better in one of the two).
+
+  row  age  OVR  compared with the next younger choice
+  971   18   70  youngest choice
+  698   20   74  2 more years buys 4 more points
+  294   22   82  2 more years buys 8 more points
+  231   24   85  2 more years buys 3 more points
+   96   26   88  2 more years buys 3 more points
+  417   32   89  6 more years buys 1 more points
+
+How to use it: pick the oldest age you can accept; the last player
+listed at or below that age is the best one found for you.
+Caution: only bought labels are compared. An unchecked player could
+beat someone on this list, so treat it as a strong shortlist.
+{"front": [971, 698, 294, 231, 96, 417]}
