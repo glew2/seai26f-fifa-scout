@@ -1,0 +1,15 @@
+Labelled 50 outfield players spread over the skill range.
+Low-rated group: 16 players with OVR <= 64.0; compared with 34 others.
+                stat  low mean    others  shortfall (sd)
+           Reactions      53.8      66.6            1.34
+                 DRI      56.8      67.6            1.08
+           Composure      48.9      61.2            0.99
+                 PHY      59.7      69.3            0.97
+             Jumping      59.1      70.3            0.95
+          Shot Power      51.4      62.5            0.94
+                 PAS      52.4      61.7            0.88
+             Stamina      55.1      67.7            0.76
+              Vision      47.3      58.1            0.75
+       Short Passing      49.2      61.2            0.75
+Low-rated players are low-rated mainly because of weak Reactions, DRI, Composure.
+{"stats": ["Reactions", "DRI", "Composure"]}
