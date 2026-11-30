@@ -1,0 +1,13 @@
+Labelled 50 players. 'Future star' = top 10% predicted good-and-young score (100 of 1000 players).
+Rule of thumb (all must hold):
+  Reactions >= 76
+  PAC >= 70
+  Short Passing >= 76
+Matches 34 players; 100% of them are predicted stars; catches 34% of predicted stars.
+Traceback (most recent call last):
+  File "C:\Users\glewi\development\CSC491\fifa-scout\treatments\t4\r9\step6.py", line 67, in <module>
+    ranked = find_good_young(X)
+  File "C:\Users\glewi\development\CSC491\fifa-scout\treatments\t4\r9\step1.py", line 51, in find_good_young
+    rf = RandomForestRegressor(n_estimators=200, random_state=seed, min_samples_leaf=2).fit(Xs[idx], y[:, k])
+                                                                                            ~~^^^^^
+IndexError: arrays used as indices must be of integer (or boolean) type
