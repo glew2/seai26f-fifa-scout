@@ -1,0 +1,12 @@
+Labelled 50 of 1000 players.
+Best trade-offs found: no other labelled player is both at least as young and at least
+as highly rated (while being better on one of the two).
+  row  age  OVR
+  668   18   68
+  743   20   74
+  294   22   82
+  231   24   85
+   96   26   88
+Going down the list, each step up in age buys a higher rating.
+Caution: players who were not labelled could beat some of these.
+{"front": [668, 743, 294, 231, 96]}
