@@ -1,0 +1,18 @@
+Outfield players only (126 goalkeepers set aside). Labels bought: 50.
+
+skill moves   group      n  mean OVR
+1-2             470     25      64.6
+3-5             404     25      70.9
+
+By level, among the labelled players (small counts are rough):
+  2 skill moves: n=25  mean OVR 64.6
+  3 skill moves: n=20  mean OVR 71.5
+  4 skill moves: n= 5  mean OVR 68.4
+
+Gap (3-5 minus 1-2): +6.3 OVR points
+Effect size: Cohen 1.06 (needs > 0.35), Cliff's delta 0.50 (needs > 0.195)
+Luck check: KS 1.56 (needs > 1.36)
+
+Answer: yes, outfield players with more skill moves tend to be rated higher.
+This is an association; it does not show that learning tricks raises a rating.
+{"verdict": "yes"}
