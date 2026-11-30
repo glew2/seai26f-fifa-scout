@@ -1,0 +1,24 @@
+pool: 1000 players
+labelled 50 pool players, spent 50 of 50
+
+models learned from the labels:
+  OVR  ridge: lambda 10.00, leave-one-out MAE 1.71
+  Age  ridge: lambda 3.00, leave-one-out MAE 3.01
+
+stars: best 10% of pool by d2h (d2h <= 0.354): 100 players
+candidate conditions: 1372
+  best 1-condition rule: F1 0.414 (covers 166, 55 stars)
+  best 2-condition rule: F1 0.473 (covers 124, 53 stars)
+  best 3-condition rule: F1 0.498 (covers 105, 51 stars)
+
+rule of thumb for spotting a future star (all must hold):
+  1. PAC >= 75
+  2. Ball Control >= 68
+  3. Heading Accuracy <= 69
+on the pool: covers 105 players, 51 of them stars (precision 49%, recall 51%, base rate 10%)
+
+check on 50 labelled players (true goals):
+  rule holds: 10 players, mean OVR 74.4, mean Age 25.1
+  rule fails: 40 players, mean OVR 63.9, mean Age 26.1
+labels spent: 50
+{"rule": [["PAC", ">=", 75], ["Ball Control", ">=", 68], ["Heading Accuracy", "<=", 69]]}
