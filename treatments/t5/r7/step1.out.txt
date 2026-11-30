@@ -1,0 +1,20 @@
+Unusually good young players (high OVR, low age)
+Labels bought: 50 of 1000 players
+Average labelled player: OVR 71.2, age 24.6
+d2h = distance to the ideal player (0 is best)
+beaten_by = labelled players at least as good AND as young, better in one
+
+rank   row  OVR  age    d2h  beaten_by
+   1   588   77   21  0.191          0
+   2   219   79   22  0.195          0
+   3   743   74   20  0.259          0
+   4   698   74   20  0.259          0
+   5   386   75   22  0.269          2
+   6   354   76   23  0.291          2
+   7   838   73   20  0.295          2
+   8   919   82   24  0.308          0
+   9   314   75   23  0.312          4
+  10   363   78   24  0.328          2
+
+Caution: only labelled players are ranked; unlabelled ones may be as good.
+{"picks": [588, 219, 743, 698, 386, 354, 838, 919, 314, 363]}
