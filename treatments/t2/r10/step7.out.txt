@@ -1,0 +1,11 @@
+Labelled 50 players (targeted at good young players, as in step 1).
+Best trade-offs (Pareto front: no labelled player is both better and younger):
+  row   OVR   Age
+  743    74    20
+   98    75    21
+  294    82    22
+  231    85    24
+  724    85    24
+   96    88    26
+  417    89    32
+{"front": [743, 98, 294, 231, 724, 96, 417]}
