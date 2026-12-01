@@ -109,6 +109,7 @@ Score every step's answer against the truth (writes
 ```bash
 python scripts/check.py
 python scripts/check.py --truth
+python scripts/paper_fig.py     # the paper's figure, from results/runs
 ```
 
 Record a T7 step written by hand (same columns, commits and tags as the
