@@ -8,11 +8,11 @@
 \subtitle{CSC 491, Fall 2026, U2 Group}
 
 \author{Arav Khullar}
-\affiliation{\institution{North Carolina State University}}
+\affiliation{\institution{North Carolina State University}\city{Raleigh}\state{North Carolina}\country{USA}}
 \email{akhullar@ncsu.edu}
 
 \author{Grant Lewison}
-\affiliation{\institution{North Carolina State University}}
+\affiliation{\institution{North Carolina State University}\city{Raleigh}\state{North Carolina}\country{USA}}
 \email{gclewiso@ncsu.edu}
 
 \begin{document}
@@ -24,9 +24,10 @@ answer them seven ways: an LLM in plain Python, scikit-learn or ezr, each
 with and without an instruction to reuse earlier steps (N=10 each), and once
 by hand. Telling the LLM to reuse cuts its code by 73 to 79\%, and \texttt{same}
 certifies that cut at every step. But the LLM's new code per step never falls
-as the steps go on: it stays flat or grows. Reuse also made the LLM's answers
-worse on every quality metric we compared, and made it fail more often with
-libraries. Only the human treatment shows the predicted shape.
+as the steps go on: it stays flat or grows. Reuse also made the scout's answers
+mostly worse (13 of 27 certified comparisons worse, 5 better) and made the LLM
+fail more often with libraries. Only the human treatment shows the predicted
+shape. For the client, the tools still beat simple shortcuts on most asks.
 Repo: \url{https://github.com/glew2/seai26f-fifa-scout}
 \end{abstract}
 
@@ -49,8 +50,8 @@ library sits underneath.
 \end{quote}
 
 Our domain is a youth football scout. The data is 1,000 players drawn at
-random (seed 42) from the 17,737 in MOOT's
-\texttt{behavior\_data/all\_players.csv}, with two goals: higher overall
+random (seed 42) from the 17,737 in MOOT's \\
+\texttt{all\_players.csv}, with two goals: higher overall
 rating (\texttt{OVR+}) and younger age (\texttt{Age-}). The code cannot read
 the goals; it buys them from a label oracle, at most 50 players per run (ezr's
 budget).
@@ -189,35 +190,51 @@ T7 & 1,055 & 15 & 18 & (N=1) & 0 \\
 \textbf{Reuse does not mean fewer errors.} Of 600 LLM steps, 14 failed: 8
 crashed, 5 ran out of time and 1 ran out of labels. Reuse treatments failed more often with a
 library (T4 6 vs T3 4; T6 3 vs T5 1); in Python neither failed. Half of
-T4's failures called the model's own earlier code wrongly. Answers were worse
-with reuse on every quality metric we compared, and \texttt{same} certifies
-each gap (Table~\ref{tab:quality}).
+T4's failures called the model's own earlier code wrongly. Answers were mostly
+worse with reuse (Table~\ref{tab:quality}): of 27 no-reuse vs reuse
+comparisons, \texttt{same} certifies 13 as worse with reuse and 5 as better
+(the rule of thumb in every library, the training advice in two).
 
 \begin{table}[h]
 \centering
-\small
-\caption{Quality, no reuse vs reuse (medians). Every pair differs by
-\texttt{same}.}
+\footnotesize
+\caption{What the scout gets, per ask: no reuse vs reuse (medians over 10
+runs), and T7. * = \texttt{same} says the pair differs. Asks 3 and 5 score
+the same everywhere (right in 58 of 60 runs; 2 of 3 blamed stats in the true
+top 5).}
 \label{tab:quality}
-\begin{tabular}{@{}lccc@{}}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccc@{}}
 \toprule
-Metric & T1 vs T2 & T3 vs T4 & T5 vs T6 \\
+Ask: metric & T1/T2 & T3/T4 & T5/T6 & T7 \\
 \midrule
-Step 2 rating error (lower is better) & 1.4 vs 2.1 & 1.4 vs 1.9 & 1.5 vs 2.9 \\
-Step 10 \% random runs beaten & 68 vs 58 & 98 vs 90 & 83 vs 5 \\
-Step 10 ezr \emph{wins} & 58 vs 56 & 68 vs 63 & 62 vs 46 \\
+1 picks' percentile & 91/88* & 94/94 & 91/91* & 89 \\
+2 rating error, pts (lower is better) & 1.4/2.1* & 1.4/1.9* & 1.5/2.9* & 6.0 \\
+2 within 3 pts, \% & 91/76* & 92/79* & 89/62* & 37 \\
+4 flags that are stars, \% & 31/26* & 29/26 & 32/27* & 27 \\
+6 rule's star-rate lift & 1.8/2.0* & 1.9/2.3* & 1.9/2.4* & 2.6 \\
+7 trade-offs correct, \% & 54/67 & 54/67 & 50/25* & 25 \\
+8 advice, \% of best gain & 3/28* & 11/28* & 14/19 & 5 \\
+9 planted errors caught & 9/8.5 & 9/8.5 & 9/9 & 3 \\
+10 random scouts beaten, \% & 68/58* & 98/90* & 83/5* & 30 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-Step 10 also overclaims. 50 of the 58 step-10 answers said our method beats
-random, but only 21 beat 95\% of the random runs. T7 answered all 10 steps,
+\textbf{For the scout.} Against the simplest alternative, the LLM tools
+(medians over all 60 runs) guess a new player's rating within 1.7 points
+(the league average misses by 5.4), catch 9 of 10 planted errors (random
+checks: 1), and flag reports that are stars 28\% of the time (14\% at
+random). Step 10 overclaims: 50 of 58 answers said our method beats random,
+but only 21 beat 95\% of the random runs. T7 answered all 10 steps,
 but scored worse than the LLMs: a step 2 error of 6.0, 3 of 10 planted errors
 caught at step 9 (LLMs: 8.5 to 9), and its step 10 picks beat 30\% of random
 runs while it said ``yes''.
 
-\textbf{Cost.} The LLM runs used \$62 of API-equivalent usage on a
-subscription (T1 \$12.06, T2 \$4.56, T3 \$10.16, T4 \$4.28, T5 \$19.15, T6
+\textbf{Cost.} We set no dollar budget; we worked within our Claude Pro
+subscription's usage limits, about two rounds per five-hour window. More
+budget would have bought N=20 and a second model. The LLM runs used \$62 of
+API-equivalent usage (T1 \$12.06, T2 \$4.56, T3 \$10.16, T4 \$4.28, T5 \$19.15, T6
 \$11.83); ezr costs more because its source is in every prompt. Reuse saved
 38 to 62\% within each pair. T7 used no LLM, but about 11 hours of estimated
 human time (10 of them for the week 7 base), against 2.5 minutes of LLM time
@@ -231,7 +248,14 @@ treatments it is flat or rising, certified by \texttt{same}. Telling the LLM
 to reuse moved the whole curve down by about three quarters, but did not
 make later steps cheaper than earlier ones: each new ask still needed its own
 30 to 70 lines of glue. Nor did reuse mean fewer errors: it failed more with
-libraries, and its answers were worse on every metric we compared.
+libraries, and its answers were mostly worse.
+
+\textbf{What it means for the scout.} The tools are worth using but not
+trusting blindly: they beat simple shortcuts on most asks, but the training
+advice is weak and the race verdict oversells. We would advise
+scikit-learn without the reuse line: the most accurate ratings, final picks
+that beat 98\% of random scouts, and right all 7 times it claimed to beat
+random.
 
 \textbf{Where the hypothesis does show up.} Only T7, where we built the
 shared parts first on purpose, has the falling curve: one big step, then
@@ -245,25 +269,22 @@ were written by us, the same people who wrote T7.
 
 \subsection*{AI disclosure}
 
-Claude Sonnet wrote all T1 to T6 step code, through the isolated calls above,
-with no human edits. We wrote T7 by hand. Claude Code helped write the runner,
-scorer, oracle, data scripts, figure, README and this paper, and we checked
-its work. Errors we caught:
-(1) Our first version let code read the goals directly, and four steps
-became plain sorting; our checker caught it and we reran everything with
-the label oracle.
-(2) The checker's cheating test wrongly flagged 7 scikit-learn steps (it
-matched \texttt{km.labels\_}); we fixed the pattern.
-(3) The first two rounds both ran T3 first; we switched to a balanced order.
-(4) One machine ran Lua 5.4, which broke 5 T6 steps; we reran all 60 Lua
-steps of rounds 6 to 8 under 5.1, and the runner now refuses other versions.
-(5) Claude Code stated a result from memory (``28 of 29'' step 10 runs say
-yes); the real count was 27 of 28, so every number here comes from scripts.
-(6) About 200 step tags were never pushed; we rebuilt them from the commits.
-(7) An earlier draft of this paper paraphrased the hypotheses, described
-\texttt{same} backwards, claimed \texttt{same} results we had not computed,
-and said the no-reuse runs did not see earlier code. We fixed all four.
-(8) In the generated code: 14 failed steps, and step 10 answers that claimed
-to beat random when they did not.
+T1 to T6: Claude Sonnet, one fresh call per step, no human edits. T7: us, by
+hand. Experimental design: us, carried out through Claude Code to expedite
+the process and avoid human error. Errors we caught:
+(1) Our first version let code read the hidden ratings; four steps became
+plain sorting. We rebuilt it with the 50 report budget.
+(2) The cheating check flagged 7 scikit-learn steps by mistake. We fixed the
+pattern.
+(3) The first two rounds both started with T3. We switched to a balanced
+order.
+(4) One laptop ran Lua 5.4 and broke 5 ezr steps. We reran all 60 under 5.1,
+and the runner now refuses other versions.
+(5) Claude Code quoted a result from memory (28 of 29) that was wrong (27 of
+28). Every number now comes from a script.
+(6) About 200 step tags never reached GitHub. We rebuilt them from the
+commits.
+(7) Our first paper draft paraphrased the hypotheses and described
+\texttt{same} backwards. Fixed.
 
 \end{document}
