@@ -1,0 +1,278 @@
+\documentclass[sigconf,nonacm]{acmart}
+
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{hyperref}
+
+\title{Shrinking Code: Does Reuse Reduce LLM-Generated Code Volume?}
+\subtitle{CSC 491 --- Fall 2026 --- U2 Group}
+
+\author{Arav Khullar}
+\affiliation{\institution{North Carolina State University}}
+\email{akhullar@ncsu.edu}
+
+\author{Grant Lewison}
+\affiliation{\institution{North Carolina State University}}
+\email{gclewiso@ncsu.edu}
+
+\begin{document}
+
+\begin{abstract}
+We test the \emph{Timm hypothesis}: that neuro-symbolic systems improve when
+their symbolic half is factored into small, reusable structures.  Concretely,
+we ask whether providing an LLM with previously generated code (``reuse'')
+reduces the volume of new code it writes at each step of a multi-step
+software-engineering task.  Using a FIFA player-scouting domain with 10
+sequential asks, we run 7 treatments: three language/library pairs (plain
+Python, Python+sklearn, Lua+ezr) each with and without reuse, plus one human
+baseline with reuse.  Each LLM treatment is replicated 10 times (N=10) with
+strict per-step isolation via \texttt{claude~-p}.  Results: reuse cuts new
+code per step by 73--79\% across all three language pairs and $\geq$61 runs.
+The human treatment shows the most dramatic effect: 1,055 lines invested in
+step~1, then a median of 18 new lines per subsequent step.  External quality
+metrics reveal a nuanced trade-off: reuse does not automatically harm output
+quality (sklearn holds up), but can when the reused library introduces bias
+(ezr degrades).  Total LLM cost was \$62.03 for 600 isolated calls.
+\end{abstract}
+
+\maketitle
+
+\section{Hypotheses}
+
+The \emph{Timm hypothesis} states that neuro-symbolic systems improve when
+their symbolic component is factored into small, reusable structures.  Applied
+to LLM-based code generation, this predicts:
+
+\begin{itemize}
+\item \textbf{H1 (code volume):} When an LLM is given its own prior code to
+  reuse, the number of new lines of code (LOC) it generates per step will be
+  significantly lower than when it starts from scratch each time.
+\item \textbf{H2 (language-agnostic):} The reuse effect will hold across
+  different languages and libraries, not just one stack.
+\end{itemize}
+
+The \emph{rival hypothesis} is that reuse makes no measurable difference ---
+the LLM rewrites everything anyway, or the ``reused'' code is too tangled to
+actually save work.
+
+We also pose an exploratory question: does reducing code volume hurt the
+\emph{quality} of the system's output?
+
+\section{Requirements}
+
+The domain is a youth football (soccer) scout powered by the FIFA~1000 dataset
+(1,000 players sampled from 17,737; seed~42).  The scout must handle 10
+sequential asks, each exercising a different ML/analytics skill:
+
+\begin{enumerate}
+\item \textbf{Acquire} --- find unusually good young players.
+\item \textbf{Guess} --- predict a player's overall rating from stats.
+\item \textbf{Certify} --- test whether top prospects are statistically better.
+\item \textbf{Stream} --- classify incoming scouting reports one at a time.
+\item \textbf{Blame} --- explain why low-rated players are low-rated.
+\item \textbf{Justify} --- explain a pick to management in plain terms.
+\item \textbf{Choose} --- find best players while reading fewest reports.
+\item \textbf{Fix} --- find the smallest stat boost that makes a player elite.
+\item \textbf{Spot} --- detect data-entry errors or rare hybrid players.
+\item \textbf{Race} --- benchmark our method against random selection.
+\end{enumerate}
+
+Each ask produces structured JSON output scored by an external harness against
+ground truth.
+
+\section{Methods}
+
+\subsection{Treatments}
+
+Seven treatments vary three factors: language/library, reuse, and
+human-vs-LLM:
+
+\begin{table}[h]
+\centering
+\small
+\caption{Treatment matrix.}
+\label{tab:treatments}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+ID & Stack & Reuse & Agent & N \\
+\midrule
+T1 & Python & No  & LLM & 10 \\
+T2 & Python & Yes & LLM & 10 \\
+T3 & Python + sklearn & No  & LLM & 10 \\
+T4 & Python + sklearn & Yes & LLM & 10 \\
+T5 & Lua + ezr & No  & LLM & 10 \\
+T6 & Lua + ezr & Yes & LLM & 10 \\
+T7 & Python & Yes & Human & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Isolation protocol}
+
+Each of the 600 LLM steps is a fresh \texttt{claude~-p} call with no
+conversation memory.  ``Reuse'' treatments include the prior step's code in
+the prompt; ``no-reuse'' treatments do not.  Steps execute in Latin-square
+order across runs to control for ordering effects.  The LLM model is Claude
+Sonnet throughout.
+
+The human treatment (T7) followed the same 10-step sequence but was written
+entirely by hand, building a reusable \texttt{base.py} module in step~1 and
+thin wrappers thereafter.
+
+\subsection{Metrics}
+
+\textbf{Internal} (process) metrics, logged per step: new LOC, total LOC,
+input/output tokens, cost (USD), wall-clock time, crash/pass status.
+
+\textbf{External} (quality) metrics, scored by the evaluation harness against
+ground truth: wins, pick percentile, precision-at-10, beats-random percentage,
+verdict-ok, MAE, recall, precision.
+
+\textbf{Statistical test:} We use Timm's ``same'' test, a conjunction of
+Cohen's $d$, Cliff's $\delta$, and the Kolmogorov--Smirnov test.  Two
+distributions are ``different'' only when all three agree.
+
+\section{Results}
+
+\subsection{Code volume (H1 confirmed)}
+
+Reuse dramatically reduces new code per step.  Table~\ref{tab:loc} shows
+median total LOC across 10 runs for each treatment.  Table~\ref{tab:internal}
+gives a broader internal-metric summary.
+
+\begin{table}[h]
+\centering
+\small
+\caption{Internal metrics summary (median across N=10 runs).}
+\label{tab:internal}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ID & Total LOC & Cost (\$) & Crashes & Runs \\
+\midrule
+T1 & 2,150 & 12.06 & 0 & 10 \\
+T2 & 535   & 4.56  & 0 & 10 \\
+T3 & 1,594 & 10.16 & 4 & 10 \\
+T4 & 437   & 4.28  & 6 & 10 \\
+T5 & 2,013 & 19.15 & 1 & 10 \\
+T6 & 425   & 11.83 & 3 & 10 \\
+T7 & 1,214 & 0.00  & 0 & 1  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\small
+\caption{Median total LOC per run (10 steps) and reuse reduction.}
+\label{tab:loc}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Pair & No-reuse & Reuse & Reduction \\
+\midrule
+Python (T1 vs T2) & 2,150 & 535 & $-75\%$ \\
+sklearn (T3 vs T4) & 1,594 & 437 & $-73\%$ \\
+ezr (T5 vs T6) & 2,013 & 425 & $-79\%$ \\
+\midrule
+Human (T7) & --- & 1,214 & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The human treatment invested 1,055 LOC in step~1 (a reusable base module)
+and then wrote a median of only 18 new lines per subsequent step (steps~2--10
+total: 159 lines).  This is the most dramatic reuse effect in the experiment.
+
+\subsection{Language-agnostic effect (H2 confirmed)}
+
+The reduction is remarkably consistent: 73\%, 73\%, and 79\% across three
+completely different stacks.  The ``same'' test confirms the distributions are
+different (not same) at every step for all three pairs.
+
+\subsection{External quality}
+
+Table~\ref{tab:external} shows key external metrics at step~10 (medians,
+N=10).
+
+\begin{table}[h]
+\centering
+\small
+\caption{External metrics at step 10 (median, N=10).}
+\label{tab:external}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Metric & T1 & T2 & T3 & T4 & T5 & T6 \\
+\midrule
+wins & 58.2 & 56.0 & \textbf{67.9} & 62.5 & 62.0 & 45.6 \\
+pick pctile & 87.4 & 85.3 & \textbf{93.1} & 90.3 & 90.6 & 84.7 \\
+beats random \% & 67.5 & 57.5 & \textbf{97.5} & 90.0 & 82.5 & 5.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+T3 (sklearn, no reuse) is the quality champion.  T4 (sklearn, reuse) remains
+competitive (90th percentile picks, beats random 90\%).  However, T6 (ezr,
+reuse) collapses to 5\% beats-random --- reuse with the ezr library appears
+to introduce bias that hurts output quality.  T7 external metrics were not
+collected due to a gap in the evaluation harness, which is a limitation.
+
+\subsection{Cost}
+
+Total LLM spend: \$62.03 across 600 calls.  Per-treatment: T1=\$12.06,
+T2=\$4.56, T3=\$10.16, T4=\$4.28, T5=\$19.15, T6=\$11.83, T7=\$0.00.  Ezr
+treatments cost 2--3$\times$ more because the $\sim$800-line library is
+included in every prompt.  T7 (human) cost nothing in LLM spend.
+
+\subsection{Crashes}
+
+14 of 610 steps crashed (2.3\%).  All crashes occurred in library-dependent
+treatments: sklearn 10, ezr 4, plain Python 0, human 0.
+
+\section{Discussion}
+
+\textbf{The hypothesis holds.}  Reuse cuts code volume by 73--79\% across
+all three language pairs, confirmed by statistical tests over N=10
+replications.  The human baseline provides the strongest evidence for the
+Timm hypothesis: by front-loading a well-designed base module, subsequent
+steps become thin wrappers of 12--27 lines.
+
+\textbf{Quality is a separate axis.}  Less code does not automatically mean
+worse output --- sklearn+reuse (T4) holds quality at the 90th percentile ---
+but it \emph{can} when reuse introduces systematic bias, as with ezr (T6).
+This suggests the hypothesis is specifically about code volume and
+maintainability, not about downstream task accuracy.
+
+\textbf{Library overhead matters.}  Including a large library in every prompt
+(ezr) inflates cost and may constrain the LLM's output budget, contributing
+to both higher cost and lower quality.  Smaller, more modular libraries
+(sklearn's import model) fare better.
+
+\textbf{Limitations.}  T7 has N=1; we cannot run a statistical test on a
+single human run.  T7 external metrics were not collected.  All LLM runs used
+one model (Claude Sonnet); results may differ with other models.  The 10-step
+task ladder is specific to FIFA scouting; generalization to other domains
+requires further study.
+
+\textbf{Lessons learned.}
+\begin{enumerate}
+\item Architecture matters more than language --- the human's deliberate
+  base-module design produced the flattest cumulative-LOC curve.
+\item Strict isolation (fresh \texttt{claude~-p} per step) with Latin-square
+  ordering gives reproducible results at modest cost.
+\item Reuse saves money as well as code --- 38--62\% cost reduction within
+  each language pair.
+\end{enumerate}
+
+\subsection*{AI Disclosure}
+
+T1--T6 code was generated entirely by Claude Sonnet via isolated
+\texttt{claude~-p} calls with no human editing.  T7 was written entirely by a
+human.  Experiment infrastructure (runner scripts, scoring harness) was
+co-developed with Claude Code.  This paper and the accompanying slide deck
+were produced with Claude Code assistance.  Zero safety violations (bypass
+attempts, budget overruns, subprocess spawns) occurred across 610 total calls.
+
+\subsection*{Repository}
+
+\url{https://github.com/gclewiso_ncstate/seai26f-fifa-scout}
+
+\end{document}
